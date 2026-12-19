@@ -1,5 +1,8 @@
 name: Maintain Binge Bones TV
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/station-maintenance.yml', 'station-maintenance.js']
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:

@@ -159,7 +159,7 @@ for(const id of ['cc','ccFull']){const button=$(id);if(button)button.onclick=tog
 $('mute').onclick=()=>{muted=!muted;sound()};$('volume').oninput=e=>{volume=Number(e.target.value)/100;muted=false;sound()};sound();
 $('full').onclick=async()=>{try{if($('screen').requestFullscreen)await $('screen').requestFullscreen();else if(mediaType==='direct'&&video.webkitEnterFullscreen)video.webkitEnterFullscreen();else $('notice').textContent='Fullscreen is not supported by this browser.'}catch{$('notice').textContent='Fullscreen is unavailable in this browser.'}};$('exit').onclick=()=>document.exitFullscreen?.();
 async function refresh(){
-  try{const res=await fetch('./schedule.json?'+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('Schedule unavailable');const data=await res.json(),next=validate(data),hash=JSON.stringify(data);if(signature!==hash||!ready){versions=next;signature=hash;ready=true;tick()}}
+  try{let res=await fetch('https://raw.githubusercontent.com/RavynLoony/binge-bones-tv/main/schedule.json?'+Math.floor(Date.now()/30000),{cache:'no-store'}).catch(()=>null);if(!res?.ok){if(ready)throw Error('Schedule unavailable');res=await fetch('./schedule.json?'+Date.now(),{cache:'no-store'})}if(!res.ok)throw Error('Schedule unavailable');const data=await res.json(),next=validate(data),hash=JSON.stringify(data);if(signature!==hash||!ready){versions=next;signature=hash;ready=true;tick()}}
   catch{if(!ready){$('notice').textContent='Unable to load the broadcast schedule. Retrying automatically.';if(on)show('Connecting to the station…')}}
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();tick()}});

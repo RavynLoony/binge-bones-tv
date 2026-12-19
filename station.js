@@ -35,7 +35,38 @@ function position(versions,t) {
   }
   throw Error('Invalid broadcast position');
 }
-let versions=[],signature='',ready=false,on=false,active='',lastGuide='',player=null,mediaType='',volume=.65,muted=false,failed='',generation=0,ytPromise=null,needsGesture=false;
+let versions=[],signature='',ready=false,on=false,active='',lastGuide='',player=null,mediaType='',volume=.65,muted=false,failed='',generation=0,ytPromise=null,needsGesture=false,captionsOn=false;
+function captionLabels(){
+  for(const id of ['cc','ccFull']){
+    const button=$(id);if(!button)continue;
+    button.textContent=captionsOn?'CC on':'CC off';
+    button.setAttribute('aria-pressed',String(captionsOn));
+    button.title=captionsOn?'Turn captions off':'Turn captions on for this program';
+  }
+}
+function applyYTCaption(p,force=false){
+  if(!p)return;
+  let modules=[];try{modules=p.getOptions?.()||[]}catch{}
+  if(!captionsOn){
+    if(force||modules.includes('captions')||modules.includes('cc')){
+      try{p.setOption?.('captions','track',{})}catch{}
+      try{p.unloadModule?.('captions')}catch{}
+      try{p.unloadModule?.('cc')}catch{}
+    }
+    return;
+  }
+  if(force){try{p.loadModule?.('captions')}catch{}}
+  try{
+    const current=p.getOption?.('captions','track');
+    if(!current?.languageCode){
+      const tracks=p.getOption?.('captions','tracklist')||[];
+      const track=tracks.find(t=>t.languageCode==='en')||tracks.find(t=>t.languageCode?.startsWith('en-'))||tracks[0];
+      if(track)p.setOption?.('captions','track',track);
+    }
+  }catch{}
+}
+function directCaptions(){for(const t of (video.textTracks||[])){if(t.kind==='captions'||t.kind==='subtitles')t.mode=captionsOn?'showing':'disabled'}}
+function toggleCaptions(){captionsOn=!captionsOn;captionLabels();if(mediaType==='youtube')applyYTCaption(player,true);else if(mediaType==='direct')directCaptions()}
 function show(message,button=null){$('message').textContent=message;$('start').hidden=!button;$('start').textContent=button||'';$('overlay').hidden=false}
 function renderGuide(pos){
   $('now').textContent=pos.p?.title||'Off air';
@@ -75,6 +106,7 @@ function ensureYT(){
 }
 function syncYT(p){try{p.seekTo(Math.max(0,position(versions,Date.now()).offset||0),true);p.playVideo()}catch{}}
 async function tune(pos=position(versions,Date.now())){
+  if(active!==pos.key){captionsOn=false;captionLabels()}
   stopMedia();active=pos.key;failed='';$('notice').textContent='';
   if(!pos.p||pos.p.kind==='off'){show(pos.p?.title||'Off air');return}
   const myGeneration=generation,valid=()=>on&&generation===myGeneration&&active===pos.key;
@@ -85,16 +117,17 @@ async function tune(pos=position(versions,Date.now())){
   try{
     await ensureYT();if(!valid())return;
     const mount=$('ytMount');mount.hidden=false;let host=document.createElement('div');mount.replaceChildren(host);
-    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:1,playsinline:1,start:Math.floor(position(versions,Date.now()).offset||0),controls:0,disablekb:1,fs:0,rel:0,origin:location.origin},events:{
-      onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();syncYT(e.target)},
-      onStateChange:e=>{if(!valid())return;if(e.data===1){needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){syncYT(e.target)}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
+    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:1,playsinline:1,start:Math.floor(position(versions,Date.now()).offset||0),controls:0,disablekb:1,fs:0,rel:0,cc_load_policy:captionsOn?1:0,cc_lang_pref:'en',origin:location.origin},events:{
+      onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();applyYTCaption(e.target,true);syncYT(e.target)},
+      onApiChange:e=>{if(valid())applyYTCaption(e.target)},
+      onStateChange:e=>{if(!valid())return;if(e.data===1){applyYTCaption(e.target);needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){syncYT(e.target)}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
       onAutoplayBlocked:()=>{if(valid()){needsGesture=true;show('Tap to start live playback','Watch live')}},
       onError:()=>{if(valid())signalError(pos.key,'This video cannot be played here.')}
     }});
     setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){needsGesture=true;show('Tap to start live playback','Watch live')}},12000);
   }catch{if(valid())signalError(pos.key,'Unable to connect to YouTube.')}
 }
-video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;const pos=position(versions,Date.now());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});
+video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;directCaptions();const pos=position(versions,Date.now());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});
 video.addEventListener('playing',()=>{if(on&&mediaType==='direct'){needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}});
 video.addEventListener('ended',()=>{if(on&&mediaType==='direct')show('Station break · next program shortly')});
 video.addEventListener('error',()=>{if(on&&mediaType==='direct')signalError(active,'Video signal unavailable.')});
@@ -122,6 +155,7 @@ $('power').onclick=power;$('start').onclick=()=>{
   tune();
 };
 function sound(){video.volume=volume;video.muted=muted;try{player?.setVolume?.(volume*100);if(muted)player?.mute?.();else player?.unMute?.()}catch{}$('mute').textContent=muted?'Unmute':'Mute';$('mute').setAttribute('aria-pressed',String(muted))}
+for(const id of ['cc','ccFull']){const button=$(id);if(button)button.onclick=toggleCaptions}captionLabels();
 $('mute').onclick=()=>{muted=!muted;sound()};$('volume').oninput=e=>{volume=Number(e.target.value)/100;muted=false;sound()};sound();
 $('full').onclick=async()=>{try{if($('screen').requestFullscreen)await $('screen').requestFullscreen();else if(mediaType==='direct'&&video.webkitEnterFullscreen)video.webkitEnterFullscreen();else $('notice').textContent='Fullscreen is not supported by this browser.'}catch{$('notice').textContent='Fullscreen is unavailable in this browser.'}};$('exit').onclick=()=>document.exitFullscreen?.();
 async function refresh(){

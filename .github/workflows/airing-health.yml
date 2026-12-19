@@ -1,0 +1,20 @@
+name: Binge Bones TV airing health
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/airing-health.yml']
+permissions: {}
+concurrency:
+  group: binge-bones-airing-health
+  cancel-in-progress: false
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Observe the viewer service and current program
+        run: |
+          curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/monitor

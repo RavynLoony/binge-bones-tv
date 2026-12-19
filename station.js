@@ -1,0 +1,132 @@
+'use strict';
+const $ = id => document.getElementById(id);
+const video = $('video');
+const stamp = t => new Date(t).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
+const dateStamp = t => new Date(t).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+const duration = n => [Math.floor(n/3600),Math.floor(n%3600/60),n%60].map((v,i)=>i?String(v).padStart(2,'0'):String(v)).join(':');
+function validate(data) {
+  if (data.schema !== 1 || !Array.isArray(data.versions)) throw Error('Invalid schedule');
+  let previous=-Infinity;
+  return data.versions.map(v=>{
+    const start=Date.parse(v.startAt);
+    if(!Number.isFinite(start)||start<=previous||!Array.isArray(v.items)||!v.items.length) throw Error('Invalid schedule');
+    previous=start;
+    const items=v.items.map(p=>{
+      if(typeof p.title!=='string'||!p.title||!Number.isInteger(p.duration)||p.duration<1||p.duration>604800)throw Error('Invalid program');
+      if(p.kind==='youtube'&&!/^[A-Za-z0-9_-]{11}$/.test(p.videoId||''))throw Error('Invalid video ID');
+      if(p.kind==='direct'&&new URL(p.url).protocol!=='https:')throw Error('Invalid media URL');
+      if(!['youtube','direct','off'].includes(p.kind))throw Error('Invalid media type');
+      return p;
+    });
+    const total=items.reduce((a,p)=>a+p.duration*1000,0);
+    return {start,items,total};
+  });
+}
+function position(versions,t) {
+  let i=-1;
+  for(let j=0;j<versions.length;j++){if(versions[j].start<=t)i=j;else break}
+  if(i<0)return {p:null,key:'off',next:versions[0]?.start};
+  const v=versions[i],cycle=Math.floor((t-v.start)/v.total),cycleStart=v.start+cycle*v.total;
+  let start=cycleStart;
+  for(let k=0;k<v.items.length;k++){
+    const p=v.items[k],end=start+p.duration*1000;
+    if(t<end)return {p,start,end:Math.min(end,versions[i+1]?.start??Infinity),offset:(t-start)/1000,key:v.start+':'+cycle+':'+k};
+    start=end;
+  }
+  throw Error('Invalid broadcast position');
+}
+let versions=[],signature='',ready=false,on=false,active='',lastGuide='',player=null,mediaType='',volume=.65,muted=false,failed='',generation=0,ytPromise=null,needsGesture=false;
+function show(message,button=null){$('message').textContent=message;$('start').hidden=!button;$('start').textContent=button||'';$('overlay').hidden=false}
+function renderGuide(pos){
+  $('now').textContent=pos.p?.title||'Off air';
+  $('nowtime').textContent=pos.p?stamp(pos.start)+' – '+stamp(pos.end):pos.next?'Starts '+dateStamp(pos.next):'No program scheduled';
+  const next=position(versions,pos.end??pos.next??Date.now());
+  $('next').textContent=next.p&&next.key!==pos.key?next.p.title:'Nothing scheduled';
+  $('nexttime').textContent=next.p&&next.key!==pos.key?dateStamp(next.start):'';
+  let t=pos.p?pos.start:pos.next,limit=Date.now()+86400000;
+  const nodes=[];
+  while(t!==undefined&&t<limit&&nodes.length<2000){
+    const item=position(versions,t);if(!item.p||item.end<=t)break;
+    const row=document.createElement('div');row.className='slot'+(item.key===pos.key?' live':'');
+    const time=document.createElement('time');time.textContent=stamp(item.start);
+    const desc=document.createElement('div');desc.textContent=item.p.title;
+    const extra=document.createElement('small');extra.textContent=new Date(item.start).toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'})+' · '+duration(item.p.duration);
+    desc.append(extra);row.append(time,desc);nodes.push(row);t=item.end;
+  }
+  if(!nodes.length){const p=document.createElement('p');p.textContent='No programs scheduled in the next 24 hours.';nodes.push(p)}
+  $('guide').replaceChildren(...nodes);
+}
+function stopMedia(){
+  generation++;mediaType='';needsGesture=false;video.pause();video.removeAttribute('src');video.load();video.hidden=true;
+  if(player){try{player.destroy()}catch{}player=null}
+  $('ytMount').hidden=true;$('ytMount').replaceChildren();
+}
+function signalError(key,msg){if(active!==key||!on)return;failed=key;needsGesture=false;show(msg,'Retry signal');$('notice').textContent='The next scheduled program will still start on time.'}
+function ensureYT(){
+  if(window.YT?.Player)return Promise.resolve();if(ytPromise)return ytPromise;
+  ytPromise=new Promise((resolve,reject)=>{
+    const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';
+    let poll,timer;const cleanup=()=>{clearInterval(poll);clearTimeout(timer)};
+    poll=setInterval(()=>{if(window.YT?.Player){cleanup();resolve()}},100);
+    timer=setTimeout(()=>{cleanup();script.remove();reject(Error('YouTube unavailable'))},15000);
+    script.onerror=()=>{cleanup();script.remove();reject(Error('YouTube unavailable'))};document.head.append(script);
+  }).catch(e=>{ytPromise=null;throw e});
+  return ytPromise;
+}
+function syncYT(p){try{p.seekTo(Math.max(0,position(versions,Date.now()).offset||0),true);p.playVideo()}catch{}}
+async function tune(pos=position(versions,Date.now())){
+  stopMedia();active=pos.key;failed='';$('notice').textContent='';
+  if(!pos.p||pos.p.kind==='off'){show(pos.p?.title||'Off air');return}
+  const myGeneration=generation,valid=()=>on&&generation===myGeneration&&active===pos.key;
+  show('Tuning in…');mediaType=pos.p.kind;
+  if(pos.p.kind==='direct'){
+    video.hidden=false;video.src=pos.p.url;video.load();video.play().catch(()=>{if(valid()&&failed!==pos.key){needsGesture=true;show('Tap to start live playback','Watch live')}});return;
+  }
+  try{
+    await ensureYT();if(!valid())return;
+    const mount=$('ytMount');mount.hidden=false;let host=document.createElement('div');mount.replaceChildren(host);
+    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:1,playsinline:1,start:Math.floor(position(versions,Date.now()).offset||0),controls:0,disablekb:1,fs:0,rel:0,origin:location.origin},events:{
+      onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();syncYT(e.target)},
+      onStateChange:e=>{if(!valid())return;if(e.data===1){needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){syncYT(e.target)}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
+      onAutoplayBlocked:()=>{if(valid()){needsGesture=true;show('Tap to start live playback','Watch live')}},
+      onError:()=>{if(valid())signalError(pos.key,'This video cannot be played here.')}
+    }});
+    setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){needsGesture=true;show('Tap to start live playback','Watch live')}},12000);
+  }catch{if(valid())signalError(pos.key,'Unable to connect to YouTube.')}
+}
+video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;const pos=position(versions,Date.now());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});
+video.addEventListener('playing',()=>{if(on&&mediaType==='direct'){needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}});
+video.addEventListener('ended',()=>{if(on&&mediaType==='direct')show('Station break · next program shortly')});
+video.addEventListener('error',()=>{if(on&&mediaType==='direct')signalError(active,'Video signal unavailable.')});
+function tick(){
+  const now=Date.now();$('clock').textContent=new Date(now).toLocaleTimeString([],{hour:'numeric',minute:'2-digit',second:'2-digit'});
+  if(!ready)return;
+  const pos=position(versions,now),guideKey=signature+':'+pos.key;
+  if(guideKey!==lastGuide){lastGuide=guideKey;renderGuide(pos)}
+  if(!on)return;
+  if(active!==pos.key){tune(pos);return}
+  if(!pos.p||failed===active||needsGesture)return;
+  try{
+    if(mediaType==='direct'&&video.readyState>=2&&pos.offset<video.duration){if(Math.abs(video.currentTime-pos.offset)>6)video.currentTime=pos.offset;if(video.paused)video.play().catch(()=>{needsGesture=true;show('Tap to start live playback','Watch live')})}
+    else if(mediaType==='youtube'&&player?.getPlayerState?.()===1&&Math.abs(player.getCurrentTime()-pos.offset)>8)player.seekTo(pos.offset,true);
+  }catch{}
+}
+function power(){
+  on=!on;$('power').setAttribute('aria-pressed',String(on));$('led').classList.toggle('off',!on);
+  if(on){if(ready)tune();else show('Connecting to the station…')}
+  else{stopMedia();active='';show('Television off','Turn on television')}
+}
+$('power').onclick=power;$('start').onclick=()=>{
+  if(!on){power();return}if(failed===active){tune();return}
+  if(needsGesture){needsGesture=false;if(mediaType==='youtube'&&player){syncYT(player);return}if(mediaType==='direct'){try{video.currentTime=position(versions,Date.now()).offset}catch{}video.play().catch(()=>{needsGesture=true;show('Tap to start live playback','Watch live')});return}}
+  tune();
+};
+function sound(){video.volume=volume;video.muted=muted;try{player?.setVolume?.(volume*100);if(muted)player?.mute?.();else player?.unMute?.()}catch{}$('mute').textContent=muted?'Unmute':'Mute';$('mute').setAttribute('aria-pressed',String(muted))}
+$('mute').onclick=()=>{muted=!muted;sound()};$('volume').oninput=e=>{volume=Number(e.target.value)/100;muted=false;sound()};sound();
+$('full').onclick=async()=>{try{if($('screen').requestFullscreen)await $('screen').requestFullscreen();else if(mediaType==='direct'&&video.webkitEnterFullscreen)video.webkitEnterFullscreen();else $('notice').textContent='Fullscreen is not supported by this browser.'}catch{$('notice').textContent='Fullscreen is unavailable in this browser.'}};$('exit').onclick=()=>document.exitFullscreen?.();
+async function refresh(){
+  try{const res=await fetch('./schedule.json?'+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('Schedule unavailable');const data=await res.json(),next=validate(data),hash=JSON.stringify(data);if(signature!==hash||!ready){versions=next;signature=hash;ready=true;tick()}}
+  catch{if(!ready){$('notice').textContent='Unable to load the broadcast schedule. Retrying automatically.';if(on)show('Connecting to the station…')}}
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();tick()}});
+tick();refresh();setInterval(tick,1000);setInterval(refresh,30000);

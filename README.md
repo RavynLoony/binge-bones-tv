@@ -8,7 +8,7 @@ The current program finishes without interruption. The next program in the queue
 
 The clock-synchronized viewer reads immutable schedule versions. The queue helper computes the order at the next suitable program boundary and creates or updates a pending version. It allows a five-minute lead for schedule propagation. The viewer polls every 30 seconds and GitHub caching can add delay.
 
-A title retires from future airings after three distinct, verified, complete airings with zero measured viewers. The three airings need not be consecutive. Unknown, incomplete, stale, or duplicate measurements do not count. A title manually added again starts a new count. When all titles retire, the station goes off air until another title is added.
+A title retires from future airings after its source is confirmed unavailable, or after three distinct, verified, complete airings with zero measured viewers. A reported YouTube playback error is independently checked before retirement. Temporary connection errors do not retire a title. The three airings need not be consecutive. Unknown, incomplete, stale, or duplicate measurements do not count. A title manually added again starts a new count. When all titles retire, the station goes off air until another title is added.
 
 ## Programming from chat
 
@@ -20,8 +20,18 @@ For a local checkout, `node station-add.js '<program JSON>'` writes the updated 
 
 ## Maintenance
 
-The viewer service at `binge-bones-live.ravyngranholm.workers.dev` supplies presence and measured airing history. The airing-health workflow is configured to sample the service every five minutes. GitHub can delay or skip scheduled runs, so this does not guarantee continuous coverage. The maintenance workflow reads its history, persists verified measurements in `airing-records.json`, and schedules retirements at a future program boundary. If the service is unavailable, it keeps programming rather than guessing. GitHub Actions schedules can be delayed, so a retirement may take effect after the third airing.
+The viewer service at `binge-bones-live.ravyngranholm.workers.dev` supplies presence and measured airing history. The airing-health workflow is configured to sample the service every five minutes as an HTTP fallback. The Worker also supports Cloudflare scheduled triggers. Check `/monitor-health` for separate `cron` and `http` timestamps. Only a recent `cron` entry confirms the Cloudflare trigger ran. The workflow logs a warning when it has not been verified. GitHub can delay or skip scheduled runs, so this does not guarantee continuous coverage. The maintenance workflow reads its history, persists verified measurements in `airing-records.json`, and schedules retirements at a future program boundary. If the service is unavailable, it keeps programming rather than guessing. GitHub Actions schedules can be delayed, so a retirement may take effect after the third airing.
 
 Run `node --test station-queue.test.js` to test rotation and retirement rules. The maintenance job retries if the branch changes while it is committing.
 
 GitHub Pages public repositories expose source and program listings. Never put API keys in these files.
+
+## Program summaries
+
+The On the Air and Up Next cards use `program-details.json`, keyed by YouTube ID. Summaries link to IMDb when available. Where an IMDb summary could not be verified, a linked alternative source is identified. Keep the catalog current when adding programs.
+
+## Cloudflare authorization
+
+For a local Codex session, this repository includes the Cloudflare MCP server configuration in `.codex/config.toml`. From a trusted local checkout run `codex mcp login cloudflare` and authorize the Cloudflare account in the browser. Grant only the Workers access needed for this station. Restart Codex after authorization. A repository configuration file does not grant access to a hosted ChatGPT session.
+
+For verification, open `https://binge-bones-live.ravyngranholm.workers.dev/monitor-health`. A recent `cron` record proves the Worker scheduled handler ran. The `http` record reflects HTTP calls and can include manual checks. Check the airing-health Actions run history for the fallback schedule. Cloudflare trigger changes can take time to propagate.

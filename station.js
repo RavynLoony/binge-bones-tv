@@ -66,7 +66,7 @@ function applyYTCaption(p,force=false){
   }catch{}
 }
 function directCaptions(){for(const t of (video.textTracks||[])){if(t.kind==='captions'||t.kind==='subtitles')t.mode=captionsOn?'showing':'disabled'}}
-function toggleCaptions(){captionsOn=!captionsOn;captionLabels();if(mediaType==='youtube'){applyYTCaption(player,true);if(captionsOn){$('notice').textContent='If captions do not appear, use CC in the YouTube player. Some uploads have no captions.';}else $('notice').textContent='';}else if(mediaType==='direct'){directCaptions();$('notice').textContent=captionsOn&&!video.textTracks.length?'No caption tracks available for this program.':''}}
+function toggleCaptions(){captionsOn=!captionsOn;captionLabels();if(mediaType==='youtube'){if(on&&ready)tune();}else if(mediaType==='direct'){directCaptions();$('notice').textContent=captionsOn&&!video.textTracks.length?'No caption tracks available for this program.':''}}
 function show(message,button=null){$('message').textContent=message;$('start').hidden=!button;$('start').textContent=button||'';$('overlay').hidden=false}
 function renderGuide(pos){
   $('now').textContent=pos.p?.title||'Off air';
@@ -117,10 +117,10 @@ async function tune(pos=position(versions,Date.now())){
   try{
     await ensureYT();if(!valid())return;
     const mount=$('ytMount');mount.hidden=false;let host=document.createElement('div');mount.replaceChildren(host);
-    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:1,playsinline:1,start:Math.floor(position(versions,Date.now()).offset||0),controls:1,disablekb:1,fs:0,rel:0,cc_load_policy:captionsOn?1:0,cc_lang_pref:'en',origin:location.origin},events:{
-      onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();applyYTCaption(e.target,true);syncYT(e.target)},
-      onApiChange:e=>{if(valid())applyYTCaption(e.target)},
-      onStateChange:e=>{if(!valid())return;if(e.data===1){applyYTCaption(e.target);needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){syncYT(e.target)}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
+    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:1,playsinline:1,start:Math.floor(position(versions,Date.now()).offset||0),controls:1,disablekb:1,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin},events:{
+      onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();if(captionsOn)applyYTCaption(e.target,true);syncYT(e.target)},
+      onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
+      onStateChange:e=>{if(!valid())return;if(e.data===1){if(captionsOn)applyYTCaption(e.target);needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){syncYT(e.target)}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
       onAutoplayBlocked:()=>{if(valid()){needsGesture=true;show('Tap to start live playback','Watch live')}},
       onError:()=>{if(valid())signalError(pos.key,'This video cannot be played here.')}
     }});

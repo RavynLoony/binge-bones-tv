@@ -23,6 +23,7 @@ const {planMaintenance,versionsOf,slotAt}=require('./station-queue.js');
     records:rows.length,complete:rows.filter(a=>a.complete===true).length,
     zero:rows.filter(a=>a.complete===true&&a.watched===false).length,matched:matched.length
   }));
+  console.log('Recent airing coverage:',JSON.stringify(rows.slice(-5).map(a=>({startAt:a.startAt,endAt:a.endAt,complete:a.complete,watched:a.watched}))));
   const result=planMaintenance(schedule,history,ledger,Date.now());
   const write=(path,data)=>fs.writeFileSync(path,JSON.stringify(data,null,2)+'\n');
   if(result.schedule)write('schedule.json',result.schedule);

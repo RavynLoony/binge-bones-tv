@@ -1077,6 +1077,12 @@
           "kind": "youtube",
           "videoId": "rLK5SzSoPUQ",
           "duration": 1599
+        },
+        {
+          "title": "Hamlet (1990)",
+          "kind": "youtube",
+          "videoId": "lJZYIv1AiKs",
+          "duration": 8099
         }
       ]
     }

@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs');
-const {planMaintenance}=require('./station-queue.js');
+const {planMaintenance,versionsOf,slotAt}=require('./station-queue.js');
 (async()=>{
   const schedule=JSON.parse(fs.readFileSync('schedule.json','utf8'));
   const ledger=fs.existsSync('airing-records.json')?JSON.parse(fs.readFileSync('airing-records.json','utf8')):{schema:1,airings:[]};
@@ -10,12 +10,18 @@ const {planMaintenance}=require('./station-queue.js');
     if(response.ok)history=await response.json();
     else console.log('History unavailable:',response.status);
   } catch(e){console.log('History unavailable:',e.message);}
-  if(history)console.log('History metadata:',JSON.stringify({
-    keys:Object.keys(history),schema:history.schema??null,
-    latestSample:history.latestSample??null,
-    sampleAgeMs:Number.isFinite(history.latestSample)?Date.now()-history.latestSample:null,
-    airingCount:Array.isArray(history.airings)?history.airings.length:null,
-    firstAiringKeys:Array.isArray(history.airings)&&history.airings.length?Object.keys(history.airings[0]):[]
+  const rows=Array.isArray(history?.airings)?history.airings:[];
+  const versions=versionsOf(schedule);
+  const matched=rows.filter(a=>{
+    const t=Date.parse(a.startAt),end=Date.parse(a.endAt);
+    if(!Number.isFinite(t)||!Number.isFinite(end))return false;
+    const s=slotAt(versions,t+1);
+    return s?.item.videoId===a.videoId&&s.start===t&&s.end===end;
+  });
+  console.log('History health:',JSON.stringify({
+    schema:history?.schema??null,ageMs:Number.isFinite(history?.latestSample)?Date.now()-history.latestSample:null,
+    records:rows.length,complete:rows.filter(a=>a.complete===true).length,
+    zero:rows.filter(a=>a.complete===true&&a.watched===false).length,matched:matched.length
   }));
   const result=planMaintenance(schedule,history,ledger,Date.now());
   const write=(path,data)=>fs.writeFileSync(path,JSON.stringify(data,null,2)+'\n');

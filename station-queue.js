@@ -77,7 +77,7 @@ function planMaintenance(schedule,history,ledger,now=Date.now()) {
     evidence.set(key,{videoId:a.videoId,startAt:new Date(start).toISOString(),endAt:new Date(end).toISOString(),complete:true,watched:!!(old?.watched||a.watched)});
   }
   if(ledger?.schema===1&&Array.isArray(ledger.airings))for(const a of ledger.airings)accept(a,false);
-  const fresh=history?.schema===1&&Number.isFinite(history.latestSample)&&history.latestSample<=now+60000&&history.latestSample>=now-300000&&Array.isArray(history.airings);
+  const fresh=history?.schema===1&&Number.isFinite(history.latestSample)&&history.latestSample<=now+60000&&history.latestSample>=now-900000&&Array.isArray(history.airings);
   if(fresh)for(const a of history.airings)accept(a,true);
   const zeros=new Map();
   for(const a of evidence.values())if(!a.watched){

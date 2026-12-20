@@ -19,3 +19,6 @@ jobs:
         run: |
           response=$(curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/monitor)
           printf '%s' "$response" | node -e 'let b="";process.stdin.on("data",c=>b+=c);process.stdin.on("end",()=>{const x=JSON.parse(b);console.log("Monitor response keys:",Object.keys(x).join(","));});'
+      - name: Verify history freshness
+        run: |
+          curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/history | node -e 'let b="";process.stdin.on("data",c=>b+=c);process.stdin.on("end",()=>{const x=JSON.parse(b);console.log("History health:",JSON.stringify({schema:x.schema,latestSample:x.latestSample,ageMs:Date.now()-x.latestSample,airings:Array.isArray(x.airings)?x.airings.length:null}));});'

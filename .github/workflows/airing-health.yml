@@ -13,12 +13,27 @@ concurrency:
 jobs:
   sample:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
-      - name: Observe the viewer service and current program
+      - name: Check independent Cloudflare cron status
         run: |
-          response=$(curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/monitor)
-          printf '%s' "$response" | node -e 'let b="";process.stdin.on("data",c=>b+=c);process.stdin.on("end",()=>{const x=JSON.parse(b);console.log("Monitor response keys:",Object.keys(x).join(","));});'
-      - name: Verify history freshness
+          curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/monitor-health | node -e '
+          let b="";process.stdin.on("data",c=>b+=c);process.stdin.on("end",()=>{
+            const x=JSON.parse(b);if(x.schema!==1||!Array.isArray(x.runs))throw Error("Invalid health response");
+            for(const r of x.runs)console.log(r.source, new Date(r.last_at).toISOString());
+            const cron=x.runs.find(r=>r.source==="cron");
+            if(!cron||Date.now()-cron.last_at>900000)console.log("::warning::Cloudflare cron has not been verified within 15 minutes. HTTP fallback is checked separately.");
+          });'
+      - name: Sample using the GitHub Actions fallback
+        if: always()
         run: |
-          curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/history | node -e 'let b="";process.stdin.on("data",c=>b+=c);process.stdin.on("end",()=>{const x=JSON.parse(b);console.log("History health:",JSON.stringify({schema:x.schema,latestSample:x.latestSample,ageMs:Date.now()-x.latestSample,airings:Array.isArray(x.airings)?x.airings.length:null}));});'
+          curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/monitor
+      - name: Verify airing history freshness
+        if: always()
+        run: |
+          curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/history | node -e '
+          let b="";process.stdin.on("data",c=>b+=c);process.stdin.on("end",()=>{
+            const x=JSON.parse(b);const age=Date.now()-x.latestSample;
+            console.log("History:",JSON.stringify({schema:x.schema,latestSample:x.latestSample,ageMs:age,airings:Array.isArray(x.airings)?x.airings.length:null}));
+            if(x.schema!==1||!Number.isFinite(x.latestSample)||age>900000||age<0||!Array.isArray(x.airings))throw Error("Airings history is stale or unavailable");
+          });'

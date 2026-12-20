@@ -10,6 +10,13 @@ const {planMaintenance}=require('./station-queue.js');
     if(response.ok)history=await response.json();
     else console.log('History unavailable:',response.status);
   } catch(e){console.log('History unavailable:',e.message);}
+  if(history)console.log('History metadata:',JSON.stringify({
+    keys:Object.keys(history),schema:history.schema??null,
+    latestSample:history.latestSample??null,
+    sampleAgeMs:Number.isFinite(history.latestSample)?Date.now()-history.latestSample:null,
+    airingCount:Array.isArray(history.airings)?history.airings.length:null,
+    firstAiringKeys:Array.isArray(history.airings)&&history.airings.length?Object.keys(history.airings[0]):[]
+  }));
   const result=planMaintenance(schedule,history,ledger,Date.now());
   const write=(path,data)=>fs.writeFileSync(path,JSON.stringify(data,null,2)+'\n');
   if(result.schedule)write('schedule.json',result.schedule);

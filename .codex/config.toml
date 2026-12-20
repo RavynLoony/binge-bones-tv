@@ -1,0 +1,4 @@
+# Cloudflare's official MCP server. Authorize with `codex mcp login cloudflare`.
+# Select only the Workers permissions needed for this project during OAuth.
+[mcp_servers.cloudflare]
+url = "https://mcp.cloudflare.com/mcp"

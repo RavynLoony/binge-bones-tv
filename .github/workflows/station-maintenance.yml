@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Test rotation rules
+        run: node --test station-queue.test.js
       - name: Record completed airings and retire eligible titles
         shell: bash
         run: |

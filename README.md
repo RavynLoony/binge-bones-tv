@@ -12,7 +12,7 @@ A title retires from future airings after three distinct, verified, complete air
 
 ## Programming from chat
 
-A video link from Ravyn requests that specific title. Verify the original release or episode air year and use the supplied upload's exact duration. Preserve the order in which titles were provided. Do not select extra programming.
+A video link from Ravyn requests that specific title. Verify the original release or episode air year and use the supplied upload's exact duration. Check embeddability when possible and use authorized or reusable uploads. Preserve the order in which titles were provided. Do not select extra programming.
 
 Read the latest schedule and its GitHub blob SHA before editing. Use `appendPrograms` from `station-queue.js` with the current time and the requested entries. The helper preserves past versions and the on-air program. Commit the resulting schedule with the current SHA, retrying from the latest version if another writer changed it. Do not append directly to an active version because that changes the clock's position on later cycles.
 
@@ -20,7 +20,7 @@ For a local checkout, `node station-add.js '<program JSON>'` writes the updated 
 
 ## Maintenance
 
-The viewer service at `binge-bones-live.ravyngranholm.workers.dev` supplies presence and measured airing history. The airing-health workflow samples the service every five minutes. The maintenance workflow reads its history, persists verified measurements in `airing-records.json`, and schedules retirements at a future program boundary. If the service is unavailable, it keeps programming rather than guessing. GitHub Actions schedules can be delayed, so a retirement may take effect after the third airing.
+The viewer service at `binge-bones-live.ravyngranholm.workers.dev` supplies presence and measured airing history. The airing-health workflow is configured to sample the service every five minutes. GitHub can delay or skip scheduled runs, so this does not guarantee continuous coverage. The maintenance workflow reads its history, persists verified measurements in `airing-records.json`, and schedules retirements at a future program boundary. If the service is unavailable, it keeps programming rather than guessing. GitHub Actions schedules can be delayed, so a retirement may take effect after the third airing.
 
 Run `node --test station-queue.test.js` to test rotation and retirement rules. The maintenance job retries if the branch changes while it is committing.
 

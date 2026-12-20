@@ -17,4 +17,5 @@ jobs:
     steps:
       - name: Observe the viewer service and current program
         run: |
-          curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/monitor
+          response=$(curl --fail --silent --show-error --max-time 20 https://binge-bones-live.ravyngranholm.workers.dev/monitor)
+          printf '%s' "$response" | node -e 'let b="";process.stdin.on("data",c=>b+=c);process.stdin.on("end",()=>{const x=JSON.parse(b);console.log("Monitor response keys:",Object.keys(x).join(","));});'

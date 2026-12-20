@@ -53,7 +53,7 @@ function appendPrograms(schedule,programs,now=Date.now()) {
   }
   return result;
 }
-function planMaintenance(schedule,history,ledger,now=Date.now()) {
+function planMaintenance(schedule,history,ledger,now=Date.now(),failures=[]) {
   const versions=versionsOf(schedule);
   const last=schedule.versions.at(-1);
   const ids=new Set(last.items.filter(p=>p.kind==='youtube').map(p=>p.videoId));
@@ -85,6 +85,11 @@ function planMaintenance(schedule,history,ledger,now=Date.now()) {
     zeros.get(a.videoId).push(a);
   }
   const retired=new Set(fresh?[...zeros].filter(([,a])=>a.length>=3).map(([id])=>id):[]);
+  // A confirmed source failure retires a title independently of viewer counts.
+  // Ignore failures from before a title was manually re-added.
+  for(const f of Array.isArray(failures)?failures:[]){
+    if(ids.has(f.videoId)&&Number.isFinite(f.confirmedAt)&&f.confirmedAt>=tenure.get(f.videoId)&&f.confirmedAt<=now+60000)retired.add(f.videoId);
+  }
   const records=[...evidence.values()];
   const nextLedger={schema:1,airings:records};
   if(!retired.size)return {schedule:null,ledger:nextLedger,removed:[],reason:fresh?'No eligible titles':'History unavailable or stale'};

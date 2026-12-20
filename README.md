@@ -1,13 +1,27 @@
 # Binge Bones TV
 
-A live-only, clock-synchronized television station. GitHub Pages hosts the viewer; the station owner controls programming through GitHub. There is no public editor, on-demand library or viewer-controlled timeline. Videos remain at their original providers.
+A live-only, clock-synchronized television station. GitHub Pages hosts the viewer. Only the station owner and authorized repository writers can change programming. Videos remain at their original providers.
+
+## Rotation
+
+The current program finishes without interruption. The next program in the queue airs, and the finished program goes to the back. New programs are appended to the back of the current queue in the order supplied. Programs that have already aired can therefore appear ahead of a new addition.
+
+The clock-synchronized viewer reads immutable schedule versions. The queue helper computes the order at the next suitable program boundary and creates or updates a pending version. It allows a five-minute lead for schedule propagation. The viewer polls every 30 seconds and GitHub caching can add delay.
+
+A title retires from future airings after three distinct, verified, complete airings with zero measured viewers. The three airings need not be consecutive. Unknown, incomplete, stale, or duplicate measurements do not count. A title manually added again starts a new count. When all titles retire, the station goes off air until another title is added.
 
 ## Programming from chat
 
-Treat a video link supplied by Ravyn for Binge Bones TV as a request to append it, never as permission to select other programming. Verify the title, exact duration of the particular upload (seconds), and embeddability when possible. Read the current `schedule.json` and its blob SHA before every edit. Preserve all entries and their order. Do not guess an upload's duration; keep uncertain items pending. Use only authorized/reusable uploads.
+A video link from Ravyn requests that specific title. Verify the original release or episode air year and use the supplied upload's exact duration. Preserve the order in which titles were provided. Do not select extra programming.
 
-The schedule is a list of chronological versions. Each version starts at a specific UTC timestamp (`startAt`) and repeats its ordered lineup continuously until the next version begins. To append to an active lineup without disrupting a broadcast, compute the next end-of-cycle boundary using its start timestamp and summed exact runtimes. Create a new version starting at that boundary, copying the old lineup and appending new items in the order supplied. If a version is already waiting to activate, append directly to that upcoming version. If no lineup exists, start a version at the current UTC time. Never remove earlier versions or change their entries as part of an append. Commit the JSON with the current blob SHA to avoid overwriting concurrent changes. Report the result only after the write succeeds.
+Read the latest schedule and its GitHub blob SHA before editing. Use `appendPrograms` from `station-queue.js` with the current time and the requested entries. The helper preserves past versions and the on-air program. Commit the resulting schedule with the current SHA, retrying from the latest version if another writer changed it. Do not append directly to an active version because that changes the clock's position on later cycles.
 
-Each program contains `title`, `duration` in whole seconds, and `kind` (`youtube`, `direct`, or `off`). For YouTube use `videoId`; for direct media use the HTTPS `url`. An off-air interval needs neither. The viewer polls the JSON every 30 seconds; GitHub Pages deployments and caches may add delay. The player joins the current elapsed point of the shared schedule. Browsers may require a tap to begin audio and providers may block embedding, display ads, or remove content.
+For a local checkout, `node station-add.js '<program JSON>'` writes the updated schedule. An array of program objects is also accepted. Each program needs `title`, integer `duration` in seconds, and `kind` of `youtube` or `direct`. YouTube entries need `videoId`, and direct entries need an HTTPS `url`. Include the original year in the title and the season and episode when known. The helper prevents duplicate YouTube IDs.
 
-GitHub Pages public repositories expose the source and program listings; only accounts with repository write permission can change the shared schedule. Do not grant other accounts write permissions or put API keys in these files.
+## Maintenance
+
+The viewer service at `binge-bones-live.ravyngranholm.workers.dev` supplies presence and measured airing history. The airing-health workflow samples the service every five minutes. The maintenance workflow reads its history, persists verified measurements in `airing-records.json`, and schedules retirements at a future program boundary. If the service is unavailable, it keeps programming rather than guessing. GitHub Actions schedules can be delayed, so a retirement may take effect after the third airing.
+
+Run `node --test station-queue.test.js` to test rotation and retirement rules. The maintenance job retries if the branch changes while it is committing.
+
+GitHub Pages public repositories expose source and program listings. Never put API keys in these files.

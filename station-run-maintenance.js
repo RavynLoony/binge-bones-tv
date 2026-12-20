@@ -10,6 +10,13 @@ const {planMaintenance,versionsOf,slotAt}=require('./station-queue.js');
     if(response.ok)history=await response.json();
     else console.log('History unavailable:',response.status);
   } catch(e){console.log('History unavailable:',e.message);}
+  let failures=[];
+  try {
+    const response=await fetch('https://binge-bones-live.ravyngranholm.workers.dev/source-failures',{signal:AbortSignal.timeout(30000),cache:'no-store'});
+    if(response.ok){const data=await response.json();if(Array.isArray(data.failures))failures=data.failures;}
+    else console.log('Source history unavailable:',response.status);
+  } catch(e){console.log('Source history unavailable:',e.message);}
+  console.log('Confirmed source failures:',failures.length);
   const rows=Array.isArray(history?.airings)?history.airings:[];
   const versions=versionsOf(schedule);
   const matched=rows.filter(a=>{
@@ -23,7 +30,7 @@ const {planMaintenance,versionsOf,slotAt}=require('./station-queue.js');
     records:rows.length,complete:rows.filter(a=>a.complete===true).length,
     zero:rows.filter(a=>a.complete===true&&a.watched===false).length,matched:matched.length
   }));
-  const result=planMaintenance(schedule,history,ledger,Date.now());
+  const result=planMaintenance(schedule,history,ledger,Date.now(),failures);
   const write=(path,data)=>fs.writeFileSync(path,JSON.stringify(data,null,2)+'\n');
   if(result.schedule)write('schedule.json',result.schedule);
   write('airing-records.json',result.ledger);

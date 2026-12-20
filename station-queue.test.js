@@ -41,3 +41,17 @@ test('re-added titles start a new count',()=>{
   const rows=[0,1,2].map(cycle=>({videoId:a.videoId,startAt:iso(start+cycle*1800000),endAt:iso(start+cycle*1800000+600000),complete:true,watched:false}));
   assert.equal(planMaintenance({schema:1,versions},{schema:1,latestSample:now,airings:rows},null,now).schedule,null);
 });
+
+test('confirmed broken sources retire even without viewer history',()=>{
+  const now=start+10000000;
+  const result=planMaintenance(schedule,null,null,now,[{videoId:b.videoId,confirmedAt:start+1000}]);
+  assert.equal(result.removed[0].videoId,b.videoId);
+  assert(!result.schedule.versions.at(-1).items.some(x=>x.videoId===b.videoId));
+});
+test('a source failure before re-addition cannot retire the new listing',()=>{
+  const versions=[...schedule.versions,{startAt:iso(start+1800000),items:[b,c]},{startAt:iso(start+3600000),items:[a,b,c]}];
+  assert.equal(planMaintenance({schema:1,versions},null,null,start+10000000,[{videoId:a.videoId,confirmedAt:start+1000}]).schedule,null);
+});
+test('unconfirmed or future source failures do not retire programs',()=>{
+  assert.equal(planMaintenance(schedule,null,null,start+10000000,[{videoId:a.videoId},{videoId:b.videoId,confirmedAt:start+20000000}]).schedule,null);
+});

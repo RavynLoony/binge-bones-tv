@@ -314,7 +314,8 @@
       "TO_lLb8pI84"
     ],
     "date": null,
-    "source": null
+    "source": null,
+    "checkedAt": "2026-12-21T17:57:16.361Z"
   },
   {
     "id": 33,
@@ -322,8 +323,9 @@
     "videoIds": [
       "iKFZLrWPP4k"
     ],
-    "date": null,
-    "source": null
+    "date": "1952-12-19",
+    "source": "https://www.classic-tv.com/watch/the-adventures-of-ozzie-and-harriet/s1-e12-the-boys-christmas-money",
+    "checkedAt": "2026-12-21T17:57:16.361Z"
   },
   {
     "id": 34,
@@ -331,8 +333,9 @@
     "videoIds": [
       "PPMwCsDpd0o"
     ],
-    "date": null,
-    "source": null
+    "date": "1952-12-19",
+    "source": "https://www.intanibase.com/iad_entries/entry?shortID=4445",
+    "checkedAt": "2026-12-21T17:57:16.361Z"
   },
   {
     "id": 35,
@@ -448,8 +451,9 @@
     "videoIds": [
       "LRExaNVSUzc"
     ],
-    "date": null,
-    "source": null
+    "date": "1958-12-19",
+    "source": "https://www.filmstarts.de/kritiken/44499.html",
+    "checkedAt": "2026-12-21T17:57:16.361Z"
   },
   {
     "id": 48,
@@ -466,8 +470,9 @@
     "videoIds": [
       "jZbaNnoZPNA"
     ],
-    "date": null,
-    "source": null
+    "date": "1958-12-19",
+    "source": "https://www.filmportal.de/film/vater-mutter-und-neun-kinder_ddbb4cb63ec148409b1c68c756bb20b5",
+    "checkedAt": "2026-12-21T17:57:16.361Z"
   },
   {
     "id": 50,

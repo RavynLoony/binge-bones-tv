@@ -286,3 +286,141 @@ test('a failed schedule write rolls back the catalog and clears staged files',t=
   for(const [name,raw] of Object.entries(original))assert.equal(fs.readFileSync(path.join(cwd,name),'utf8'),raw);
   assert.deepEqual(fs.readdirSync(cwd).filter(name=>name.endsWith('.tmp')),[]);
 });
+
+const {planAnniversaries,postAirChecks,localDate}=require('./station-priority.js');
+const {liveSlot,broadcastSchedule,effectiveSchedule}=require('./station-live.js');
+const hour=3600000,day=24*hour;
+const baseTime=Date.parse('2026-12-21T18:00:00Z');
+const regular=(at=baseTime,seconds=3600)=>({schema:1,versions:[{
+  startAt:iso(at),items:[a,b,c,d].map(p=>({...p,duration:seconds}))
+}]});
+const work=(p,id,date='1952-12-21')=>({id,title:p.title,videoIds:[p.videoId],date,source:releaseSource});
+const opts={now:baseTime+1000,check:async()=>true};
+const titles=(schedule,at,n)=>Array.from({length:n},(_,i)=>liveSlot(schedule.versions,at+i*hour).p.title);
+test('specials keep regular turns, stop after a single pass and project identical slots for the viewer',async()=>{
+  const base=regular(),catalog=[work(d,5),work(c,3)];
+  const planned=await planAnniversaries(base,catalog,opts);
+  assert.equal(base.versions[0].specials,undefined);
+  assert.deepEqual(planned.versions[0].items,base.versions[0].items);
+  assert.deepEqual(titles(planned,baseTime,8),[a,c,d,b,c,d,a,b].map(p=>p.title));
+  assert.deepEqual(planned.versions[0].specials.map(e=>e.id),[3,5]);
+  assert.deepEqual(await planAnniversaries(planned,catalog,opts),planned);
+  const within=await planAnniversaries(planned,catalog,{...opts,now:baseTime+hour+100});
+  assert.deepEqual(within.versions[0].specials.map(e=>e.id),[3,5]);
+  const after=await planAnniversaries(planned,catalog,{...opts,now:baseTime+4*hour});
+  assert.deepEqual(after,planned);
+  for(let i=0;i<7;i++){
+    const t=baseTime+i*hour+123;
+    const view=broadcastSchedule(planned,t);
+    for(let j=0;j<8;j++){
+      const when=t+j*hour,slot=liveSlot(planned.versions,when);
+      const publicSlot=liveSlot(view.versions,when);
+      const admin=slotAt(versionsOf(planned),when);
+      assert.deepEqual([publicSlot.p,publicSlot.start,publicSlot.end],[slot.p,slot.start,slot.end]);
+      assert.deepEqual([admin.item,admin.start,admin.end],[slot.p,slot.start,slot.end]);
+    }
+  }
+});
+test('a match at the regular head counts once. The program already playing never restarts',async()=>{
+  const planned=await planAnniversaries(regular(),[work(b,2)],opts);
+  assert.deepEqual(titles(planned,baseTime,6),[a,b,c,d,a,b].map(p=>p.title));
+  assert.equal(liveSlot(planned.versions,baseTime+hour).p.anniversaryId,2);
+  const prev=await planAnniversaries(regular(),[work(a,1)],opts);
+  assert.deepEqual(titles(prev,baseTime,4),[a,b,a,c].map(p=>p.title));
+});
+test('a pending same-day addition joins both lists immediately and still goes to the tail',async t=>{
+  const spy=allowEmbeds(t);
+  const x={...p('EEEEEEEEEEE'),releaseDate:'1999-12-21',releaseSource};
+  const out=await prepareProgramming(regular(),[],[x],opts.now);
+  const last=out.schedule.versions.at(-1);
+  assert.equal(last.items.at(-1).videoId,x.videoId);
+  assert.equal(last.specials[0].id,out.catalog[0].id);
+  assert.equal(last.specials[0].at,baseTime+hour);
+  assert.equal(spy.mock.callCount(),1);
+  assert.equal(liveSlot(out.schedule.versions,baseTime+hour+600000).p.videoId,b.videoId);
+});
+test('adding during a special carries remaining appointments across the new version without taking a regular turn',async t=>{
+  allowEmbeds(t);
+  const catalog=[work(c,3),work(d,4)];
+  const before=await planAnniversaries(regular(),catalog,opts);
+  const next=await prepareProgramming(before,catalog,[p('FFFFFFFFFFF')],baseTime+hour+100);
+  assert.deepEqual(titles(next.schedule,baseTime,6),[a,c,d,b,c,d].map(p=>p.title));
+  assert.deepEqual(next.schedule.versions.flatMap(v=>v.specials.map(e=>e.id)),[3,4]);
+  assert.equal(next.schedule.versions.at(-1).items.at(-1).videoId,'FFFFFFFFFFF');
+});
+test('a film can cross Pacific midnight. Next year resumes with the first unplayed work for that date',async()=>{
+  const night=Date.parse('2026-12-22T06:30:00Z');
+  const catalog=[work(c,3),work(d,4),work(b,9,'1970-12-22')];
+  const base=regular(night);
+  // Keep the next year's carryover distinct from the regular program already playing.
+  base.versions[0].items.push({...p('EEEEEEEEEEE'),duration:3600});
+  const planned=await planAnniversaries(base,catalog,{...opts,now:night+1000});
+  assert.deepEqual(planned.versions[0].specials.map(e=>[e.id,e.day]),[[3,'2026-12-21'],[9,'2026-12-22']]);
+  assert.equal(liveSlot(planned.versions,night+1.75*hour).p.videoId,c.videoId);
+  assert.notEqual(liveSlot(planned.versions,night+365*day+1000).p.videoId,d.videoId);
+  const yearLater=await planAnniversaries(planned,catalog,{...opts,now:night+365*day+1000});
+  assert.deepEqual(yearLater.versions[0].specials.slice(2).map(e=>e.id),[4,9]);
+  assert.equal(localDate(Date.parse('2027-03-15T06:59:59Z')),'2027-03-14');
+  assert.equal(localDate(Date.parse('2027-03-15T07:00:00Z')),'2027-03-15');
+});
+test('unavailable, unknown, unsourced and retired works cannot displace the queue. A verified replacement can',async()=>{
+  const base=regular();
+  const catalog=[work(d,1),work(c,3),work(p('XXXXXXXXXXX'),50),{...work(b,2),source:null}];
+  const failed=await planAnniversaries(base,catalog,{...opts,check:async p=>{if(p.title===d.title)throw Error('timeout');return false}});
+  assert.deepEqual(failed,base);
+  const repl={...work(c,9),videoIds:['XXXXXXXXXXX',c.videoId,d.videoId]};
+  const onlyD=await planAnniversaries(base,[repl],{...opts,check:async p=>p.videoId===d.videoId});
+  assert.deepEqual(onlyD.versions[0].specials.map(e=>e.key),['yt:'+d.videoId]);
+  const unavailable=await planAnniversaries(onlyD,[repl],{...opts,now:baseTime+hour-900000,check:async()=>false});
+  assert.deepEqual(unavailable,base);
+});
+test('confirmed failure during a special resumes the saved regular program at the failure time',async()=>{
+  const planned=await planAnniversaries(regular(),[work(d,4)],opts);
+  const failedAt=baseTime+hour+30000;
+  const after=effectiveSchedule(planned,[{videoId:d.videoId,confirmedAt:failedAt}]);
+  assert.equal(liveSlot(after.versions,failedAt-1).p.videoId,d.videoId);
+  const resumed=liveSlot(after.versions,failedAt);
+  assert.deepEqual([resumed.p.videoId,resumed.start],[b.videoId,failedAt]);
+  assert.ok(!after.versions.at(-1).items.some(p=>p.videoId===d.videoId));
+  assert.equal(postAirChecks(after,[work(d,4,null)],{airings:[{videoId:d.videoId,startAt:iso(baseTime+hour),endAt:iso(failedAt),complete:true}]},failedAt+1).length,0);
+});
+test('post-air rechecks require a matching full slot, suppress duplicate attempts and reopen after a later airing',()=>{
+  const rows=[0,4].map(i=>({videoId:a.videoId,startAt:iso(baseTime+hour*i),endAt:iso(baseTime+hour*(i+1)),complete:true}));
+  const catalog=[{...work(a,1),date:null,source:null}];
+  const checks=(airings,n=6)=>postAirChecks(regular(),catalog,{airings},baseTime+n*hour);
+  assert.deepEqual(checks([{...rows[0],complete:false},{...rows[0],videoId:b.videoId},{...rows[0],endAt:iso(baseTime+10)}]),[]);
+  assert.equal(checks([...rows,...rows],2).length,1);
+  catalog[0].checkedAt=iso(baseTime+2*hour);
+  assert.equal(checks(rows,3).length,0);
+  assert.equal(checks(rows)[0].endAt,rows[1].endAt);
+  catalog[0].date='1930-12-19';
+  assert.equal(checks(rows).length,0);
+});
+
+test('a checked but unresolved addition can rotate and has no invented anniversary',async t=>{
+  allowEmbeds(t);
+  const e={...p('EEEEEEEEEEE'),releaseCheckedAt:iso(start)};
+  const out=await prepareProgramming(regular(),[],[e],opts.now);
+  assert.equal(out.catalog[0].checkedAt,iso(start));
+  assert.equal(out.catalog[0].date,null);
+  const next=out.schedule.versions.at(-1);
+  assert.equal(next.items.at(-1).videoId,e.videoId);
+  assert.equal(next.items.at(-1).releaseCheckedAt,undefined);
+  assert.equal(next.specials,undefined);
+});
+test('Worker uses the same program and boundaries for the guide and D1, including a midnight crossing',async()=>{
+  const fs=require('node:fs'),vm=require('node:vm');
+  const raw=fs.readFileSync(__dirname+'/cloudflare-worker.js','utf8');
+  const helper=fs.readFileSync(__dirname+'/station-live.js','utf8').split('if(typeof globalThis')[0];
+  assert.ok(raw.startsWith(helper));
+  const api=vm.runInNewContext(raw.split('export default')[0]+';({recentSchedule,airingAt})');
+  const t=Date.parse('2026-12-22T06:30:00Z');
+  const plan=await planAnniversaries(regular(t),[work(d,4)],{...opts,now:t+1});
+  for(const when of [t,t+hour-1,t+hour,t+hour*1.75,t+hour*2,t+5*hour]){
+    const view=api.recentSchedule(plan,when);
+    const player=liveSlot(view.versions,when),sample=api.airingAt(plan,when);
+    assert.deepEqual([sample.id,sample.start,sample.end],[player.p.videoId,player.start,player.end]);
+    assert.equal(sample.id,liveSlot(plan.versions,when).p.videoId);
+    assert.ok(view.versions.every(v=>!v.specials&&!v.resume));
+  }
+});

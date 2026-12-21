@@ -6,15 +6,15 @@ A live-only, clock-synchronized television station. GitHub Pages hosts the viewe
 
 The current program finishes without interruption. The next program in the queue airs, and the finished program goes to the back. New programs are appended to the back of the current queue in the order supplied. Programs that have already aired can therefore appear ahead of a new addition.
 
-The clock-synchronized viewer reads immutable schedule versions. The queue helper computes the order at the next suitable program boundary and creates or updates a pending version. It allows a five-minute lead for schedule propagation. The viewer polls every 30 seconds and GitHub caching can add delay.
+The clock-synchronized viewer reads immutable schedule versions. The queue helper computes the order at the next suitable program boundary and creates or updates a pending version. It allows a five-minute lead for schedule propagation. The viewer polls while powered on and GitHub caching can add delay.
 
-A YouTube player error indicating a missing, private, or non-embeddable video immediately advances the shared broadcast clock and removes that title from future rotations. The Worker records the skip in D1, and maintenance persists the updated schedule to GitHub. Temporary connection errors do not retire a title globally. A title also retires after three distinct, verified, complete airings with zero measured viewers. The three airings need not be consecutive. Unknown, incomplete, stale, or duplicate measurements do not count. A title manually added again starts a new count. When all titles retire, the station goes off air until another title is added.
+Only a confirmed source failure can advance the shared clock early. A single device report does not remove a title. The Worker records the skip in D1, and maintenance persists the updated schedule to GitHub. Temporary connection errors do not retire a title globally. A title also retires after three distinct, verified, complete airings with zero measured viewers. The three airings need not be consecutive. Unknown, incomplete, stale, or duplicate measurements do not count. A title manually added again starts a new count. When all titles retire, the station goes off air until another title is added.
 
 ## Programming from chat
 
 A video link from Ravyn requests that specific title. Verify the original release or episode air year and use the supplied upload's exact duration. Check every new YouTube upload for embedded playback before scheduling it. Use authorized or reusable uploads. Preserve the order in which titles were provided. Do not select extra programming.
 
-Keep `station-add.js`, `station-queue.js`, `station-catalog.js` and `station-embed.js` together. Use `node station-add.js --check VIDEO_ID [VIDEO_ID ...]` to check uploads without changing any file. This reads the YouTube embed page with the station's referring origin. A public watch page or HTTP 200 alone is insufficient. Only an explicit positive preview for that exact ID passes. Permissions can change later, and a positive result cannot guarantee playback on every device.
+Use the checkout with `station-add.js` and the other `station-*.js` helpers together. Use `node station-add.js --check VIDEO_ID [VIDEO_ID ...]` to check uploads without changing any file. This reads the YouTube embed page with the station's referring origin. A public watch page or HTTP 200 alone is insufficient. Only an explicit positive preview for that exact ID passes. Permissions can change later, and a positive result cannot guarantee playback on every device.
 
 Report blocked uploads by title and ID. A temporary error or an unrecognized response means unverified. Keep both out of the lineup until verified, without retiring existing programs. For a mixed batch, submit the verified programs in the supplied order and identify any left out. Do not substitute another upload.
 
@@ -22,7 +22,7 @@ Every accepted addition goes to **both** the bottom of the rotating queue and th
 
 For a local checkout, `node station-add.js '<program JSON>'` updates the two files. An array of program objects is also accepted. Each program needs `title`, integer `duration` in seconds, and `kind` of `youtube` or `direct`. YouTube entries need `videoId`, and direct entries need an HTTPS `url`. Include the original year in the title and the season and episode when known. The helper prevents duplicate YouTube IDs.
 
-Supply `releaseDate` (YYYY-MM-DD) and `releaseSource` (evidence URL) together after verifying the original release. Omit both if uncertain. The program still joins the regular queue and its catalog date stays null pending research. For a verified replacement upload supply the existing numeric `workId`. Never infer a replacement from a matching title alone. A known upload keeps its original ID when re-added. These catalog fields stay out of the live schedule.
+Research the **original public date for every addition** before submitting it. An IMDb search result or the batch date is a lead only. Check the exact work against contemporary listings, archives, distributors, broadcast schedules or reliable film and episode references. Check for earlier premieres in other countries. Use the original air date for an episode and the first web premiere for a web work. Supply `releaseDate` (YYYY-MM-DD) and `releaseSource` (evidence URL) together and record `releaseCheckedAt` as an ISO timestamp when researched. If uncertain, omit date and source and supply only the check timestamp. The program still joins the regular queue and its catalog date stays null pending research. For a verified replacement upload supply the existing numeric `workId`. Never infer a replacement from a matching title alone. A known upload keeps its original ID when re-added. These catalog fields stay out of the live schedule.
 
 ## Maintenance
 
@@ -48,13 +48,19 @@ Use `release-dates.json` as the anniversary watch list. Each work has a permanen
 
 `node station-add.js --anniversaries` lists sourced matches for today's month and day in America/Los_Angeles. To preview a specific day use `node station-add.js --anniversaries 12-19`. This read-only catalog view includes only uploads in the latest programmed lineup, grouped by work. It does not test availability, change the broadcast or advance any position.
 
-### When to start priority programming
+### Active anniversary priority
 
-Keep the regular station running while collecting dates. Track explicit input batches separately in `input-batches.json`. Only after Ravyn confirms a full annual pass of chronological input **and** a return to the December 18 batch, implement and test the following priority rules, then activate at the next program boundary. Today's date, a backfill and individual release dates cannot trigger activation.
+Ravyn enabled priority on December 21, 2026. There is no annual input prerequisite. Keep explicit input batches in `input-batches.json` separate from evidence of actual release. Neither a batch nor search results establish an anniversary.
 
-### On-air rules after activation
+The addition command and scheduled maintenance use `station-priority.js` to plan the next 26 hours. Only sourced titles with a positive availability check can receive a priority slot. Recheck upcoming uploads within 30 minutes of airtime when maintenance runs. A three-minute publication window protects imminent starts. Maintenance runs can be delayed. The player still handles source failures at airtime. During an outage the regular playlist continues after the last planned special.
+
+Store one-time airings as `specials` inside the corresponding schedule version. Never duplicate them in the rotating items array. Each event identifies its permanent work, Pacific start date, checked upload and absolute boundary. Preserve completed events as the history for next year's position. When a version changes, carry unstarted events forward and preserve the current slot. The Worker projects these into ordinary clock versions for the viewer and uses the same slots to measure airings.
 
 - Let each program finish, even across midnight. At each boundary use the Los Angeles calendar date at the start of the next slot. Give first priority to still-unplayed, verified anniversary matches for that month and day. Check availability at airtime. Only use uploads Ravyn programmed that are still in the lineup. Keep unavailable works in the catalog. A device-specific failure alone cannot retire a source.
 - Give each work at most one anniversary showing per local date, regardless of how many uploads it has. Track an independent position per month and day in permanent ID order. When the day runs out, start next year with the first unplayed work and wrap as needed. Count a showing that crosses midnight against its start date.
 - Whenever there is no playable anniversary match left, immediately continue the regular rotation at the next unplayed program. Keep its place during priority showings. Never advance unseen programs in the background. If the next regular program itself gets the anniversary slot, count the one airing for both and move it to the tail as usual. Avoid consecutive repeats when another program is available.
 - Continue adding new programs to both lists in the supplied order. Keep the regular queue and its normal rotation in place permanently. Keep the viewer guide, Worker clock and measured airing history synchronized and preserve existing bindings.
+
+### Release follow-up after airing
+
+On each hourly check run `node station-priority.js` for a read-only list of unresolved works with fully measured airings after their last check. Compare against the live history for recent completions missing from the ledger. Verify the upload and complete scheduled interval before following up. Research each work once for the latest qualifying airing, save the evidence or leave the date and source null, and record `checkedAt` even when unresolved. A later completed airing qualifies for another check. Keep daily research running independently. Research only edits the catalog. The normal maintenance job picks up newly verified dates.

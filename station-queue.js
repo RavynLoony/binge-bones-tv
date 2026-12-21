@@ -1,5 +1,6 @@
 'use strict';
 const {requireEmbeds}=require('./station-embed.js');
+const {liveSlot,liveKey}=require('./station-live.js');
 // Shared clock rules for programming and maintenance. Versions remain immutable once on air.
 function versionsOf(schedule) {
   if(schedule?.schema!==1 || !Array.isArray(schedule.versions) || !schedule.versions.length) throw Error('Invalid schedule');
@@ -7,20 +8,14 @@ function versionsOf(schedule) {
     const start=Date.parse(v.startAt);
     if(!Number.isFinite(start)||(i&&start<=Date.parse(schedule.versions[i-1].startAt))||
        !Array.isArray(v.items)||!v.items.length||v.items.some(p=>!Number.isInteger(p.duration)||p.duration<1||p.duration>604800)) throw Error('Invalid version');
-    return {start,items:v.items,total:v.items.reduce((n,p)=>n+p.duration*1000,0)};
+    return {...v,start,total:v.items.reduce((n,p)=>n+p.duration*1000,0)};
   });
 }
 function slotAt(versions,t) {
+  const slot=liveSlot(versions,t);
+  if(!slot)return null;
   const v=versions.findLast(v=>v.start<=t);
-  if(!v)return null;
-  const cycle=Math.floor((t-v.start)/v.total);
-  let start=v.start+cycle*v.total;
-  for(let i=0;i<v.items.length;i++){
-    const end=start+v.items[i].duration*1000;
-    if(t<end)return {v,index:i,start,end:Math.min(end,versions.find(x=>x.start>t)?.start??Infinity),item:v.items[i]};
-    start=end;
-  }
-  throw Error('No slot');
+  return {v:{...v,items:slot.items},index:slot.index,start:slot.start,end:slot.end,item:slot.p};
 }
 const copy=x=>JSON.parse(JSON.stringify(x));
 // Produce a future lineup beginning at a program boundary. Existing pending
@@ -39,6 +34,14 @@ function nextLineup(schedule,now,lead=300000) {
   const i=(slot.index+1)%slot.v.items.length;
   const items=[...slot.v.items.slice(i),...slot.v.items.slice(0,i)];
   const version={startAt:new Date(cut).toISOString(),items:copy(items)};
+  // Move only unstarted projections when opening a new version. The new
+  // version starts with the saved regular queue even during a priority block.
+  const previous=result.versions.at(-1);
+  if(previous.specials?.some(e=>e.at>=cut)){
+    version.specials=previous.specials.filter(e=>e.at>=cut);
+    previous.specials=previous.specials.filter(e=>e.at<cut);
+    if(!previous.specials.length)delete previous.specials;
+  }
   result.versions.push(version);
   return {schedule:result,version};
 }
@@ -73,7 +76,10 @@ async function prepareProgramming(schedule,catalog,programs,now){
   const {catalogAdditions}=require('./station-catalog.js');
   const prepared=catalogAdditions(catalog,programs);
   const next=await appendPrograms(schedule,prepared.items,now);
-  return {schedule:next,catalog:prepared.catalog};
+  const {planAnniversaries}=require('./station-priority.js');
+  const approved=new Set(prepared.items.filter(p=>p.kind==='youtube').map(liveKey));
+  const planned=await planAnniversaries(next,prepared.catalog,{now:now??Date.now(),approved});
+  return {schedule:planned,catalog:prepared.catalog};
 }
 function planMaintenance(schedule,history,ledger,now=Date.now(),failures=[]) {
   const versions=versionsOf(schedule);
@@ -119,6 +125,12 @@ function planMaintenance(schedule,history,ledger,now=Date.now(),failures=[]) {
   try{next=nextLineup(schedule,now);}catch(e){return {schedule:null,ledger:nextLedger,removed:[],reason:e.message};}
   const removed=next.version.items.filter(p=>p.kind==='youtube'&&retired.has(p.videoId)).map(p=>({videoId:p.videoId,title:p.title}));
   next.version.items=next.version.items.filter(p=>p.kind!=='youtube'||!retired.has(p.videoId));
+  if(next.version.specials){
+    const active=new Set(next.version.items.map(liveKey));
+    // Following appointments depend on the removed slot's duration.
+    const lost=next.version.specials.findIndex(e=>!active.has(e.key));
+    if(lost>=0)next.version.specials.length=lost;
+  }
   if(!next.version.items.length)next.version.items=[{kind:'off',title:'Off air',duration:60}];
   return {schedule:next.schedule,ledger:nextLedger,removed,effectiveAt:next.version.startAt};
 }

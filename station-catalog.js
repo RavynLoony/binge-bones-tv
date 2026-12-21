@@ -28,7 +28,7 @@ function catalogAdditions(original,programs){
   const catalog=structuredClone(original);
   const {byId,byUpload,lastId}=indexCatalog(catalog);
   let nextId=lastId+1;
-  const items=programs.map(({workId,releaseDate,releaseSource,...p})=>{
+  const items=programs.map(({workId,releaseDate,releaseSource,releaseCheckedAt,...p})=>{
     if(!['direct','youtube'].includes(p.kind))throw Error('Expected a direct or YouTube program');
     const direct=p.kind==='direct',key=direct?p.url:p.videoId;
     let work=byUpload.get(key);
@@ -51,6 +51,11 @@ function catalogAdditions(original,programs){
       if(work.date!=null&&work.date!==releaseDate)throw Error('Conflicting release date for work '+work.id);
       work.date=releaseDate;
       work.source??=releaseSource;
+    }
+    if(releaseCheckedAt!=null){
+      const ms=Date.parse(releaseCheckedAt);
+      if(!Number.isFinite(ms)||ms>Date.now()+60000)throw Error('Invalid release check timestamp');
+      if(!work.checkedAt||Date.parse(work.checkedAt)<ms)work.checkedAt=new Date(ms).toISOString();
     }
     return p;
   });

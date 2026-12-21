@@ -108,13 +108,20 @@ function position(versions,t) {
   let start=cycleStart;
   for(let k=0;k<v.items.length;k++){
     const p=v.items[k],end=start+p.duration*1000;
-    if(t<end)return {p,start,end:Math.min(end,versions[i+1]?.start??Infinity),offset:(t-start)/1000,key:v.start+':'+cycle+':'+k};
+    if(t<end)return {p,start,end:Math.min(end,versions[i+1]?.start??Infinity),offset:(t-start)/1000,key:v.start+':'+cycle+':'+k+':'+(p.videoId||p.url||p.kind)};
     start=end;
   }
   throw Error('Invalid broadcast position');
 }
-let details={},detailsVersion=0,sourceData=null;
-const localSkips=new Map(),reports=new Map();
+let details={},detailsVersion=0,clockAnchor=null,fallback=null,fallbackSlot='';
+const fallbackTried=new Set(),reports=new Map();
+function stationNow(){
+  return clockAnchor?clockAnchor.server+(performance.now()-clockAnchor.mono):Date.now();
+}
+function playbackPosition(live,now){
+  if(!fallback||fallback.slot!==live.key)return live;
+  return {...fallback.pos,offset:Math.max(0,(now-fallback.pos.start)/1000)};
+}
 let consecutivePlaybackFailures=0,nativePlayOnly=false,lastPlaybackFailureKey='';
 let versions=[],signature='',ready=false,on=false,active='',lastGuide='',player=null,mediaType='',volume=.65,muted=false,failed='',generation=0,ytPromise=null,needsGesture=false,captionsOn=false;
 function captionLabels(){
@@ -166,7 +173,7 @@ function renderGuide(pos){
   $('next').textContent=next.p&&next.key!==pos.key?next.p.title:'Nothing scheduled';
   $('nexttime').textContent=next.p&&next.key!==pos.key?dateStamp(next.start):'';
   renderSynopsis('next',next.key!==pos.key?next.p:null);
-  let t=pos.p?pos.start:pos.next,limit=Date.now()+86400000;
+  let t=pos.p?pos.start:pos.next,limit=stationNow()+86400000;
   const nodes=[];
   while(t!==undefined&&t<limit&&nodes.length<2000){
     const item=position(versions,t);if(!item.p||item.end<=t)break;
@@ -185,16 +192,30 @@ function stopMedia(){
   $('ytMount').hidden=true;$('ytMount').replaceChildren();
 }
 function installSchedule(data){
-  sourceData=data;
-  const pending=[...localSkips.values()].filter(f=>!(data.appliedFailures?.[f.videoId]>=f.confirmedAt-60000));
-  const effective=BingeLive.effectiveSchedule(data,pending),next=validate(effective),hash=JSON.stringify(effective);
+  // Only the server may change the shared broadcast clock.
+  const next=validate(data),hash=JSON.stringify(data.versions);
   if(signature!==hash||!ready){versions=next;signature=hash;ready=true;tick()}
 }
-function skipLocally(id){
-  const when=Date.now();
-  if(!localSkips.has(id))localSkips.set(id,{videoId:id,confirmedAt:when});
-  if(sourceData)installSchedule(sourceData);
-  return when;
+function skipLocally(pos){
+  const now=stationNow(),live=position(versions,now);
+  if(fallbackSlot!==live.key){fallbackSlot=live.key;fallbackTried.clear()}
+  fallbackTried.add(pos.p?.videoId||pos.key);
+  let cursor=fallback?.slot===live.key&&fallback.pos.key===pos.key?fallback.cursor:live;
+  for(let i=0;i<1000;i++){
+    if(!Number.isFinite(cursor.end))break;
+    const candidate=position(versions,cursor.end);
+    if(!candidate.p||candidate.key===cursor.key)break;
+    cursor=candidate;
+    const id=candidate.p.videoId||candidate.key;
+    if(candidate.p.kind==='off'||fallbackTried.has(id))continue;
+    const end=Math.min(live.end,now+candidate.p.duration*1000);
+    if(end<=now)break;
+    const local={p:candidate.p,start:now,end,offset:0,key:'fallback:'+live.key+':'+candidate.key};
+    fallback={slot:live.key,cursor:candidate,pos:local};
+    tune(local);return now;
+  }
+  signalError(pos.key,'No playable fallback is available for this slot.');
+  return now;
 }
 function sendFailure(id,code,when){
   if(reports.get(id)==='sending'||reports.get(id)==='done')return;
@@ -208,13 +229,14 @@ function sendFailure(id,code,when){
   }).catch(()=>{
     reports.delete(id);
     // A failed report never blocks local playback. Retry while it can be verified.
-    if(Date.now()-when<55000)setTimeout(()=>sendFailure(id,code,when),5000);
+    if(stationNow()-when<55000)setTimeout(()=>sendFailure(id,code,when),5000);
   });
 }
-function reportSourceFailure(key,id,code){
-  if(active!==key||!on)return;
-  const when=skipLocally(id);
-  sendFailure(id,code,when);
+function reportSourceFailure(pos,code){
+  if(active!==pos.key||!on)return;
+  const live=position(versions,stationNow()),isLive=live.key===pos.key;
+  const when=skipLocally(pos);
+  if(isLive)sendFailure(pos.p.videoId,code,when);
 }
 function promptNativeYTPlay(){
   needsGesture=true;$('overlay').hidden=true;
@@ -243,7 +265,7 @@ function advancePlaybackFailure(pos,reason,started=false){
     return;
   }
   if(consecutivePlaybackFailures>=3)nativePlayOnly=true;
-  skipLocally(pos.p.videoId);
+  skipLocally(pos);
 }
 function signalError(key,msg){if(active!==key||!on)return;failed=key;needsGesture=false;show(msg,'Retry signal');$('notice').textContent='The next scheduled program will still start on time.'}
 function ensureYT(){
@@ -257,8 +279,8 @@ function ensureYT(){
   }).catch(e=>{ytPromise=null;throw e});
   return ytPromise;
 }
-function syncYT(p){try{p.seekTo(Math.max(0,position(versions,Date.now()).offset||0),true);p.playVideo()}catch{}}
-async function tune(pos=position(versions,Date.now())){
+function syncYT(p){try{p.seekTo(Math.max(0,position(versions,stationNow()).offset||0),true);p.playVideo()}catch{}}
+async function tune(pos=playbackPosition(position(versions,stationNow()),stationNow())){
   captionLabels();
   stopMedia();active=pos.key;failed='';$('notice').textContent='';
   if(!pos.p||pos.p.kind==='off'){show(pos.p?.title||'Off air');return}
@@ -271,7 +293,7 @@ async function tune(pos=position(versions,Date.now())){
   try{
     await ensureYT();if(!valid())return;
     const mount=$('ytMount');mount.hidden=false;let host=document.createElement('div');mount.replaceChildren(host);
-    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:nativePlayOnly?0:1,playsinline:1,start:Math.floor(position(versions,Date.now()).offset||0),controls:1,disablekb:1,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin},events:{
+    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:nativePlayOnly?0:1,playsinline:1,start:Math.floor(playbackPosition(position(versions,stationNow()),stationNow()).offset||0),controls:1,disablekb:1,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin},events:{
       onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();if(captionsOn)applyYTCaption(e.target,true);if(nativePlayOnly)promptNativeYTPlay()},
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
       onStateChange:e=>{
@@ -280,10 +302,10 @@ async function tune(pos=position(versions,Date.now())){
         if(e.data===1){
           started=true;if(captionsOn)applyYTCaption(e.target);
           stableTimer=setTimeout(()=>{if(valid()&&e.target.getPlayerState()===1){consecutivePlaybackFailures=0;nativePlayOnly=false}},30000);
-          needsGesture=false;$('overlay').hidden=true;$('notice').textContent='';
+          needsGesture=false;$('overlay').hidden=true;$('notice').textContent=pos.key.startsWith('fallback:')?'Device fallback: '+pos.p.title+' · Returns to live at the next transition.':'';
         }else if(e.data===2&&!needsGesture){promptNativeYTPlay()}
         else if(e.data===0){
-          if(started&&pos.end-Date.now()>15000)advancePlaybackFailure(pos,'ended_early',true);
+          if(started&&pos.end-stationNow()>15000)advancePlaybackFailure(pos,'ended_early',true);
           else show('Station break · next program at '+stamp(pos.end));
         }
       },
@@ -291,7 +313,7 @@ async function tune(pos=position(versions,Date.now())){
       onError:e=>{
         if(!valid())return;
         if([100,101,150].includes(e.data)){
-          reportPlaybackError(pos,e.data,started);reportSourceFailure(pos.key,pos.p.videoId,e.data);return;
+          reportPlaybackError(pos,e.data,started);reportSourceFailure(pos,e.data);return;
         }
         advancePlaybackFailure(pos,e.data,started);
       }
@@ -299,16 +321,19 @@ async function tune(pos=position(versions,Date.now())){
     setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'timeout',started)}},30000);
   }catch{if(valid())advancePlaybackFailure(pos,'connection')}
 }
-video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;directCaptions();const pos=position(versions,Date.now());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});
+video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;directCaptions();const pos=playbackPosition(position(versions,stationNow()),stationNow());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});
 video.addEventListener('playing',()=>{if(on&&mediaType==='direct'){needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}});
 video.addEventListener('ended',()=>{if(on&&mediaType==='direct')show('Station break · next program shortly')});
 video.addEventListener('error',()=>{if(on&&mediaType==='direct')signalError(active,'Video signal unavailable.')});
 function tick(){
-  const now=Date.now();$('clock').textContent=new Date(now).toLocaleTimeString([],{hour:'numeric',minute:'2-digit',second:'2-digit'});
+  const now=stationNow();$('clock').textContent=new Date(now).toLocaleTimeString([],{hour:'numeric',minute:'2-digit',second:'2-digit'});
   if(!ready)return;
-  const pos=position(versions,now),guideKey=signature+':'+detailsVersion+':'+pos.key;
-  if(guideKey!==lastGuide){lastGuide=guideKey;renderGuide(pos)}
+  const live=position(versions,now),guideKey=signature+':'+detailsVersion+':'+live.key;
+  if(guideKey!==lastGuide){lastGuide=guideKey;renderGuide(live)}
   if(!on)return;
+  if(fallback&&fallback.slot!==live.key){fallback=null;fallbackSlot='';fallbackTried.clear()}
+  if(fallback&&now>=fallback.pos.end&&now<live.end){skipLocally(fallback.pos);return}
+  const pos=playbackPosition(live,now);
   if(active!==pos.key){tune(pos);return}
   if(!pos.p||failed===active||needsGesture)return;
   try{
@@ -323,7 +348,7 @@ function power(){
 }
 $('power').onclick=power;$('start').onclick=()=>{
   if(!on){power();return}if(failed===active){consecutivePlaybackFailures=0;nativePlayOnly=true;lastPlaybackFailureKey='';tune();return}
-  if(needsGesture){needsGesture=false;if(mediaType==='youtube'&&player){promptNativeYTPlay();return}if(mediaType==='direct'){try{video.currentTime=position(versions,Date.now()).offset}catch{}video.play().catch(()=>{needsGesture=true;show('Tap to start live playback','Watch live')});return}}
+  if(needsGesture){needsGesture=false;if(mediaType==='youtube'&&player){promptNativeYTPlay();return}if(mediaType==='direct'){try{video.currentTime=playbackPosition(position(versions,stationNow()),stationNow()).offset}catch{}video.play().catch(()=>{needsGesture=true;show('Tap to start live playback','Watch live')});return}}
   tune();
 };
 function sound(){video.volume=volume;video.muted=muted;try{player?.setVolume?.(volume*100);if(muted)player?.mute?.();else player?.unMute?.()}catch{}$('mute').textContent=muted?'Unmute':'Mute';$('mute').setAttribute('aria-pressed',String(muted))}
@@ -342,9 +367,14 @@ async function refreshDetails(){
 }
 async function refresh(){
   try{
+    const sent=performance.now();
     const r=await fetch('https://binge-bones-live.ravyngranholm.workers.dev/live-schedule',{cache:'no-store'});
     if(!r.ok)throw Error('Schedule unavailable');
-    installSchedule(await r.json());
+    const data=await r.json(),received=performance.now(),rtt=received-sent;
+    if(Number.isFinite(data.serverNow)&&(!clockAnchor||rtt<3000)){
+      clockAnchor={server:data.serverNow+rtt/2,mono:received};
+    }
+    installSchedule(data);
   }catch{
     if(!ready){$('notice').textContent='Unable to load the broadcast schedule. Retrying automatically.';if(on)show('Connecting to the station…')}
   }

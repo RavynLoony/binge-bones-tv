@@ -290,11 +290,11 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
   try{
     await ensureYT();if(!valid())return;
     const mount=$('ytMount');mount.hidden=false;let host=document.createElement('div');mount.replaceChildren(host);
-    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:nativePlayOnly?0:1,playsinline:1,start:Math.floor(playbackPosition(position(versions,stationNow()),stationNow()).offset||0),controls:1,disablekb:1,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin},events:{
+    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:nativePlayOnly?0:1,playsinline:1,start:Math.floor(playbackPosition(position(versions,stationNow()),stationNow()).offset||0),controls:1,disablekb:nativePlayOnly?0:1,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin},events:{
       onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();if(captionsOn)applyYTCaption(e.target,true);if(nativePlayOnly)promptNativeYTPlay()},
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
       onStateChange:e=>{
-        if(!valid())return;
+        if(!valid()||reconnecting)return;
         clearTimeout(stableTimer);
         if(e.data===1){
           started=true;if(captionsOn)applyYTCaption(e.target);
@@ -306,14 +306,15 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
           else show('Station break · next program at '+stamp(pos.end));
         }
       },
-      onAutoplayBlocked:()=>{if(valid()){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay',started)}},
+      onAutoplayBlocked:()=>{if(valid()&&!reconnecting){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay',started)}},
       onError:e=>{
         if(!valid()||reconnecting)return;
         if(e.data===5&&!reconnected.has(pos.key)&&pos.end-stationNow()>5000){
           if(reconnected.size>200)reconnected.clear();
           reconnected.add(pos.key);reconnecting=true;
+          nativePlayOnly=true;
           reportPlaybackError(pos,5,started);
-          show('Reconnecting to this program…');
+          show('Opening YouTube controls… Select Play to resume live.');
           setTimeout(()=>{if(valid()){
             const now=stationNow();tune(playbackPosition(position(versions,now),now));
           }},1000);
@@ -325,7 +326,7 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
         advancePlaybackFailure(pos,e.data,started);
       }
     }});
-    setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'timeout',started)}},30000);
+    setTimeout(()=>{if(valid()&&!reconnecting&&!failed&&!needsGesture&&$('overlay').hidden===false){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'timeout',started)}},30000);
   }catch{if(valid())advancePlaybackFailure(pos,'connection')}
 }
 video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;directCaptions();const pos=playbackPosition(position(versions,stationNow()),stationNow());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});

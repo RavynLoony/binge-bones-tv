@@ -199,6 +199,29 @@ function recentSchedule(schedule,now=Date.now()){
   while(i>0&&Date.parse(schedule.versions[i].startAt)>now)i--;
   return {...schedule,versions:schedule.versions.slice(i)};
 }
+let playbackReady;
+function ensurePlayback(db){
+  if(!playbackReady)playbackReady=db.prepare('CREATE TABLE IF NOT EXISTS playback_errors (bucket INTEGER NOT NULL, video_id TEXT NOT NULL, reason TEXT NOT NULL, phase TEXT NOT NULL, device TEXT NOT NULL, hits INTEGER NOT NULL DEFAULT 1, PRIMARY KEY(bucket,video_id,reason,phase,device))').run().catch(e=>{playbackReady=null;throw e});
+  return playbackReady;
+}
+async function reportPlayback(request,env){
+  if(request.headers.get('Origin')!==SITE_ORIGIN)return json({error:'Forbidden'},403);
+  if(Number(request.headers.get('Content-Length')||0)>256)return json({error:'Request too large'},413);
+  const body=await request.text();if(body.length>256)return json({error:'Request too large'},413);
+  let d;try{d=JSON.parse(body)}catch{return json({error:'Invalid request'},400)}
+  const reasons=['autoplay','timeout','connection','ended_early','error_2','error_5','error_100','error_101','error_150','error_other'];
+  if(!d||!/^[A-Za-z0-9_-]{11}$/.test(d.videoId||'')||!reasons.includes(d.reason)||!['startup','playing'].includes(d.phase)||!['xbox','other'].includes(d.device))return json({error:'Invalid report'},400);
+  await ensurePlayback(env.DB);
+  const bucket=Math.floor(Date.now()/300000)*300000;
+  await env.DB.prepare('INSERT INTO playback_errors (bucket,video_id,reason,phase,device,hits) VALUES (?,?,?,?,?,1) ON CONFLICT(bucket,video_id,reason,phase,device) DO UPDATE SET hits=MIN(hits+1,999)').bind(bucket,d.videoId,d.reason,d.phase,d.device).run();
+  if(Math.floor(bucket/300000)%288===0)await env.DB.prepare('DELETE FROM playback_errors WHERE bucket<?').bind(bucket-7*86400000).run();
+  return json({ok:true});
+}
+async function playbackErrors(db){
+  await ensurePlayback(db);
+  const rows=await db.prepare('SELECT bucket,video_id,reason,phase,device,hits FROM playback_errors WHERE bucket>=? ORDER BY bucket DESC LIMIT 500').bind(Date.now()-48*3600000).all();
+  return {schema:1,errors:rows.results};
+}
 async function reportFailure(request,env){
   if(request.headers.get('Origin')!==SITE_ORIGIN)return json({error:'Forbidden'},403);
   if(Number(request.headers.get('Content-Length')||0)>256)return json({error:'Request too large'},413);
@@ -213,10 +236,13 @@ async function reportFailure(request,env){
     if(known)return json({confirmed:true,schedule:recentSchedule(schedule,now)});
     return json({error:'Program is not on air'},409);
   }
-  // YouTube error 100 means missing/private. 101 and 150 mean embedding is denied.
-  // Record the validated on-air failure immediately so every viewer shares the skip.
-  await env.DB.prepare('INSERT INTO source_failures (video_id,code,reported_at,checked_at,confirmed_at) VALUES (?,?,?,?,?) ON CONFLICT(video_id) DO UPDATE SET code=excluded.code,reported_at=excluded.reported_at,checked_at=excluded.checked_at,confirmed_at=excluded.confirmed_at WHERE source_failures.confirmed_at IS NULL OR source_failures.confirmed_at<?')
-    .bind(data.videoId,data.code,now,now,now,reportedSlot.start).run();
+  // A player error can be specific to a device or region. Verify independently
+  // before changing the shared lineup.
+  await env.DB.prepare('INSERT INTO source_failures (video_id,code,reported_at,checked_at,confirmed_at) VALUES (?,?,?,0,NULL) ON CONFLICT(video_id) DO UPDATE SET code=excluded.code,reported_at=excluded.reported_at,checked_at=CASE WHEN source_failures.confirmed_at IS NOT NULL AND source_failures.confirmed_at<excluded.reported_at THEN 0 ELSE source_failures.checked_at END,confirmed_at=CASE WHEN source_failures.confirmed_at IS NOT NULL AND source_failures.confirmed_at<excluded.reported_at THEN NULL ELSE source_failures.confirmed_at END')
+    .bind(data.videoId,data.code,now).run();
+  await checkFailure(env.DB,data.videoId);
+  const row=await env.DB.prepare('SELECT confirmed_at FROM source_failures WHERE video_id=?').bind(data.videoId).first();
+  if(!row?.confirmed_at)return json({confirmed:false});
   const updated=await loadLiveSchedule(env);
   return json({confirmed:true,schedule:recentSchedule(updated)});
 }
@@ -229,11 +255,16 @@ async function failureList(env){
 }
 
 export default {
-  async scheduled(event,env){if(await monitor(event,env))await recordMonitor(env.DB,'cron',event.scheduledTime)},
+  async scheduled(event,env){
+    if(await monitor(event,env))await recordMonitor(env.DB,'cron',event.scheduledTime);
+    if(Math.floor(event.scheduledTime/MINUTE)%5===0)await failureList(env);
+  },
   async fetch(request, env) {
     const url = new URL(request.url);
     if(url.pathname==='/live-schedule'&&request.method==='GET'){try{return json(recentSchedule(await loadLiveSchedule(env)))}catch{return json({error:'Live schedule unavailable'},503)}}
     if(url.pathname==='/monitor-health'&&request.method==='GET'){try{return json(await monitorHealth(env.DB))}catch{return json({error:'Health unavailable'},503)}}
+    if(url.pathname==='/playback-error'&&request.method==='POST'){try{return await reportPlayback(request,env)}catch{return json({error:'Playback report unavailable'},503)}}
+    if(url.pathname==='/playback-errors'&&request.method==='GET'){try{return json(await playbackErrors(env.DB))}catch{return json({error:'Playback history unavailable'},503)}}
     if(url.pathname==='/source-failure'&&request.method==='POST'){try{return await reportFailure(request,env)}catch{return json({error:'Source verification unavailable'},503)}}
     if(url.pathname==='/source-failures'&&request.method==='GET'){try{return json({failures:await failureList(env)})}catch{return json({error:'Source history unavailable'},503)}}
     if(url.pathname==='/monitor'&&request.method==='GET'){try{const scheduled=Math.floor(Date.now()/MINUTE)*MINUTE;if(await monitor({scheduledTime:scheduled},env))await recordMonitor(env.DB,'http',scheduled);return json({ok:true})}catch{return json({error:'Monitoring unavailable'},503)}}

@@ -177,7 +177,9 @@ async function monitor(event,env){
   if(existing?.video_id)return true;
   const res=await fetch(SCHEDULE_URL+'?monitor='+bucket,{cf:{cacheTtl:0}});
   if(!res.ok)throw Error('Schedule unavailable');
-  const slot=airingAt(effectiveSchedule(await res.json(),await confirmedFailures(env.DB)),scheduled);
+  // History treats a sample's minute as its timestamp. Cron may arrive
+  // partway through that minute, so resolve the slot at the minute boundary.
+  const slot=airingAt(effectiveSchedule(await res.json(),await confirmedFailures(env.DB)),bucket*MINUTE);
   if(!slot)return false;
   const count=await env.DB.prepare('SELECT COUNT(*) AS watching FROM viewers WHERE expires_at>?').bind(Math.floor(now/1000)).first();
   await env.DB.prepare('INSERT INTO airing_minutes (minute, seen, video_id, start_ms, end_ms) VALUES (?,?,?,?,?) ON CONFLICT(minute) DO UPDATE SET seen=MAX(airing_minutes.seen,excluded.seen),video_id=excluded.video_id,start_ms=excluded.start_ms,end_ms=excluded.end_ms').bind(bucket,Number(count.watching)>0?1:0,slot.id,slot.start,slot.end).run();

@@ -424,3 +424,39 @@ test('Worker uses the same program and boundaries for the guide and D1, includin
     assert.ok(view.versions.every(v=>!v.specials&&!v.resume));
   }
 });
+
+test('D1 labels a delayed cron sample with the program airing at the minute boundary',async()=>{
+  const fs=require('node:fs'),vm=require('node:vm');
+  const source=fs.readFileSync(__dirname+'/cloudflare-worker.js','utf8');
+  const minute=baseTime+60000;
+  const cut=minute+13172;
+  const [first,second]=regular(baseTime).versions[0].items;
+  const lineup={schema:1,versions:[
+    {startAt:iso(baseTime),items:[first]},
+    {startAt:iso(cut),items:[second]}
+  ]};
+  let clock=minute+28000;
+  const samples=[];
+  const database={
+    prepare(sql){
+      const query={
+        bind(...params){return {...query,params}},
+        async first(){return sql.includes('COUNT(*)')?{watching:0}:null},
+        async all(){return {results:[]}},
+        async run(){if(sql.startsWith('INSERT INTO airing_minutes'))samples.push(this.params)}
+      };
+      return query;
+    }
+  };
+  const monitor=vm.runInNewContext(source.split('export default')[0]+';monitor',{
+    Date:class extends Date{static now(){return clock}},
+    fetch:async()=>({ok:true,json:async()=>lineup})
+  });
+  assert.equal(await monitor({scheduledTime:clock},{DB:database}),true);
+  clock+=60000;
+  assert.equal(await monitor({scheduledTime:clock},{DB:database}),true);
+  assert.deepEqual(samples,[
+    [minute/60000,0,first.videoId,baseTime,cut],
+    [minute/60000+1,0,second.videoId,cut,cut+second.duration*1000]
+  ]);
+});

@@ -217,7 +217,7 @@ function skipLocally(pos){
   signalError(pos.key,'No playable fallback is available for this slot.');
   return now;
 }
-function sendFailure(id,code,when){
+function sendFailure(id,code,when,pos){
   if(reports.get(id)==='sending'||reports.get(id)==='done')return;
   reports.set(id,'sending');
   fetch('https://binge-bones-live.ravyngranholm.workers.dev/source-failure',{
@@ -226,17 +226,19 @@ function sendFailure(id,code,when){
   }).then(r=>{if(!r.ok)throw Error('Report unavailable');return r.json()}).then(result=>{
     reports.set(id,'done');
     if(result.confirmed&&result.schedule){installSchedule(result.schedule);refresh()}
+    else {reports.delete(id);if(on&&active===pos.key)signalError(pos.key,'This source could not be verified. Retry this program or open its YouTube link.')}
   }).catch(()=>{
     reports.delete(id);
     // A failed report never blocks local playback. Retry while it can be verified.
-    if(stationNow()-when<55000)setTimeout(()=>sendFailure(id,code,when),5000);
+    if(stationNow()-when<55000)setTimeout(()=>sendFailure(id,code,when,pos),5000);
+    else if(on&&active===pos.key)signalError(pos.key,'Source verification unavailable. Retry this program.');
   });
 }
 function reportSourceFailure(pos,code){
   if(active!==pos.key||!on)return;
-  const live=position(versions,stationNow()),isLive=live.key===pos.key;
-  const when=skipLocally(pos);
-  if(isLive)sendFailure(pos.p.videoId,code,when);
+  const live=position(versions,stationNow());
+  if(live.key===pos.key){show('Checking this source…');sendFailure(pos.p.videoId,code,stationNow(),pos)}
+  else signalError(pos.key,'This source is unavailable on this device. Retry this program.');
 }
 function promptNativeYTPlay(){
   needsGesture=true;$('overlay').hidden=true;
@@ -256,16 +258,11 @@ function advancePlaybackFailure(pos,reason,started=false){
   if(!on||active!==pos.key||lastPlaybackFailureKey===pos.key)return;
   lastPlaybackFailureKey=pos.key;
   reportPlaybackError(pos,reason,started);
-  consecutivePlaybackFailures++;
-  // A device-wide block can affect every video. Stop cycling after repeated
-  // failures and expose the next video's native controls.
-  if(consecutivePlaybackFailures>=6){
-    nativePlayOnly=true;
-    signalError(pos.key,'Playback is blocked on this device. Retry to use the player controls.');
-    return;
-  }
-  if(consecutivePlaybackFailures>=3)nativePlayOnly=true;
-  skipLocally(pos);
+  // Device and transient player errors must not advance the broadcast locally.
+  // Autoplay needs a user gesture. Other failures can retry the same slot.
+  if(reason==='autoplay'){promptNativeYTPlay();return}
+  nativePlayOnly=true;
+  signalError(pos.key,'Playback failed on this device. Retry this program to use the player controls.');
 }
 function signalError(key,msg){if(active!==key||!on)return;failed=key;needsGesture=false;show(msg,'Retry signal');$('notice').textContent='The next scheduled program will still start on time.'}
 function ensureYT(){

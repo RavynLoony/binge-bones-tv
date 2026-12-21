@@ -4,16 +4,15 @@
   const indicator = document.getElementById('viewers');
   if (!indicator) return;
   const power = document.getElementById('power');
-  const overlay = document.getElementById('overlay');
+  if(/(?:^|[?&])preview=1(?:&|$)/.test(location.search||'')){indicator.textContent='Preview';return}
   const session = crypto.randomUUID();
   const heartbeat = 45000;
-  let lastPlaying = 0, acknowledged = false, lastAttemptActive = null;
+  let acknowledged = false, lastAttemptActive = null;
   let lastAttempt = 0, inFlight = false, paused = false, failed = false;
   function isWatching(){
-    if (power.getAttribute('aria-pressed') !== 'true'){lastPlaying=0;return false}
-    // The station hides its tuning overlay only after playback begins.
-    // Keep tuned-in viewers connected through brief buffering or program changes.
-    if (overlay.hidden) lastPlaying=Date.now();
+    if(power.getAttribute('aria-pressed')!=='true')return false;
+    // The overlay can also disappear while waiting for a gesture.
+    const lastPlaying=Number(power.getAttribute('data-played-at'));
     return lastPlaying>0 && Date.now()-lastPlaying<10000;
   }
   function display(n){

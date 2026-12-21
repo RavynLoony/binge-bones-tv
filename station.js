@@ -252,7 +252,7 @@ function renderGuide(pos){
     const item=position(versions,t);if(!item.p||item.end<=t)break;
     const row=document.createElement('div');row.className='slot'+(item.key===pos.key?' live':'');
     const time=document.createElement('time');time.textContent=stamp(item.start);
-    const desc=document.createElement('div');desc.textContent=(item.p.anniversaryId?'Anniversary · ':'')+item.p.title;
+    const desc=document.createElement('div');desc.textContent=item.p.title;
     const extra=document.createElement('small');extra.textContent=new Date(item.start).toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'})+' · '+duration(item.p.duration);
     desc.append(extra);row.append(time,desc);nodes.push(row);t=item.end;
   }

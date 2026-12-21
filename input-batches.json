@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "startBatch": "12-18",
+  "reportedCurrentBatch": {
+    "monthDay": "12-19",
+    "confirmed": false
+  },
+  "completedBatches": [],
+  "fullAnnualPassConfirmed": false,
+  "returnToStartConfirmed": false
+}

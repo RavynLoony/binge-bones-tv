@@ -21,6 +21,21 @@ jobs:
           ref: main
       - name: Test rotation rules
         run: node --test station-queue.test.js station-live.test.js
+      - name: Verify live schedule endpoint
+        if: github.event_name == 'push'
+        run: |
+          node - <<'NODE'
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const r=await fetch('https://binge-bones-live.ravyngranholm.workers.dev/live-schedule',{signal:AbortSignal.timeout(30000)});
+            assert.equal(r.status,200);
+            const s=await r.json();
+            const {versionsOf,slotAt}=require('./station-queue.js');
+            const versions=versionsOf(s),slot=slotAt(versions,Date.now());
+            assert.ok(slot);
+            console.log('Live schedule:',slot.item.title,'with',versions.length,'version(s)');
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
       - name: Record completed airings and retire eligible titles
         shell: bash
         run: |

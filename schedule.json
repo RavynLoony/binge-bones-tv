@@ -14682,6 +14682,13 @@
           "kind": "youtube",
           "videoId": "LRExaNVSUzc",
           "duration": 5819
+        },
+        {
+          "title": "A Date by Christmas Eve (2019)",
+          "kind": "youtube",
+          "videoId": "zrW-h7S0VJU",
+          "duration": 5578,
+          "releaseDate": "2019-12-22"
         }
       ]
     }

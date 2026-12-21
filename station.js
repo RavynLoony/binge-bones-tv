@@ -115,6 +115,7 @@ function position(versions,t) {
 }
 let details={},detailsVersion=0,sourceData=null;
 const localSkips=new Map(),reports=new Map();
+let playbackRetryKey='';
 let versions=[],signature='',ready=false,on=false,active='',lastGuide='',player=null,mediaType='',volume=.65,muted=false,failed='',generation=0,ytPromise=null,needsGesture=false,captionsOn=false;
 function captionLabels(){
   for(const id of ['cc','ccFull']){
@@ -245,7 +246,18 @@ async function tune(pos=position(versions,Date.now())){
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
       onStateChange:e=>{if(!valid())return;if(e.data===1){if(captionsOn)applyYTCaption(e.target);needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){syncYT(e.target)}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
       onAutoplayBlocked:()=>{if(valid()){needsGesture=true;show('Tap to start live playback','Watch live')}},
-      onError:e=>{if(!valid())return;if([100,101,150].includes(e.data))reportSourceFailure(pos.key,pos.p.videoId,e.data);else if([2,5].includes(e.data))skipLocally(pos.p.videoId);else signalError(pos.key,'This video cannot be played here.')}
+      onError:e=>{
+        if(!valid())return;
+        if([100,101,150].includes(e.data)){reportSourceFailure(pos.key,pos.p.videoId,e.data);return}
+        // HTML5 playback errors can be device-specific. Retry once without
+        // retiring or advancing the program for every viewer.
+        if(e.data===5&&playbackRetryKey!==pos.key){
+          playbackRetryKey=pos.key;show('Reconnecting to this video…');
+          setTimeout(()=>{if(valid()&&player?.getPlayerState?.()!==1)tune(pos)},1500);
+          return;
+        }
+        signalError(pos.key,'YouTube playback error '+e.data+'. Retry this signal.');
+      }
     }});
     setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){needsGesture=true;show('Tap to start live playback','Watch live')}},12000);
   }catch{if(valid())signalError(pos.key,'Unable to connect to YouTube.')}

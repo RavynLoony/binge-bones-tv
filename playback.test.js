@@ -82,7 +82,7 @@ test('unready embed has one bounded retry then keeps the native controls accessi
   assert.equal(players.length,2);
   assert.equal(reports.length,2);
   assert.equal(nodes.overlay.hidden,true);
-  assert.equal(nodes.notice.children[1].textContent,'Reconnect live');
+  assert.equal(nodes.tuning.children[1].textContent,'Reconnect live');
 });
 test('autoplay block exposes controls without changing programs',async()=>{
   const {run,nodes,players,opened}=setup();
@@ -176,7 +176,7 @@ test('a slow recovery player gets a full window after ready and remains accessib
   assert.equal(reports.length,2);
   assert.equal(reports[1][1].reason,'timeout');
   assert.equal(nodes.overlay.hidden,true);
-  assert.equal(nodes.notice.children[1].textContent,'Reconnect live');
+  assert.equal(nodes.tuning.children[1].textContent,'Reconnect live');
 });
 test('delayed checks do not discard a playing stream that advanced by the elapsed time',async()=>{
   const {ctx,run,players,reports}=setup();
@@ -234,7 +234,7 @@ test('a late start after both timeouts still joins live and counts only real pro
   p.events.onStateChange({data:1,target:p});
   assert.equal(seek,536);
   assert.equal(nodes.overlay.hidden,true);
-  assert.equal(nodes.notice.textContent,'');
+  assert.equal(nodes.tuning.textContent,'');
   run('checkPlayer()');
   ctx.now+=1000;
   run('checkPlayer()');
@@ -263,14 +263,14 @@ test('control API outage leaves a playable native frame at the requested point',
   assert.equal(new URL(frames[0].src).searchParams.get('start'),'500');
   assert.equal(nodes.overlay.hidden,true);
   assert.equal(reports[0][1].reason,'connection');
-  assert.equal(nodes.notice.children[1].textContent,'Reconnect live');
+  assert.equal(nodes.tuning.children[1].textContent,'Reconnect live');
   assert.equal(nodes.power['data-played-at'],undefined);
 });
 test('manual reconnect uses the current slot and discards stale callbacks',async()=>{
   const {run,ctx,players,timers,nodes,frames}=setup('?xbox=1');
   await run('versions[0].total=1200000;versions[0].items.push({kind:"youtube",videoId:"By6ImJQjo3Q",duration:600});tune()');
   timers.find(t=>t.ms===12000).fn();
-  const reconnect=nodes.notice.children[1];
+  const reconnect=nodes.tuning.children[1];
   ctx.now=604000;
   reconnect.onclick();
   await Promise.resolve();
@@ -297,4 +297,100 @@ test('muted Xbox players wait for mute before requesting playback',async()=>{
   const calls=[];
   players[0].events.onReady({target:{setVolume(){},mute(){calls.push('mute')},playVideo(){calls.push('play')}}});
   assert.deepEqual(calls,['mute','play']);
+});
+test('late console readiness still allows one automatic failover if media stays black',async()=>{
+  const {run,ctx,players,timers,reports,nodes,frames}=setup('?xbox=1');
+  await run('tune()');
+  ctx.now+=12000;
+  timers.find(t=>t.ms===12000).fn();
+  const first=players[0];
+  first.getPlayerState=()=>3;
+  ctx.now+=3000;
+  first.events.onReady({target:{setVolume(){}}});
+  ctx.now+=11999;
+  run('checkPlayer()');
+  assert.equal(players.length,1);
+  ctx.now++;
+  run('checkPlayer()');
+  await Promise.resolve();
+  assert.equal(players.length,2);
+  assert.equal(new URL(frames[1].src).searchParams.get('start'),'527');
+  assert.equal(nodes.power['data-played-at'],undefined);
+  assert.ok(reports.every(([url])=>url.endsWith('/playback-error')));
+  assert.match(nodes.tuning.textContent,/Reconnecting/);
+});
+test('a ready but unstarted console player gets one play request without a reload',async()=>{
+  for(const state of [-1,5]){
+    const {ctx,run,players,nodes}=setup('?xbox=1');
+    await run('tune()');
+    const p=players[0];
+    let plays=0;
+    Object.assign(p,{getPlayerState:()=>state,setVolume(){},playVideo:()=>plays++});
+    p.events.onReady({target:p});
+    ctx.now+=3000;
+    run('checkPlayer()');
+    ctx.now+=1000;
+    run('checkPlayer()');
+    assert.equal(plays,1);
+    assert.equal(players.length,1);
+    assert.equal(nodes.power['data-played-at'],undefined);
+    assert.match(nodes.tuning.textContent,/live/);
+  }
+});
+test('autoplay blocks and explicit pauses suppress the startup play request',async()=>{
+  for(const paused of [false,true]){
+    const {ctx,run,players}=setup('?xbox=1');
+    await run('tune()');
+    const p=players[0];
+    let plays=0;
+    Object.assign(p,{getPlayerState:()=>-1,setVolume(){},playVideo:()=>plays++});
+    p.events.onReady({target:p});
+    if(paused)p.events.onStateChange({data:2,target:p});
+    else p.events.onAutoplayBlocked();
+    ctx.now+=6000;
+    run('checkPlayer()');
+    assert.equal(plays,0);
+  }
+});
+test('the live status and reconnect button are available in full screen without covering YouTube',()=>{
+  const html=fs.readFileSync('index.html','utf8');
+  const screen=html.slice(html.indexOf('id="screen"'),html.indexOf('<div class="side">'));
+  assert.match(screen,/id="tuning" role="status"><\/p><\/div>$/);
+  assert.match(html,/#screen #ytMount\{position:relative;grid-row:1/);
+  assert.match(html,/#tuning\{grid-row:2/);
+});
+test('a slow Xbox player that actually begins playing clears status without switching',async()=>{
+  const {run,ctx,players,timers,nodes}=setup('?xbox=1');
+  await run('tune()');
+  ctx.now+=12000;
+  timers.find(t=>t.ms===12000).fn();
+  const p=players[0];
+  ctx.now+=4000;
+  Object.assign(p,{setVolume(){},getPlayerState:()=>1,getCurrentTime:()=>ctx.now/1000});
+  p.events.onReady({target:p});
+  run('checkPlayer()');
+  ctx.now+=13000;
+  run('checkPlayer()');
+  assert.equal(nodes.tuning.textContent,'');
+  assert.equal(players.length,1);
+  assert.ok(Number(nodes.power['data-played-at'])>0);
+});
+test('a late console retry stays bounded and never plays the next item early',async()=>{
+  const {run,ctx,players,timers,nodes,reports}=setup('?xbox=1');
+  await run('tune()');
+  players[0].events.onError({data:5});
+  await Promise.resolve();
+  ctx.now+=12000;
+  timers.filter(t=>t.ms===12000).at(-1).fn();
+  const p=players[1];
+  p.getPlayerState=()=>3;
+  p.events.onReady({target:{setVolume(){}}});
+  ctx.now+=30000;
+  run('checkPlayer()');
+  await Promise.resolve();
+  assert.equal(players.length,2);
+  assert.equal(nodes.tuning.children[1].textContent,'Reconnect live');
+  assert.equal(reports.length,2);
+  assert.ok(reports.every(([url])=>url.endsWith('/playback-error')));
+  assert.equal(nodes.power['data-played-at'],undefined);
 });

@@ -66,6 +66,15 @@ async function appendPrograms(schedule,programs,now) {
   }
   return result;
 }
+// Programming entry point. Only return a catalog update if the entire batch
+// has passed validation, including YouTube embed permission.
+async function prepareProgramming(schedule,catalog,programs,now){
+  if(!Array.isArray(programs)||!programs.length)throw Error('Supply at least one program');
+  const {catalogAdditions}=require('./station-catalog.js');
+  const prepared=catalogAdditions(catalog,programs);
+  const next=await appendPrograms(schedule,prepared.items,now);
+  return {schedule:next,catalog:prepared.catalog};
+}
 function planMaintenance(schedule,history,ledger,now=Date.now(),failures=[]) {
   const versions=versionsOf(schedule);
   const last=schedule.versions.at(-1);
@@ -113,4 +122,4 @@ function planMaintenance(schedule,history,ledger,now=Date.now(),failures=[]) {
   if(!next.version.items.length)next.version.items=[{kind:'off',title:'Off air',duration:60}];
   return {schedule:next.schedule,ledger:nextLedger,removed,effectiveAt:next.version.startAt};
 }
-module.exports={versionsOf,slotAt,nextLineup,appendPrograms,planMaintenance};
+module.exports={versionsOf,slotAt,nextLineup,appendPrograms,prepareProgramming,planMaintenance};

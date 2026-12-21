@@ -1,0 +1,269 @@
+'use strict';
+// Reconstruct a shared broadcast clock from the published lineup and confirmed skips.
+function liveKey(p) {
+  return p?.kind==='youtube'?'yt:'+p.videoId:p?.kind==='direct'?'url:'+p.url:'off';
+}
+function liveSlot(versions,t) {
+  let i=versions.length-1;
+  while(i>=0&&Date.parse(versions[i].startAt)>t)i--;
+  if(i<0)return null;
+  const v=versions[i],start=Date.parse(v.startAt),total=v.items.reduce((n,p)=>n+p.duration*1000,0);
+  if(!total)return null;
+  let at=start+Math.floor((t-start)/total)*total;
+  for(let j=0;j<v.items.length;j++){
+    const p=v.items[j],end=at+p.duration*1000;
+    if(t<end)return {p,index:j,items:v.items,start:at,end:Math.min(end,Date.parse(versions[i+1]?.startAt)||Infinity)};
+    at=end;
+  }
+  return null;
+}
+function effectiveSchedule(base,failures=[]) {
+  if(base?.schema!==1||!Array.isArray(base.versions)||!base.versions.length)throw Error('Invalid schedule');
+  const applied=base.appliedFailures||{};
+  const events=failures.filter(f=>/^[A-Za-z0-9_-]{11}$/.test(f.videoId||'')&&Number.isFinite(f.confirmedAt)&&f.confirmedAt>(applied[f.videoId]||0))
+    .sort((a,b)=>a.confirmedAt-b.confirmedAt);
+  if(!events.length)return base;
+  const versions=[],removed=new Map();
+  const allowed=p=>p.kind!=='off'&&!(p.kind==='youtube'&&removed.has(p.videoId)&&
+    (Date.parse(p.addedAt)||0)<=removed.get(p.videoId));
+  const off=()=>[{kind:'off',title:'Off air',duration:60}];
+  const put=(t,items)=>{
+    const v={startAt:new Date(t).toISOString(),items:items.length?items:off()};
+    if(versions.length&&Date.parse(versions.at(-1).startAt)===t)versions[versions.length-1]=v;
+    else versions.push(v);
+  };
+  // Keep a playing program until its end when the lineup changes. A failed
+  // current program ends at the report time and its successor starts there.
+  const rebase=(t,desired,failedId)=>{
+    while(versions.length&&Date.parse(versions.at(-1).startAt)>t)versions.pop();
+    const slot=liveSlot(versions,t);
+    if(!slot){put(t,desired);return}
+    if(slot.p.kind==='off'){put(t,desired);return}
+    const keys=new Set(desired.map(liveKey)),current=liveKey(slot.p);
+    const ordered=[...slot.items.slice(slot.index+1),...slot.items.slice(0,slot.index+1)];
+    const seen=new Set(),after=[];
+    for(const p of [...ordered,...desired]){
+      const k=liveKey(p);
+      if(keys.has(k)&&!seen.has(k)&&k!==current){seen.add(k);after.push(desired.find(x=>liveKey(x)===k))}
+    }
+    const sameFailed=slot.p.kind==='youtube'&&slot.p.videoId===failedId;
+    const currentItem=desired.find(p=>liveKey(p)===current);
+    if(sameFailed){put(t,after);return}
+    if(t===slot.start){
+      put(t,currentItem?[currentItem,...after]:after);return;
+    }
+    const following=currentItem?[...after,currentItem]:after;
+    put(slot.end,following);
+  };
+  let ei=0,changed=false;
+  for(let bi=0;bi<base.versions.length;bi++){
+    const b=base.versions[bi],start=Date.parse(b.startAt),end=Date.parse(base.versions[bi+1]?.startAt)||Infinity;
+    if(!Number.isFinite(start)||end<=start)throw Error('Invalid version');
+    let atStartFailure=null;
+    while(ei<events.length&&events[ei].confirmedAt<=start){
+      const f=events[ei++];removed.set(f.videoId,f.confirmedAt);changed=true;
+      if(f.confirmedAt===start)atStartFailure=f.videoId;
+    }
+    if(!versions.length)put(start,changed?b.items.filter(allowed):b.items);
+    else if(!changed)put(start,b.items);
+    else rebase(start,b.items.filter(allowed),atStartFailure);
+    while(ei<events.length&&events[ei].confirmedAt<end){
+      const f=events[ei++];removed.set(f.videoId,f.confirmedAt);changed=true;
+      rebase(f.confirmedAt,b.items.filter(allowed),f.videoId);
+    }
+  }
+  return {...base,versions,appliedFailures:{...applied,...Object.fromEntries(events.map(f=>[f.videoId,f.confirmedAt]))}};
+}
+
+const SITE_ORIGIN = 'https://ravynloony.github.io';
+const TTL_SECONDS = 120;
+const headers = {
+  'Access-Control-Allow-Origin': SITE_ORIGIN,
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type',
+  'Access-Control-Max-Age': '3600',
+  'Cache-Control': 'no-store',
+  'Content-Type': 'application/json; charset=utf-8',
+  'Vary': 'Origin',
+  'X-Content-Type-Options': 'nosniff'
+};
+const json = (body, status = 200) => new Response(JSON.stringify(body), {status, headers});
+
+const MINUTE=60000;
+const RETENTION=30*86400000;
+const SCHEDULE_URL='https://raw.githubusercontent.com/RavynLoony/binge-bones-tv/main/schedule.json';
+let historyReady;
+function ensureHistory(db){
+  if(!historyReady)historyReady=db.prepare('CREATE TABLE IF NOT EXISTS airing_minutes (minute INTEGER PRIMARY KEY, seen INTEGER NOT NULL DEFAULT 0, video_id TEXT, start_ms INTEGER, end_ms INTEGER)').run().catch(e=>{historyReady=null;throw e});
+  return historyReady;
+}
+function airingAt(data, now){
+  if(data.schema!==1 || !Array.isArray(data.versions))throw Error('Invalid schedule');
+  let chosen=null, next=Infinity, previous=-Infinity;
+  for(const v of data.versions){
+    const start=Date.parse(v.startAt);
+    if(!Number.isFinite(start)||start<=previous||!Array.isArray(v.items)||!v.items.length)throw Error('Invalid schedule');
+    previous=start;
+    if(start<=now)chosen={...v,start};else {next=start;break;}
+  }
+  if(!chosen)return null;
+  if(chosen.items.some(p=>!Number.isInteger(p.duration)||p.duration<=0||p.duration>604800))throw Error('Invalid duration');
+  const total=chosen.items.reduce((sum,p)=>sum+p.duration*1000,0);
+  let start=chosen.start+Math.floor((now-chosen.start)/total)*total;
+  for(const p of chosen.items){
+    const end=Math.min(start+p.duration*1000,next);
+    if(now<end){
+      if(p.kind!=='youtube'||!/^[a-zA-Z0-9_-]{11}$/.test(p.videoId||''))return null;
+      return {id:p.videoId,start,end};
+    }
+    start+=p.duration*1000;
+  }
+  return null;
+}
+async function monitor(event,env){
+  const scheduled=event.scheduledTime,now=Date.now();
+  if(now-scheduled>60000||now<scheduled-5000)return false;
+  const bucket=Math.floor(scheduled/MINUTE);
+  await ensureHistory(env.DB);
+  const existing=await env.DB.prepare('SELECT video_id FROM airing_minutes WHERE minute=?').bind(bucket).first();
+  if(existing?.video_id)return true;
+  const res=await fetch(SCHEDULE_URL+'?monitor='+bucket,{cf:{cacheTtl:0}});
+  if(!res.ok)throw Error('Schedule unavailable');
+  const slot=airingAt(effectiveSchedule(await res.json(),await confirmedFailures(env.DB)),scheduled);
+  if(!slot)return false;
+  const count=await env.DB.prepare('SELECT COUNT(*) AS watching FROM viewers WHERE expires_at>?').bind(Math.floor(now/1000)).first();
+  await env.DB.prepare('INSERT INTO airing_minutes (minute, seen, video_id, start_ms, end_ms) VALUES (?,?,?,?,?) ON CONFLICT(minute) DO UPDATE SET seen=MAX(airing_minutes.seen,excluded.seen),video_id=excluded.video_id,start_ms=excluded.start_ms,end_ms=excluded.end_ms').bind(bucket,Number(count.watching)>0?1:0,slot.id,slot.start,slot.end).run();
+  if(bucket%1440===0)await env.DB.prepare('DELETE FROM airing_minutes WHERE minute<?').bind(Math.floor((now-RETENTION)/MINUTE)).run();
+  return true;
+}
+let healthReady;
+function ensureHealth(db){
+  if(!healthReady)healthReady=db.prepare('CREATE TABLE IF NOT EXISTS monitor_runs (source TEXT PRIMARY KEY, last_at INTEGER NOT NULL, scheduled_at INTEGER NOT NULL)').run().catch(e=>{healthReady=null;throw e});
+  return healthReady;
+}
+async function recordMonitor(db,source,scheduled){
+  await ensureHealth(db);
+  await db.prepare('INSERT INTO monitor_runs (source,last_at,scheduled_at) VALUES (?,?,?) ON CONFLICT(source) DO UPDATE SET last_at=excluded.last_at,scheduled_at=excluded.scheduled_at').bind(source,Date.now(),scheduled).run();
+}
+async function monitorHealth(db){
+  await ensureHealth(db);
+  const r=await db.prepare('SELECT source,last_at,scheduled_at FROM monitor_runs').all();
+  return {schema:1,runs:r.results};
+}
+
+async function history(env){
+  await ensureHistory(env.DB);
+  const now=Date.now();
+  const report=await env.DB.prepare('WITH sampled AS (SELECT minute,video_id,start_ms,end_ms,LAG(minute) OVER(ORDER BY minute) AS prev_minute,LEAD(minute) OVER(ORDER BY minute) AS next_minute FROM airing_minutes WHERE video_id IS NOT NULL) SELECT a.video_id,a.start_ms,a.end_ms,COUNT(*) AS samples,MIN(a.minute) AS first_minute,MAX(a.minute) AS last_minute,MIN(a.prev_minute) AS before_minute,MAX(a.next_minute) AS after_minute,MAX(CASE WHEN a.prev_minute IS NULL OR a.next_minute IS NULL OR a.minute-a.prev_minute>6 OR a.next_minute-a.minute>6 THEN 1 ELSE 0 END) AS gap,(SELECT COALESCE(MAX(v.seen),0) FROM airing_minutes v WHERE v.minute BETWEEN (a.start_ms/60000)-2 AND ((a.end_ms-1)/60000)) AS watched FROM sampled a WHERE a.start_ms>=? AND a.end_ms<=? GROUP BY a.video_id,a.start_ms,a.end_ms ORDER BY a.start_ms DESC LIMIT 3000').bind(now-RETENTION,now-180000).all();
+  const latest=await env.DB.prepare('SELECT MAX(minute) AS minute FROM airing_minutes WHERE video_id IS NOT NULL').first();
+  return {schema:1,latestSample:latest.minute===null?null:Number(latest.minute)*MINUTE,airings:report.results.map(a=>{const first=Math.ceil(a.start_ms/MINUTE),last=Math.floor((a.end_ms-1)/MINUTE),expected=last-first+1;return {videoId:a.video_id,startAt:new Date(a.start_ms).toISOString(),endAt:new Date(a.end_ms).toISOString(),complete:expected>0&&a.samples>0&&a.gap===0&&a.before_minute!==null&&a.after_minute!==null&&a.before_minute*MINUTE<=a.start_ms&&a.after_minute*MINUTE>=a.end_ms&&a.first_minute>=first&&a.last_minute<=last,watched:Number(a.watched)>0}})};
+}
+
+
+let failuresReady;
+function ensureFailures(db){
+  if(!failuresReady)failuresReady=db.prepare('CREATE TABLE IF NOT EXISTS source_failures (video_id TEXT PRIMARY KEY, code INTEGER NOT NULL, reported_at INTEGER NOT NULL, checked_at INTEGER NOT NULL DEFAULT 0, confirmed_at INTEGER)').run().catch(e=>{failuresReady=null;throw e});
+  return failuresReady;
+}
+async function verifySource(id){
+  const url='https://www.youtube.com/oembed?format=json&url='+encodeURIComponent('https://www.youtube.com/watch?v='+id);
+  try{
+    const r=await fetch(url,{signal:AbortSignal.timeout(10000),cf:{cacheTtl:0}});
+    if(r.status===401||r.status===404)return true;
+    if(!r.ok)return false;
+    const e=await fetch('https://www.youtube.com/embed/'+id,{signal:AbortSignal.timeout(10000),cf:{cacheTtl:0}});
+    if(!e.ok)return false;
+    const body=await e.text();
+    return body.includes(id)&&/Playback on other websites has been disabled by the video owner|Embedding disabled by owner/i.test(body);
+  }catch{return false}
+}
+async function checkFailure(db,id){
+  const now=Date.now();
+  const claim=await db.prepare('UPDATE source_failures SET checked_at=? WHERE video_id=? AND confirmed_at IS NULL AND checked_at<=?').bind(now,id,now-300000).run();
+  if(!claim.meta.changes)return;
+  if(await verifySource(id))await db.prepare('UPDATE source_failures SET confirmed_at=? WHERE video_id=? AND checked_at=?').bind(Date.now(),id,now).run();
+}
+async function confirmedFailures(db){
+  await ensureFailures(db);
+  const rows=await db.prepare('SELECT video_id,confirmed_at FROM source_failures WHERE confirmed_at IS NOT NULL').all();
+  return rows.results.map(r=>({videoId:r.video_id,confirmedAt:r.confirmed_at}));
+}
+async function loadLiveSchedule(env){
+  const bucket=Math.floor(Date.now()/15000);
+  const r=await fetch(SCHEDULE_URL+'?live='+bucket,{cf:{cacheTtl:15,cacheEverything:true}});
+  if(!r.ok)throw Error('Schedule unavailable');
+  return effectiveSchedule(await r.json(),await confirmedFailures(env.DB));
+}
+function recentSchedule(schedule,now=Date.now()){
+  let i=schedule.versions.length-1;
+  while(i>0&&Date.parse(schedule.versions[i].startAt)>now)i--;
+  return {...schedule,versions:schedule.versions.slice(i)};
+}
+async function reportFailure(request,env){
+  if(request.headers.get('Origin')!==SITE_ORIGIN)return json({error:'Forbidden'},403);
+  if(Number(request.headers.get('Content-Length')||0)>256)return json({error:'Request too large'},413);
+  const body=await request.text();if(body.length>256)return json({error:'Request too large'},413);
+  let data;try{data=JSON.parse(body)}catch{return json({error:'Invalid request'},400)}
+  if(!data||!/^[A-Za-z0-9_-]{11}$/.test(data.videoId||'')||![100,101,150].includes(data.code))return json({error:'Invalid report'},400);
+  const schedule=await loadLiveSchedule(env),now=Date.now(),slot=liveSlot(schedule.versions,now);
+  const reportedAt=Number.isFinite(data.failedAt)&&data.failedAt<=now&&data.failedAt>=now-60000?data.failedAt:now;
+  const reportedSlot=liveSlot(schedule.versions,reportedAt);
+  if(reportedSlot?.p.kind!=='youtube'||reportedSlot.p.videoId!==data.videoId){
+    const known=(await confirmedFailures(env.DB)).some(f=>f.videoId===data.videoId&&now-f.confirmedAt<60000);
+    if(known)return json({confirmed:true,schedule:recentSchedule(schedule,now)});
+    return json({error:'Program is not on air'},409);
+  }
+  // YouTube error 100 means missing/private. 101 and 150 mean embedding is denied.
+  // Record the validated on-air failure immediately so every viewer shares the skip.
+  await env.DB.prepare('INSERT INTO source_failures (video_id,code,reported_at,checked_at,confirmed_at) VALUES (?,?,?,?,?) ON CONFLICT(video_id) DO UPDATE SET code=excluded.code,reported_at=excluded.reported_at,checked_at=excluded.checked_at,confirmed_at=excluded.confirmed_at WHERE source_failures.confirmed_at IS NULL OR source_failures.confirmed_at<?')
+    .bind(data.videoId,data.code,now,now,now,reportedSlot.start).run();
+  const updated=await loadLiveSchedule(env);
+  return json({confirmed:true,schedule:recentSchedule(updated)});
+}
+async function failureList(env){
+  await ensureFailures(env.DB);
+  const pending=await env.DB.prepare('SELECT video_id FROM source_failures WHERE confirmed_at IS NULL AND checked_at<=? AND reported_at>? LIMIT 3').bind(Date.now()-300000,Date.now()-86400000).all();
+  for(const row of pending.results)await checkFailure(env.DB,row.video_id);
+  const rows=await env.DB.prepare('SELECT video_id,confirmed_at FROM source_failures WHERE confirmed_at IS NOT NULL').all();
+  return rows.results.map(r=>({videoId:r.video_id,confirmedAt:r.confirmed_at}));
+}
+
+export default {
+  async scheduled(event,env){if(await monitor(event,env))await recordMonitor(env.DB,'cron',event.scheduledTime)},
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if(url.pathname==='/live-schedule'&&request.method==='GET'){try{return json(recentSchedule(await loadLiveSchedule(env)))}catch{return json({error:'Live schedule unavailable'},503)}}
+    if(url.pathname==='/monitor-health'&&request.method==='GET'){try{return json(await monitorHealth(env.DB))}catch{return json({error:'Health unavailable'},503)}}
+    if(url.pathname==='/source-failure'&&request.method==='POST'){try{return await reportFailure(request,env)}catch{return json({error:'Source verification unavailable'},503)}}
+    if(url.pathname==='/source-failures'&&request.method==='GET'){try{return json({failures:await failureList(env)})}catch{return json({error:'Source history unavailable'},503)}}
+    if(url.pathname==='/monitor'&&request.method==='GET'){try{const scheduled=Math.floor(Date.now()/MINUTE)*MINUTE;if(await monitor({scheduledTime:scheduled},env))await recordMonitor(env.DB,'http',scheduled);return json({ok:true})}catch{return json({error:'Monitoring unavailable'},503)}}
+    if(url.pathname==='/history'&&request.method==='GET'){try{return json(await history(env))}catch{return json({error:'Airing history unavailable'},503)}}
+    if (url.pathname !== '/presence') return json({status:'Binge Bones TV viewer presence'});
+    const origin = request.headers.get('Origin');
+    if (origin && origin !== SITE_ORIGIN) return json({error:'Forbidden'},403);
+    if (request.method === 'OPTIONS') return new Response(null,{status:204,headers});
+    if (request.method !== 'GET' && request.method !== 'POST') return json({error:'Method not allowed'},405);
+    const now = Math.floor(Date.now()/1000);
+    try {
+      if (request.method === 'POST') {
+        if (origin !== SITE_ORIGIN) return json({error:'Forbidden'},403);
+        const length = Number(request.headers.get('Content-Length') || '0');
+        if (length > 256) return json({error:'Request too large'},413);
+        const body = await request.text();
+        if (body.length > 256) return json({error:'Request too large'},413);
+        let data;try {data=JSON.parse(body)}catch{return json({error:'Invalid request'},400)}
+        if (!data || typeof data.id !== 'string' || !/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(data.id) || typeof data.active !== 'boolean') return json({error:'Invalid session'},400);
+        const id=data.id.toLowerCase();
+        if (data.active) {
+          await ensureHistory(env.DB);
+          await env.DB.batch([env.DB.prepare('INSERT INTO viewers (session_id, expires_at) VALUES (?, ?) ON CONFLICT(session_id) DO UPDATE SET expires_at=excluded.expires_at').bind(id,now+TTL_SECONDS),env.DB.prepare('INSERT INTO airing_minutes (minute,seen) VALUES (?,1) ON CONFLICT(minute) DO UPDATE SET seen=1').bind(Math.floor(now/60))]);
+        } else {
+          await env.DB.prepare('DELETE FROM viewers WHERE session_id=?').bind(id).run();
+        }
+        await env.DB.prepare('DELETE FROM viewers WHERE expires_at<=?').bind(now).run();
+      }
+      const result=await env.DB.prepare('SELECT COUNT(*) AS watching FROM viewers WHERE expires_at>?').bind(now).first();
+      return json({watching:Number(result.watching),ttl:TTL_SECONDS});
+    } catch {return json({error:'Viewer count unavailable'},503)}
+  }
+};

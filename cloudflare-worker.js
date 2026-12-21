@@ -261,7 +261,7 @@ export default {
   },
   async fetch(request, env) {
     const url = new URL(request.url);
-    if(url.pathname==='/live-schedule'&&request.method==='GET'){try{return json(recentSchedule(await loadLiveSchedule(env)))}catch{return json({error:'Live schedule unavailable'},503)}}
+    if(url.pathname==='/live-schedule'&&request.method==='GET'){try{return json({...recentSchedule(await loadLiveSchedule(env)),serverNow:Date.now()})}catch{return json({error:'Live schedule unavailable'},503)}}
     if(url.pathname==='/monitor-health'&&request.method==='GET'){try{return json(await monitorHealth(env.DB))}catch{return json({error:'Health unavailable'},503)}}
     if(url.pathname==='/playback-error'&&request.method==='POST'){try{return await reportPlayback(request,env)}catch{return json({error:'Playback report unavailable'},503)}}
     if(url.pathname==='/playback-errors'&&request.method==='GET'){try{return json(await playbackErrors(env.DB))}catch{return json({error:'Playback history unavailable'},503)}}

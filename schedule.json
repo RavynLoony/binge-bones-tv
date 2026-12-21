@@ -19040,6 +19040,13 @@
           "duration": 6599,
           "kind": "youtube",
           "addedAt": "2026-12-21T20:15:29.172Z"
+        },
+        {
+          "title": "Being Bridget Jones (2020)",
+          "videoId": "kb02fXJfcMQ",
+          "duration": 3564,
+          "kind": "youtube",
+          "addedAt": "2026-12-21T20:15:29.172Z"
         }
       ],
       "specials": [
@@ -19092,6 +19099,16 @@
             "yt:Ak2U-DBRnzQ"
           ],
           "checkedAt": 1797879751800
+        },
+        {
+          "at": 1797942213172,
+          "day": "2026-12-22",
+          "id": 348,
+          "key": "yt:kb02fXJfcMQ",
+          "keys": [
+            "yt:kb02fXJfcMQ"
+          ],
+          "checkedAt": 1797879970142
         }
       ]
     }

@@ -305,7 +305,7 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
   };
   // A ready iframe may still be stalled at 0:00. Only a real pause
   // or autoplay block needs the viewer to press Play.
-  let lastAt=null, lastMove=stationNow();
+  let lastAt=null, lastMove=stationNow(), lastSample=lastMove;
   checkPlayer=()=>{
     if(!valid()||reconnecting||failed||!playerReady)return;
     const now=stationNow();let state;
@@ -320,10 +320,14 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
     if(state===1){
       let at;try{at=player.getCurrentTime()}catch{recover('connection');return}
       if(Number.isFinite(at)){
-        if(lastAt!==null&&at>lastAt&&at-lastAt<5){
+        // Delayed browser ticks can span more than five seconds of real
+        // playback. Keep rejecting large seeks between closely spaced ticks.
+        const elapsed=Math.max(0,now-lastSample)/1000;
+        const delta=at-lastAt;
+        if(lastAt!==null&&delta>0&&(delta<5||Math.abs(delta-elapsed)<=2)){
           recordProgress();lastMove=now;
         }
-        lastAt=at;
+        lastAt=at;lastSample=now;
       }
     }
     if(now-lastMove>=12000)recover('timeout');
@@ -353,8 +357,11 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
     mount.replaceChildren(host);
     player=new YT.Player(host,{...options,events:{
       onReady:e=>{
-        if(!valid()||failed||reconnecting)return;
+        if(!valid()||failed||reconnecting||playerReady)return;
         playerReady=true;
+        // The iframe has its own readiness deadline. A slow iframe must
+        // not consume the time available for the first media frames.
+        lastMove=lastSample=stationNow();
         e.target.setVolume(volume*100);
         if(muted)e.target.mute();
         if(captionsOn)applyYTCaption(e.target,true);

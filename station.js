@@ -114,7 +114,7 @@ function position(versions,t) {
   throw Error('Invalid broadcast position');
 }
 let details={},detailsVersion=0,clockAnchor=null,fallback=null,fallbackSlot='';
-const fallbackTried=new Set(),reports=new Map();
+const fallbackTried=new Set(),reports=new Map(),reconnected=new Set();
 function stationNow(){
   return clockAnchor?clockAnchor.server+(performance.now()-clockAnchor.mono):Date.now();
 }
@@ -284,7 +284,7 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
   captionLabels();
   stopMedia();active=pos.key;failed='';$('notice').textContent='';
   if(!pos.p||pos.p.kind==='off'){show(pos.p?.title||'Off air');return}
-  let started=false,stableTimer;
+  let started=false,stableTimer,reconnecting=false;
   const myGeneration=generation,valid=()=>on&&generation===myGeneration&&active===pos.key;
   show('Tuning in…');mediaType=pos.p.kind;
   if(pos.p.kind==='direct'){
@@ -311,7 +311,17 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
       },
       onAutoplayBlocked:()=>{if(valid()){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay',started)}},
       onError:e=>{
-        if(!valid())return;
+        if(!valid()||reconnecting)return;
+        if(e.data===5&&!reconnected.has(pos.key)&&pos.end-stationNow()>5000){
+          if(reconnected.size>200)reconnected.clear();
+          reconnected.add(pos.key);reconnecting=true;
+          reportPlaybackError(pos,5,started);
+          show('Reconnecting to this program…');
+          setTimeout(()=>{if(valid()){
+            const now=stationNow();tune(playbackPosition(position(versions,now),now));
+          }},1000);
+          return;
+        }
         if([100,101,150].includes(e.data)){
           reportPlaybackError(pos,e.data,started);reportSourceFailure(pos,e.data);return;
         }

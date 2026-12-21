@@ -19047,6 +19047,13 @@
           "duration": 3564,
           "kind": "youtube",
           "addedAt": "2026-12-21T20:15:29.172Z"
+        },
+        {
+          "title": "Vader: A Star Wars Theory Fan Series: The Amethyst Blade (2020) (S01E02)",
+          "videoId": "gEL8aHfSk-4",
+          "duration": 182,
+          "kind": "youtube",
+          "addedAt": "2026-12-21T20:15:29.172Z"
         }
       ],
       "specials": [
@@ -19109,6 +19116,16 @@
             "yt:kb02fXJfcMQ"
           ],
           "checkedAt": 1797879970142
+        },
+        {
+          "at": 1797945777172,
+          "day": "2026-12-22",
+          "id": 349,
+          "key": "yt:gEL8aHfSk-4",
+          "keys": [
+            "yt:gEL8aHfSk-4"
+          ],
+          "checkedAt": 1797880251225
         }
       ]
     }

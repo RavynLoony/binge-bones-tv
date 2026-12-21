@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const s=fs.readFileSync('station.js','utf8');
 function setup(search=""){
   const timers=[],opened=[],nodes={},players=[];
-  const el=()=>({addEventListener(){},setAttribute(){},replaceChildren(){},removeAttribute(){},pause(){},load(){},classList:{toggle(){}}});
+  const el=()=>({addEventListener(){},setAttribute(k,v){this[k]=v},replaceChildren(){},removeAttribute(k){delete this[k]},pause(){},load(){},classList:{toggle(){}}});
   const frames=[],reports=[];
   const ctx={URLSearchParams,document:{getElementById:id=>nodes[id]??=el(),createElement:tag=>{const e=el();if(tag==="iframe")frames.push(e);return e},addEventListener(){}},
     location:{search,origin:'https://ravynloony.github.io'},navigator:{userAgent:'other'},fetch:(url,opts)=>{reports.push([url,JSON.parse(opts.body)]);return new Promise(()=>{})},
@@ -30,7 +30,12 @@ test('error 5 switches embeds once at the same live offset without leaving the c
   assert.equal(src.searchParams.get('start'),'529');
   assert.equal(src.searchParams.get('origin'),ctx.location.origin);
   assert.equal(src.searchParams.get('enablejsapi'),'1');
-  assert.equal(players[1].playerVars.autoplay,1);
+  assert.equal(players[1].playerVars.autoplay,0);
+  ctx.now=531000;
+  let load;
+  players[1].events.onReady({target:{setVolume(){},loadVideoById(p){load=p}}});
+  assert.equal(load.videoId,'4EWEfQegP5w');
+  assert.equal(load.startSeconds,531);
   players[0].events.onError({data:150});
   players[1].events.onError({data:5});
   await Promise.resolve();
@@ -66,10 +71,12 @@ test('late error honors the next slot at its exact boundary',async()=>{
   assert.equal(players[1].videoId,'By6ImJQjo3Q');
   assert.equal(players[1].playerVars.start,0);
 });
-test('unready embed stops tuning after 12 seconds',async()=>{
+test('unready embed has one bounded retry',async()=>{
   const {run,nodes,timers}=setup();
   await run('tune()');
   timers.find(t=>t.ms===12000).fn();
+  await Promise.resolve();
+  timers.at(-1).fn();
   assert.equal(nodes.start.textContent,'Retry signal');
 });
 test('autoplay block exposes controls without changing programs',async()=>{
@@ -79,4 +86,51 @@ test('autoplay block exposes controls without changing programs',async()=>{
   assert.equal(nodes.overlay.hidden,true);
   assert.equal(players.length,1);
   assert.equal(opened.length,0);
+});
+test('a ready but buffering iframe is not a viewer and switches once after 12s',async()=>{
+  const {run,nodes,players,reports,ctx}=setup('?xbox=1');
+  await run('tune()');
+  const p=players[0];
+  p.getPlayerState=()=>3;
+  p.events.onReady({target:{setVolume(){}}});
+  ctx.now+=11999;
+  run('checkPlayer()');
+  assert.equal(players.length,1);
+  ctx.now+=1;
+  run('checkPlayer()');
+  await Promise.resolve();
+  assert.equal(players.length,2);
+  assert.equal(players[1].playerVars.start,512);
+  assert.equal(reports[0][1].reason,'timeout');
+  assert.equal(nodes.power['data-played-at'],undefined);
+  assert.ok(reports.every(([url])=>url.endsWith('/playback-error')));
+});
+test('a genuine user pause waits and resumption counts only time advancing',async()=>{
+  const {run,nodes,players,ctx}=setup();
+  await run('tune()');
+  const p=players[0];
+  p.events.onReady({target:{setVolume(){}}});
+  p.getPlayerState=()=>2;
+  p.events.onStateChange({data:2,target:p});
+  ctx.now+=30000;
+  run('checkPlayer()');
+  assert.equal(players.length,1);
+  assert.equal(nodes.power['data-played-at'],undefined);
+  p.getPlayerState=()=>1;
+  p.getCurrentTime=()=>ctx.now/1000;
+  p.events.onStateChange({data:1,target:p});
+  run('checkPlayer()');
+  ctx.now+=1000;
+  run('checkPlayer()');
+  assert.ok(Number(nodes.power['data-played-at'])>0);
+  run('stopMedia()');
+  assert.equal(nodes.power['data-played-at'],undefined);
+});
+test('preview keeps simulated failures out of production logs',async()=>{
+  const {run,players,reports}=setup('?xbox=1&preview=1');
+  await run('tune()');
+  players[0].events.onError({data:5});
+  await Promise.resolve();
+  players[1].events.onError({data:150});
+  assert.equal(reports.length,0);
 });

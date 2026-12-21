@@ -19075,6 +19075,13 @@
           "duration": 362,
           "kind": "youtube",
           "addedAt": "2026-12-21T20:15:29.172Z"
+        },
+        {
+          "title": "A Smiling Woman Christmas (2021)",
+          "videoId": "1sCBEzxF_K4",
+          "duration": 248,
+          "kind": "youtube",
+          "addedAt": "2026-12-21T20:15:29.172Z"
         }
       ],
       "specials": [
@@ -19177,6 +19184,16 @@
             "yt:ONy6Tzse5yU"
           ],
           "checkedAt": 1797881059565
+        },
+        {
+          "at": 1797950716172,
+          "day": "2026-12-22",
+          "id": 353,
+          "key": "yt:1sCBEzxF_K4",
+          "keys": [
+            "yt:1sCBEzxF_K4"
+          ],
+          "checkedAt": 1797883453546
         }
       ]
     }

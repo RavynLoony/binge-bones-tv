@@ -114,7 +114,10 @@ function position(versions,t) {
   throw Error('Invalid broadcast position');
 }
 let details={},detailsVersion=0,clockAnchor=null,fallback=null,fallbackSlot='';
-const fallbackTried=new Set(),reports=new Map(),reconnected=new Set();
+const fallbackTried=new Set(),reports=new Map();
+// Xbox Edge can present a desktop user agent. The console link opts in explicitly.
+const xboxMode=/Xbox/i.test(navigator.userAgent)||/(?:^|[?&])xbox=1(?:&|$)/.test(location.search||'');
+let preferPrivacy=xboxMode;
 function stationNow(){
   return clockAnchor?clockAnchor.server+(performance.now()-clockAnchor.mono):Date.now();
 }
@@ -226,7 +229,7 @@ function sendFailure(id,code,when,pos){
   }).then(r=>{if(!r.ok)throw Error('Report unavailable');return r.json()}).then(result=>{
     reports.set(id,'done');
     if(result.confirmed&&result.schedule){installSchedule(result.schedule);refresh()}
-    else {reports.delete(id);if(on&&active===pos.key)signalError(pos.key,'This source could not be verified. Retry this program or open its YouTube link.')}
+    else {reports.delete(id);if(on&&active===pos.key)signalError(pos.key,'This source could not be verified. Retry this program.')}
   }).catch(()=>{
     reports.delete(id);
     // A failed report never blocks local playback. Retry while it can be verified.
@@ -250,25 +253,15 @@ function reportPlaybackError(pos,reason,started=false){
   const code=typeof reason==='number'?('error_'+([2,5,100,101,150].includes(reason)?reason:'other')):(known.includes(reason)?reason:'error_other');
   fetch('https://binge-bones-live.ravyngranholm.workers.dev/playback-error',{
     method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
-    body:JSON.stringify({videoId:pos.p.videoId,reason:code,phase:started?'playing':'startup',device:/Xbox/i.test(navigator.userAgent)?'xbox':'other'}),
+    body:JSON.stringify({videoId:pos.p.videoId,reason:code,phase:started?'playing':'startup',device:xboxMode?'xbox':'other'}),
     cache:'no-store',keepalive:true
   }).catch(()=>{});
-}
-let externalSlot='';
-function openCurrentProgram(){
-  const live=position(versions,stationNow());
-  if(live.key!==externalSlot||live.p?.kind!=='youtube'){tick();return}
-  const url='https://www.youtube.com/watch?v='+live.p.videoId+'&t='+Math.floor(live.offset)+'s';
-  window.open(url,'_blank','noopener,noreferrer');
 }
 function advancePlaybackFailure(pos,reason,started=false){
   if(!on||active!==pos.key||failed===pos.key)return;
   reportPlaybackError(pos,reason,started);
   if(reason==='autoplay'){promptNativeYTPlay();return}
-  externalSlot=pos.key;
-  failed=pos.key;needsGesture=false;
-  show('The embedded player failed. Open YouTube at the live point.','Open in YouTube');
-  $('notice').textContent='Return here for the next program at '+stamp(pos.end)+'.';
+  signalError(pos.key,'Playback interrupted. Rejoin this program live.');
 }
 function signalError(key,msg){if(active!==key||!on)return;failed=key;needsGesture=false;show(msg,'Retry signal');$('notice').textContent='The next scheduled program will still start on time.'}
 function ensureYT(){
@@ -283,10 +276,9 @@ function ensureYT(){
   return ytPromise;
 }
 function syncYT(p){try{p.seekTo(Math.max(0,position(versions,stationNow()).offset||0),true);p.playVideo()}catch{}}
-async function tune(pos=playbackPosition(position(versions,stationNow()),stationNow())){
+async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,retry=false){
   captionLabels();
   if(active!==pos.key)nativePlayOnly=false;
-  externalSlot='';
   stopMedia();active=pos.key;failed='';$('notice').textContent='';
   if(!pos.p||pos.p.kind==='off'){show(pos.p?.title||'Off air');return}
   let started=false,playerReady=false,stableTimer,reconnecting=false;
@@ -295,6 +287,17 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
   if(pos.p.kind==='direct'){
     video.hidden=false;video.src=pos.p.url;video.load();video.play().catch(()=>{if(valid()&&failed!==pos.key){needsGesture=true;show('Tap to start live playback','Watch live')}});return;
   }
+  // Only one automatic failover per tune. Always derive the ID and
+  // offset from the live clock, including when an error crosses a boundary.
+  const recover=reason=>{
+    if(!valid()||failed||reconnecting)return;
+    const live=position(versions,stationNow());
+    if(live.key!==pos.key){tune(live);return}
+    if(retry){advancePlaybackFailure(pos,reason,started);return}
+    reconnecting=true;
+    reportPlaybackError(pos,reason,started);
+    tune(live,!privacy,true);
+  };
   // Bound the whole startup, including the API download.
   setTimeout(()=>{
     if(!valid()||started||reconnecting||failed||needsGesture)return;
@@ -303,9 +306,24 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
   },12000);
   try{
     await ensureYT();if(!valid()||failed)return;
-    const mount=$('ytMount');mount.hidden=false;let host=document.createElement('div');mount.replaceChildren(host);
-    player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:nativePlayOnly?0:1,playsinline:1,start:Math.floor(playbackPosition(position(versions,stationNow()),stationNow()).offset||0),controls:1,disablekb:nativePlayOnly?0:1,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin},events:{
-      onReady:e=>{if(!valid()||failed)return;playerReady=true;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();if(captionsOn)applyYTCaption(e.target,true);if(nativePlayOnly&&!started)promptNativeYTPlay()},
+    const live=position(versions,stationNow());
+    if(live.key!==pos.key){tune(live);return}
+    const mount=$('ytMount');mount.hidden=false;
+    const params={autoplay:nativePlayOnly?0:1,playsinline:1,start:Math.floor(live.offset),controls:1,disablekb:0,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin};
+    const host=document.createElement(privacy?'iframe':'div');
+    const options={videoId:live.p.videoId,width:'100%',height:'100%',playerVars:params};
+    if(privacy){
+      // Attach the API to an existing privacy-enhanced iframe. Let the
+      // browser navigate it with the site origin and media permissions.
+      options.host='https://www.youtube-nocookie.com';
+      host.title=live.p.title;
+      host.referrerPolicy='strict-origin-when-cross-origin';
+      host.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';
+      host.src=options.host+'/embed/'+live.p.videoId+'?'+new URLSearchParams({...params,enablejsapi:1});
+    }
+    mount.replaceChildren(host);
+    player=new YT.Player(host,{...options,events:{
+      onReady:e=>{if(!valid()||failed)return;playerReady=true;e.target.setVolume(volume*100);if(muted)e.target.mute();if(captionsOn)applyYTCaption(e.target,true);if(nativePlayOnly&&!started)promptNativeYTPlay()},
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
       onStateChange:e=>{
         if(!valid()||reconnecting||failed)return;
@@ -319,7 +337,7 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
               if(!Number.isFinite(at)||Math.abs(at-live.offset)>2)e.target.seekTo(live.offset,true);
             }catch{}
           }
-          externalSlot='';started=true;if(captionsOn)applyYTCaption(e.target);
+          started=true;preferPrivacy=privacy;if(captionsOn)applyYTCaption(e.target);
           stableTimer=setTimeout(()=>{if(valid()&&e.target.getPlayerState()===1){consecutivePlaybackFailures=0;nativePlayOnly=false}},30000);
           needsGesture=false;$('overlay').hidden=true;$('notice').textContent=pos.key.startsWith('fallback:')?'Device fallback: '+pos.p.title+' · Returns to live at the next transition.':'';
         }else if(e.data===2&&!needsGesture){promptNativeYTPlay()}
@@ -331,25 +349,16 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
       onAutoplayBlocked:()=>{if(valid()&&!reconnecting&&!failed){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay',started)}},
       onError:e=>{
         if(!valid()||reconnecting||failed)return;
-        if(e.data===5&&!reconnected.has(pos.key)&&pos.end-stationNow()>5000){
-          if(reconnected.size>200)reconnected.clear();
-          reconnected.add(pos.key);reconnecting=true;
-          nativePlayOnly=true;
-          reportPlaybackError(pos,5,started);
-          show('Opening YouTube controls… Select Play to resume live.');
-          setTimeout(()=>{if(valid()){
-            const now=stationNow();tune(playbackPosition(position(versions,now),now));
-          }},1000);
-          return;
-        }
+        if(e.data===5){recover(5);return}
         if([100,101,150].includes(e.data)){
+          reconnecting=true;
           reportPlaybackError(pos,e.data,started);reportSourceFailure(pos,e.data);return;
         }
         advancePlaybackFailure(pos,e.data,started);
       }
     }});
 
-  }catch{if(valid())advancePlaybackFailure(pos,'connection')}
+  }catch{recover('connection')}
 }
 video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;directCaptions();const pos=playbackPosition(position(versions,stationNow()),stationNow());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});
 video.addEventListener('playing',()=>{if(on&&mediaType==='direct'){needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}});
@@ -377,7 +386,7 @@ function power(){
   else{stopMedia();active='';show('Television off','Turn on television')}
 }
 $('power').onclick=power;$('start').onclick=()=>{
-  if(!on){power();return}if(failed===active&&externalSlot===active){openCurrentProgram();return}if(failed===active){consecutivePlaybackFailures=0;nativePlayOnly=true;lastPlaybackFailureKey='';tune();return}
+  if(!on){power();return}if(failed===active){consecutivePlaybackFailures=0;nativePlayOnly=true;lastPlaybackFailureKey='';tune();return}
   if(needsGesture){needsGesture=false;if(mediaType==='youtube'&&player){promptNativeYTPlay();return}if(mediaType==='direct'){try{video.currentTime=playbackPosition(position(versions,stationNow()),stationNow()).offset}catch{}video.play().catch(()=>{needsGesture=true;show('Tap to start live playback','Watch live')});return}}
   tune();
 };

@@ -21338,6 +21338,13 @@
           "kind": "youtube",
           "videoId": "Rrdpce__FlM",
           "addedAt": "2026-12-22T00:31:33.172Z"
+        },
+        {
+          "title": "The Angry Video Game Nerd: Garfield (2022) (S16E06)",
+          "duration": 1575,
+          "kind": "youtube",
+          "videoId": "QYlAed4EaPc",
+          "addedAt": "2026-12-22T00:31:33.172Z"
         }
       ],
       "specials": [
@@ -21470,6 +21477,16 @@
             "yt:Rrdpce__FlM"
           ],
           "checkedAt": 1797895890039
+        },
+        {
+          "at": 1797960112172,
+          "day": "2026-12-22",
+          "id": 357,
+          "key": "yt:QYlAed4EaPc",
+          "keys": [
+            "yt:QYlAed4EaPc"
+          ],
+          "checkedAt": 1797896319540
         }
       ]
     }

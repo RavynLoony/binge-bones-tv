@@ -1,4 +1,5 @@
 'use strict';
+const {requireEmbeds}=require('./station-embed.js');
 // Shared clock rules for programming and maintenance. Versions remain immutable once on air.
 function versionsOf(schedule) {
   if(schedule?.schema!==1 || !Array.isArray(schedule.versions) || !schedule.versions.length) throw Error('Invalid schedule');
@@ -41,15 +42,27 @@ function nextLineup(schedule,now,lead=300000) {
   result.versions.push(version);
   return {schedule:result,version};
 }
-function appendPrograms(schedule,programs,now=Date.now()) {
-  const {schedule:result,version}=nextLineup(schedule,now);
-  for(const p of programs){
+async function appendPrograms(schedule,programs,now) {
+  if(!Array.isArray(programs)||!programs.length)throw Error('Supply at least one program');
+  const additions=copy(programs);
+  versionsOf(schedule);
+  const ids=new Set(schedule.versions.at(-1).items.filter(p=>p.kind==='youtube').map(p=>p.videoId));
+  for(const p of additions){
     if(!p||typeof p.title!=='string'||!p.title||!Number.isInteger(p.duration)||p.duration<1||p.duration>604800||
-       !['youtube','direct','off'].includes(p.kind)||(p.kind==='youtube'&&!/^[A-Za-z0-9_-]{11}$/.test(p.videoId||''))||
+       !['youtube','direct','off'].includes(p.kind)||(p.kind==='youtube'&&(typeof p.videoId!=='string'||!/^[A-Za-z0-9_-]{11}$/.test(p.videoId)))||
        (p.kind==='direct'&&new URL(p.url).protocol!=='https:'))throw Error('Invalid program');
-    if(version.items.some(x=>p.kind==='youtube'&&x.kind==='youtube'&&x.videoId===p.videoId))throw Error('Duplicate video');
+    if(p.kind==='youtube'){
+      if(ids.has(p.videoId))throw Error('Duplicate video');
+      ids.add(p.videoId);
+    }
+  }
+  // Only check requested additions. Plan the cutover after the network calls
+  // so a slow check cannot use an expired broadcast boundary.
+  await requireEmbeds(additions);
+  const {schedule:result,version}=nextLineup(schedule,now??Date.now());
+  for(const p of additions){
     version.items=version.items.filter(x=>x.kind!=='off');
-    version.items.push({...copy(p),addedAt:version.startAt});
+    version.items.push({...p,addedAt:version.startAt});
   }
   return result;
 }

@@ -12,9 +12,13 @@ A YouTube player error indicating a missing, private, or non-embeddable video im
 
 ## Programming from chat
 
-A video link from Ravyn requests that specific title. Verify the original release or episode air year and use the supplied upload's exact duration. Check embeddability when possible and use authorized or reusable uploads. Preserve the order in which titles were provided. Do not select extra programming.
+A video link from Ravyn requests that specific title. Verify the original release or episode air year and use the supplied upload's exact duration. Check every new YouTube upload for embedded playback before scheduling it. Use authorized or reusable uploads. Preserve the order in which titles were provided. Do not select extra programming.
 
-Read the latest schedule and its GitHub blob SHA before editing. Use `appendPrograms` from `station-queue.js` with the current time and the requested entries. The helper preserves past versions and the on-air program. Commit the resulting schedule with the current SHA, retrying from the latest version if another writer changed it. Do not append directly to an active version because that changes the clock's position on later cycles.
+Keep `station-add.js`, `station-queue.js` and `station-embed.js` together. Use `node station-add.js --check VIDEO_ID [VIDEO_ID ...]` to check uploads without changing any file. This reads the YouTube embed page with the station's referring origin. A public watch page or HTTP 200 alone is insufficient. Only an explicit positive preview for that exact ID passes. Permissions can change later, and a positive result cannot guarantee playback on every device.
+
+Report blocked uploads by title and ID. A temporary error or an unrecognized response means unverified. Keep both out of the lineup until verified, without retiring existing programs. For a mixed batch, submit the verified programs in the supplied order and identify any left out. Do not substitute another upload.
+
+Read the latest schedule and its GitHub blob SHA before editing. Run the checked addition command below or use `await appendPrograms(schedule, programs)` from `station-queue.js` in Node. This asynchronous helper checks each new YouTube ID and rejects the whole submission if any cannot be verified. Only write a successful result. The helper preserves past versions and the on-air program. Commit the resulting schedule with the current SHA, retrying from the latest version if another writer changed it. Do not append directly to an active version because that changes the clock's position on later cycles.
 
 For a local checkout, `node station-add.js '<program JSON>'` writes the updated schedule. An array of program objects is also accepted. Each program needs `title`, integer `duration` in seconds, and `kind` of `youtube` or `direct`. YouTube entries need `videoId`, and direct entries need an HTTPS `url`. Include the original year in the title and the season and episode when known. The helper prevents duplicate YouTube IDs.
 
@@ -22,7 +26,7 @@ For a local checkout, `node station-add.js '<program JSON>'` writes the updated 
 
 The viewer service at `binge-bones-live.ravyngranholm.workers.dev` supplies presence and measured airing history. The airing-health workflow is configured to sample the service every five minutes as an HTTP fallback. The Worker also supports Cloudflare scheduled triggers. Check `/monitor-health` for separate `cron` and `http` timestamps. Only a recent `cron` entry confirms the Cloudflare trigger ran. The workflow logs a warning when it has not been verified. GitHub can delay or skip scheduled runs, so this does not guarantee continuous coverage. The maintenance workflow reads its history, persists verified measurements in `airing-records.json`, and schedules retirements at a future program boundary. If the service is unavailable, it keeps programming rather than guessing. GitHub Actions schedules can be delayed, so a retirement may take effect after the third airing.
 
-Run `node --test station-queue.test.js station-live.test.js` to test rotation, immediate skips, and retirement rules. The deployed Worker source is in `cloudflare-worker.js`. Its live-clock helper must match `station-live.js`. The maintenance job retries if the branch changes while it is committing.
+Run `node --test station-queue.test.js station-live.test.js playback.test.js` to test upload checks, playback, rotation and retirement. The deployed Worker source is in `cloudflare-worker.js`. Its live-clock helper must match `station-live.js`. The maintenance job retries if the branch changes while it is committing.
 
 GitHub Pages public repositories expose source and program listings. Never put API keys in these files.
 

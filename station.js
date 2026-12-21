@@ -79,6 +79,7 @@ if(typeof globalThis!=='undefined')globalThis.BingeLive={liveKey,liveSlot,effect
 'use strict';
 const $ = id => document.getElementById(id);
 const video = $('video');
+const tuning = $('tuning') || $('notice');
 const stamp = t => new Date(t).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
 const dateStamp = t => new Date(t).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
 const duration = n => [Math.floor(n/3600),Math.floor(n%3600/60),n%60].map((v,i)=>i?String(v).padStart(2,'0'):String(v)).join(':');
@@ -161,7 +162,7 @@ function applyYTCaption(p,force=false){
 }
 function directCaptions(){for(const t of (video.textTracks||[])){if(t.kind==='captions'||t.kind==='subtitles')t.mode=captionsOn?'showing':'disabled'}}
 function toggleCaptions(){captionsOn=!captionsOn;captionLabels();if(mediaType==='youtube'){if(on&&ready)tune();}else if(mediaType==='direct'){directCaptions();$('notice').textContent=captionsOn&&!video.textTracks.length?'No caption tracks available for this program.':''}}
-function show(message,button=null){$('message').textContent=message;$('start').hidden=!button;$('start').textContent=button||'';$('overlay').hidden=false}
+function show(message,button=null){tuning.textContent='';$('message').textContent=message;$('start').hidden=!button;$('start').textContent=button||'';$('overlay').hidden=false}
 function renderSynopsis(prefix,p){
   const summary=$(prefix+'Summary'),link=$(prefix+'Source'),d=p?.videoId?details[p.videoId]:null;
   summary.textContent=d?.summary?(d.excerpt?'“'+d.summary+'”':d.summary):'';
@@ -193,6 +194,7 @@ function renderGuide(pos){
   $('guide').replaceChildren(...nodes);
 }
 function stopMedia(){
+  tuning.textContent='';
   $('notice').textContent='';
   checkPlayer=null;lastSync=-Infinity;$('power').removeAttribute('data-played-at');
   generation++;mediaType='';needsGesture=false;video.pause();video.removeAttribute('src');video.load();video.hidden=true;
@@ -251,7 +253,7 @@ function reportSourceFailure(pos,code){
 }
 function promptNativeYTPlay(){
   needsGesture=true;$('overlay').hidden=true;
-  $('notice').textContent='Press Play inside the YouTube player to continue.';
+  tuning.textContent='Press Play inside the YouTube player to continue.';
 }
 function reportPlaybackError(pos,reason,started=false){
   if(previewOnly||!pos.p?.videoId)return;
@@ -296,7 +298,8 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
   // Mount the native YouTube frame synchronously on consoles and retries.
   // The frame can start even before the control API finishes downloading.
   const nativeFrame=xboxMode||retry||nativePlayOnly||privacy;
-  let waiting=false,frame=null;
+  let waiting=false,frame=null,playRequested=false;
+  const loadingText=retry?'Reconnecting live…':'Joining live…';
   function waitForMedia(reason){
     if(waiting||!valid()||failed||reconnecting)return;
     waiting=true;
@@ -304,15 +307,15 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
     // A timeout isn't a terminal player error. Keep the controls visible,
     // listen for late playback, and offer a manual reconnect outside the frame.
     $('overlay').hidden=true;
-    const notice=$('notice'),button=document.createElement('button');
+    const button=document.createElement('button');
     button.textContent='Reconnect live';
     button.onclick=()=>{
       if(valid()&&waiting)tune(position(versions,stationNow()),!privacy);
     };
-    notice.replaceChildren('Still loading. ',button);
+    tuning.replaceChildren('Still loading. ',button);
   }
   function clearWait(){
-    if(waiting){waiting=false;$('notice').textContent=''}
+    waiting=false;tuning.textContent='';
   }
   // Only one automatic failover per tune. Always derive the ID and
   // offset from the live clock, including when an error crosses a boundary.
@@ -334,7 +337,7 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
   let lastAt=null, lastMove=stationNow(), lastSample=lastMove;
   function playing(target){
     if(!started||waiting){
-      clearWait();lastMove=stationNow();
+      lastMove=stationNow();
       const live=position(versions,stationNow());
       if(live.key!==pos.key){tune(live);return}
       try{
@@ -342,7 +345,7 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
         if(!Number.isFinite(at)||Math.abs(at-live.offset)>2){lastSync=stationNow();target.seekTo(live.offset,true)}
       }catch{}
     }
-    started=true;preferPrivacy=privacy;if(captionsOn)applyYTCaption(target);
+    clearWait();started=true;preferPrivacy=privacy;if(captionsOn)applyYTCaption(target);
     stableTimer=setTimeout(()=>{if(valid()&&target.getPlayerState()===1){consecutivePlaybackFailures=0;nativePlayOnly=false}},30000);
     needsGesture=false;$('overlay').hidden=true;$('notice').textContent=pos.key.startsWith('fallback:')?'Device fallback: '+pos.p.title+' · Returns to live at the next transition.':'';
   }
@@ -353,9 +356,16 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
     if(state===0||state===2||needsGesture&&state!==3&&state!==1){
       lastMove=now;lastAt=null;return;
     }
+    // Some embedded players stay unstarted (-1) or cued (5) without
+    // ever dispatching an autoplay block. Ask once, preserving the live URL.
+    if(!started&&!needsGesture&&!playRequested&&(state===-1||state===5)&&now-lastMove>=3000&&now-lastMove<12000){
+      playRequested=true;
+      try{player.playVideo?.()}catch{recover('connection')}
+      return;
+    }
     if(state===3 && needsGesture){
       needsGesture=false;lastMove=now;
-      $('notice').textContent='Buffering…';
+      tuning.textContent='Buffering…';
     }
     if(state===1){
       if(!started||needsGesture){playing(player);if(!valid())return}
@@ -366,7 +376,8 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
         const elapsed=Math.max(0,now-lastSample)/1000;
         const delta=at-lastAt;
         if(lastAt!==null&&delta>0&&(delta<5||Math.abs(delta-elapsed)<=2)){
-          clearWait();recordProgress();lastMove=now;
+          if(waiting)clearWait();
+          recordProgress();lastMove=now;
         }
         lastAt=at;lastSample=now;
       }
@@ -397,6 +408,7 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
     }
     mount.replaceChildren(host);
     if(nativeFrame){
+      tuning.textContent=loadingText;
       $('overlay').hidden=true;
       await ensureYT();
       if(!valid()||failed)return;
@@ -410,13 +422,18 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
         // The iframe has its own readiness deadline. A slow iframe must
         // not consume the time available for the first media frames.
         lastMove=lastSample=stationNow();
+        // A late API handshake ends the first wait. If the media itself
+        // then stalls, allow the same single failover as a fast handshake.
+        if(waiting&&!retry&&!started&&!needsGesture){
+          clearWait();tuning.textContent=loadingText;
+        }
         e.target.setVolume(volume*100);
         if(muted)e.target.mute();
         if(captionsOn)applyYTCaption(e.target,true);
         // A native frame may already be playing when the API attaches.
         if(!started&&e.target.getPlayerState?.()===1){playing(e.target);return}
         if(nativePlayOnly&&!started){promptNativeYTPlay();return}
-        if(nativeFrame&&muted&&!started)e.target.playVideo?.();
+        if(nativeFrame&&muted&&!started){playRequested=true;e.target.playVideo?.()}
       },
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
       onStateChange:e=>{
@@ -425,7 +442,7 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
         if(e.data===1){
           playing(e.target);
         }else if(e.data===3&&needsGesture){
-          needsGesture=false;lastMove=stationNow();$('notice').textContent='Buffering…';
+          needsGesture=false;lastMove=stationNow();tuning.textContent='Buffering…';
         }else if(e.data===2&&!needsGesture){clearWait();promptNativeYTPlay()}
         else if(e.data===0){
           if(started&&pos.end-stationNow()>15000)advancePlaybackFailure(pos,'ended_early',true);

@@ -19082,6 +19082,13 @@
           "duration": 248,
           "kind": "youtube",
           "addedAt": "2026-12-21T20:15:29.172Z"
+        },
+        {
+          "title": "7 vs. Wild: Die letzte Challenge (2021) (S01E14)",
+          "kind": "youtube",
+          "videoId": "_nMuykkWyN4",
+          "duration": 3900,
+          "addedAt": "2026-12-21T20:15:29.172Z"
         }
       ],
       "specials": [
@@ -19194,6 +19201,16 @@
             "yt:1sCBEzxF_K4"
           ],
           "checkedAt": 1797883453546
+        },
+        {
+          "at": 1797950964172,
+          "day": "2026-12-22",
+          "id": 354,
+          "key": "yt:_nMuykkWyN4",
+          "keys": [
+            "yt:_nMuykkWyN4"
+          ],
+          "checkedAt": 1797883798469
         }
       ]
     }

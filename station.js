@@ -203,8 +203,8 @@ function sendFailure(id,code,when){
     method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
     body:JSON.stringify({videoId:id,code,failedAt:when}),cache:'no-store',keepalive:true
   }).then(r=>{if(!r.ok)throw Error('Report unavailable');return r.json()}).then(result=>{
-    if(!result.confirmed||!result.schedule)throw Error('Report unavailable');
-    reports.set(id,'done');installSchedule(result.schedule);refresh();
+    reports.set(id,'done');
+    if(result.confirmed&&result.schedule){installSchedule(result.schedule);refresh()}
   }).catch(()=>{
     reports.delete(id);
     // A failed report never blocks local playback. Retry while it can be verified.
@@ -220,9 +220,20 @@ function promptNativeYTPlay(){
   needsGesture=true;$('overlay').hidden=true;
   $('notice').textContent='Press Play inside the YouTube player to continue.';
 }
-function advancePlaybackFailure(pos,reason){
+function reportPlaybackError(pos,reason,started=false){
+  if(!pos.p?.videoId)return;
+  const known=['autoplay','timeout','connection','ended_early'];
+  const code=typeof reason==='number'?('error_'+([2,5,100,101,150].includes(reason)?reason:'other')):(known.includes(reason)?reason:'error_other');
+  fetch('https://binge-bones-live.ravyngranholm.workers.dev/playback-error',{
+    method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
+    body:JSON.stringify({videoId:pos.p.videoId,reason:code,phase:started?'playing':'startup',device:/Xbox/i.test(navigator.userAgent)?'xbox':'other'}),
+    cache:'no-store',keepalive:true
+  }).catch(()=>{});
+}
+function advancePlaybackFailure(pos,reason,started=false){
   if(!on||active!==pos.key||lastPlaybackFailureKey===pos.key)return;
   lastPlaybackFailureKey=pos.key;
+  reportPlaybackError(pos,reason,started);
   consecutivePlaybackFailures++;
   // A device-wide block can affect every video. Stop cycling after repeated
   // failures and expose the next video's native controls.
@@ -251,6 +262,7 @@ async function tune(pos=position(versions,Date.now())){
   captionLabels();
   stopMedia();active=pos.key;failed='';$('notice').textContent='';
   if(!pos.p||pos.p.kind==='off'){show(pos.p?.title||'Off air');return}
+  let started=false,stableTimer;
   const myGeneration=generation,valid=()=>on&&generation===myGeneration&&active===pos.key;
   show('Tuning in…');mediaType=pos.p.kind;
   if(pos.p.kind==='direct'){
@@ -260,17 +272,31 @@ async function tune(pos=position(versions,Date.now())){
     await ensureYT();if(!valid())return;
     const mount=$('ytMount');mount.hidden=false;let host=document.createElement('div');mount.replaceChildren(host);
     player=new YT.Player(host,{videoId:pos.p.videoId,width:'100%',height:'100%',playerVars:{autoplay:nativePlayOnly?0:1,playsinline:1,start:Math.floor(position(versions,Date.now()).offset||0),controls:1,disablekb:1,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin},events:{
-      onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();if(captionsOn)applyYTCaption(e.target,true);if(nativePlayOnly)promptNativeYTPlay();else syncYT(e.target)},
+      onReady:e=>{if(!valid())return;e.target.setVolume(volume*100);if(muted)e.target.mute();else e.target.unMute();if(captionsOn)applyYTCaption(e.target,true);if(nativePlayOnly)promptNativeYTPlay()},
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
-      onStateChange:e=>{if(!valid())return;if(e.data===1){if(captionsOn)applyYTCaption(e.target);consecutivePlaybackFailures=0;nativePlayOnly=false;needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){promptNativeYTPlay()}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
-      onAutoplayBlocked:()=>{if(valid()){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay')}},
+      onStateChange:e=>{
+        if(!valid())return;
+        clearTimeout(stableTimer);
+        if(e.data===1){
+          started=true;if(captionsOn)applyYTCaption(e.target);
+          stableTimer=setTimeout(()=>{if(valid()&&e.target.getPlayerState()===1){consecutivePlaybackFailures=0;nativePlayOnly=false}},30000);
+          needsGesture=false;$('overlay').hidden=true;$('notice').textContent='';
+        }else if(e.data===2&&!needsGesture){promptNativeYTPlay()}
+        else if(e.data===0){
+          if(started&&pos.end-Date.now()>15000)advancePlaybackFailure(pos,'ended_early',true);
+          else show('Station break · next program at '+stamp(pos.end));
+        }
+      },
+      onAutoplayBlocked:()=>{if(valid()){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay',started)}},
       onError:e=>{
         if(!valid())return;
-        if([100,101,150].includes(e.data)){reportSourceFailure(pos.key,pos.p.videoId,e.data);return}
-        advancePlaybackFailure(pos,e.data);
+        if([100,101,150].includes(e.data)){
+          reportPlaybackError(pos,e.data,started);reportSourceFailure(pos.key,pos.p.videoId,e.data);return;
+        }
+        advancePlaybackFailure(pos,e.data,started);
       }
     }});
-    setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'timeout')}},12000);
+    setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'timeout',started)}},30000);
   }catch{if(valid())advancePlaybackFailure(pos,'connection')}
 }
 video.addEventListener('loadedmetadata',()=>{if(!on||mediaType!=='direct')return;directCaptions();const pos=position(versions,Date.now());if(pos.key!==active){tune(pos);return}if(pos.offset>=video.duration){video.pause();show('Station break · next program at '+stamp(pos.end));return}try{video.currentTime=pos.offset}catch{}});

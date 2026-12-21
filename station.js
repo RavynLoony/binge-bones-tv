@@ -297,6 +297,14 @@ async function tune(pos=playbackPosition(position(versions,stationNow()),station
         if(!valid()||reconnecting)return;
         clearTimeout(stableTimer);
         if(e.data===1){
+          if(!started){
+            const live=position(versions,stationNow());
+            if(live.key!==pos.key){tune(live);return}
+            try{
+              const at=e.target.getCurrentTime();
+              if(!Number.isFinite(at)||Math.abs(at-live.offset)>2)e.target.seekTo(live.offset,true);
+            }catch{}
+          }
           started=true;if(captionsOn)applyYTCaption(e.target);
           stableTimer=setTimeout(()=>{if(valid()&&e.target.getPlayerState()===1){consecutivePlaybackFailures=0;nativePlayOnly=false}},30000);
           needsGesture=false;$('overlay').hidden=true;$('notice').textContent=pos.key.startsWith('fallback:')?'Device fallback: '+pos.p.title+' · Returns to live at the next transition.':'';

@@ -1,4 +1,82 @@
 'use strict';
+// Reconstruct a shared broadcast clock from the published lineup and confirmed skips.
+function liveKey(p) {
+  return p?.kind==='youtube'?'yt:'+p.videoId:p?.kind==='direct'?'url:'+p.url:'off';
+}
+function liveSlot(versions,t) {
+  let i=versions.length-1;
+  while(i>=0&&Date.parse(versions[i].startAt)>t)i--;
+  if(i<0)return null;
+  const v=versions[i],start=Date.parse(v.startAt),total=v.items.reduce((n,p)=>n+p.duration*1000,0);
+  if(!total)return null;
+  let at=start+Math.floor((t-start)/total)*total;
+  for(let j=0;j<v.items.length;j++){
+    const p=v.items[j],end=at+p.duration*1000;
+    if(t<end)return {p,index:j,items:v.items,start:at,end:Math.min(end,Date.parse(versions[i+1]?.startAt)||Infinity)};
+    at=end;
+  }
+  return null;
+}
+function effectiveSchedule(base,failures=[]) {
+  if(base?.schema!==1||!Array.isArray(base.versions)||!base.versions.length)throw Error('Invalid schedule');
+  const applied=base.appliedFailures||{};
+  const events=failures.filter(f=>/^[A-Za-z0-9_-]{11}$/.test(f.videoId||'')&&Number.isFinite(f.confirmedAt)&&f.confirmedAt>(applied[f.videoId]||0))
+    .sort((a,b)=>a.confirmedAt-b.confirmedAt);
+  if(!events.length)return base;
+  const versions=[],removed=new Map();
+  const allowed=p=>p.kind!=='off'&&!(p.kind==='youtube'&&removed.has(p.videoId)&&
+    (Date.parse(p.addedAt)||0)<=removed.get(p.videoId));
+  const off=()=>[{kind:'off',title:'Off air',duration:60}];
+  const put=(t,items)=>{
+    const v={startAt:new Date(t).toISOString(),items:items.length?items:off()};
+    if(versions.length&&Date.parse(versions.at(-1).startAt)===t)versions[versions.length-1]=v;
+    else versions.push(v);
+  };
+  // Keep a playing program until its end when the lineup changes. A failed
+  // current program ends at the report time and its successor starts there.
+  const rebase=(t,desired,failedId)=>{
+    while(versions.length&&Date.parse(versions.at(-1).startAt)>t)versions.pop();
+    const slot=liveSlot(versions,t);
+    if(!slot){put(t,desired);return}
+    if(slot.p.kind==='off'){put(t,desired);return}
+    const keys=new Set(desired.map(liveKey)),current=liveKey(slot.p);
+    const ordered=[...slot.items.slice(slot.index+1),...slot.items.slice(0,slot.index+1)];
+    const seen=new Set(),after=[];
+    for(const p of [...ordered,...desired]){
+      const k=liveKey(p);
+      if(keys.has(k)&&!seen.has(k)&&k!==current){seen.add(k);after.push(desired.find(x=>liveKey(x)===k))}
+    }
+    const sameFailed=slot.p.kind==='youtube'&&slot.p.videoId===failedId;
+    const currentItem=desired.find(p=>liveKey(p)===current);
+    if(sameFailed){put(t,after);return}
+    if(t===slot.start){
+      put(t,currentItem?[currentItem,...after]:after);return;
+    }
+    const following=currentItem?[...after,currentItem]:after;
+    put(slot.end,following);
+  };
+  let ei=0,changed=false;
+  for(let bi=0;bi<base.versions.length;bi++){
+    const b=base.versions[bi],start=Date.parse(b.startAt),end=Date.parse(base.versions[bi+1]?.startAt)||Infinity;
+    if(!Number.isFinite(start)||end<=start)throw Error('Invalid version');
+    let atStartFailure=null;
+    while(ei<events.length&&events[ei].confirmedAt<=start){
+      const f=events[ei++];removed.set(f.videoId,f.confirmedAt);changed=true;
+      if(f.confirmedAt===start)atStartFailure=f.videoId;
+    }
+    if(!versions.length)put(start,changed?b.items.filter(allowed):b.items);
+    else if(!changed)put(start,b.items);
+    else rebase(start,b.items.filter(allowed),atStartFailure);
+    while(ei<events.length&&events[ei].confirmedAt<end){
+      const f=events[ei++];removed.set(f.videoId,f.confirmedAt);changed=true;
+      rebase(f.confirmedAt,b.items.filter(allowed),f.videoId);
+    }
+  }
+  return {...base,versions,appliedFailures:{...applied,...Object.fromEntries(events.map(f=>[f.videoId,f.confirmedAt]))}};
+}
+if(typeof globalThis!=='undefined')globalThis.BingeLive={liveKey,liveSlot,effectiveSchedule};
+
+'use strict';
 const $ = id => document.getElementById(id);
 const video = $('video');
 const stamp = t => new Date(t).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
@@ -35,7 +113,8 @@ function position(versions,t) {
   }
   throw Error('Invalid broadcast position');
 }
-let details={},detailsVersion=0;
+let details={},detailsVersion=0,sourceData=null;
+const localSkips=new Map(),reports=new Map();
 let versions=[],signature='',ready=false,on=false,active='',lastGuide='',player=null,mediaType='',volume=.65,muted=false,failed='',generation=0,ytPromise=null,needsGesture=false,captionsOn=false;
 function captionLabels(){
   for(const id of ['cc','ccFull']){
@@ -104,16 +183,37 @@ function stopMedia(){
   if(player){try{player.destroy()}catch{}player=null}
   $('ytMount').hidden=true;$('ytMount').replaceChildren();
 }
-function reportSourceFailure(key,id,code,end){
-  if(active!==key||!on)return;
-  failed=key;needsGesture=false;
-  show('Video unavailable · next program at '+stamp(end));
-  $('notice').textContent='Checking this source for removal from future broadcasts.';
+function installSchedule(data){
+  sourceData=data;
+  const pending=[...localSkips.values()].filter(f=>!(data.appliedFailures?.[f.videoId]>=f.confirmedAt-60000));
+  const effective=BingeLive.effectiveSchedule(data,pending),next=validate(effective),hash=JSON.stringify(effective);
+  if(signature!==hash||!ready){versions=next;signature=hash;ready=true;tick()}
+}
+function skipLocally(id){
+  const when=Date.now();
+  if(!localSkips.has(id))localSkips.set(id,{videoId:id,confirmedAt:when});
+  if(sourceData)installSchedule(sourceData);
+  return when;
+}
+function sendFailure(id,code,when){
+  if(reports.get(id)==='sending'||reports.get(id)==='done')return;
+  reports.set(id,'sending');
   fetch('https://binge-bones-live.ravyngranholm.workers.dev/source-failure',{
-    method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({videoId:id,code}),cache:'no-store',keepalive:true
+    method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
+    body:JSON.stringify({videoId:id,code,failedAt:when}),cache:'no-store',keepalive:true
   }).then(r=>{if(!r.ok)throw Error('Report unavailable');return r.json()}).then(result=>{
-    if(active===key)$('notice').textContent=result.confirmed?'Source confirmed unavailable. The title will be removed from future broadcasts.':'Source reported. Verification will retry during maintenance.';
-  }).catch(()=>{if(active===key)$('notice').textContent='Could not report this source. It will be checked if it fails again.'});
+    if(!result.confirmed||!result.schedule)throw Error('Report unavailable');
+    reports.set(id,'done');installSchedule(result.schedule);refresh();
+  }).catch(()=>{
+    reports.delete(id);
+    // A failed report never blocks local playback. Retry while it can be verified.
+    if(Date.now()-when<55000)setTimeout(()=>sendFailure(id,code,when),5000);
+  });
+}
+function reportSourceFailure(key,id,code){
+  if(active!==key||!on)return;
+  const when=skipLocally(id);
+  sendFailure(id,code,when);
 }
 function signalError(key,msg){if(active!==key||!on)return;failed=key;needsGesture=false;show(msg,'Retry signal');$('notice').textContent='The next scheduled program will still start on time.'}
 function ensureYT(){
@@ -145,7 +245,7 @@ async function tune(pos=position(versions,Date.now())){
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
       onStateChange:e=>{if(!valid())return;if(e.data===1){if(captionsOn)applyYTCaption(e.target);needsGesture=false;$('overlay').hidden=true;$('notice').textContent=''}else if(e.data===2&&!needsGesture){syncYT(e.target)}else if(e.data===0){show('Station break · next program at '+stamp(pos.end))}},
       onAutoplayBlocked:()=>{if(valid()){needsGesture=true;show('Tap to start live playback','Watch live')}},
-      onError:e=>{if(!valid())return;if([100,101,150].includes(e.data))reportSourceFailure(pos.key,pos.p.videoId,e.data,pos.end);else signalError(pos.key,'This video cannot be played here.')}
+      onError:e=>{if(!valid())return;if([100,101,150].includes(e.data))reportSourceFailure(pos.key,pos.p.videoId,e.data);else if([2,5].includes(e.data))skipLocally(pos.p.videoId);else signalError(pos.key,'This video cannot be played here.')}
     }});
     setTimeout(()=>{if(valid()&&!failed&&!needsGesture&&$('overlay').hidden===false){needsGesture=true;show('Tap to start live playback','Watch live')}},12000);
   }catch{if(valid())signalError(pos.key,'Unable to connect to YouTube.')}
@@ -192,8 +292,13 @@ async function refreshDetails(){
   }catch{}
 }
 async function refresh(){
-  try{let res=await fetch('https://raw.githubusercontent.com/RavynLoony/binge-bones-tv/main/schedule.json?'+Math.floor(Date.now()/30000),{cache:'no-store'}).catch(()=>null);if(!res?.ok){if(ready)throw Error('Schedule unavailable');res=await fetch('./schedule.json?'+Date.now(),{cache:'no-store'})}if(!res.ok)throw Error('Schedule unavailable');const data=await res.json(),next=validate(data),hash=JSON.stringify(data);if(signature!==hash||!ready){versions=next;signature=hash;ready=true;tick()}}
-  catch{if(!ready){$('notice').textContent='Unable to load the broadcast schedule. Retrying automatically.';if(on)show('Connecting to the station…')}}
+  try{
+    const r=await fetch('https://binge-bones-live.ravyngranholm.workers.dev/live-schedule',{cache:'no-store'});
+    if(!r.ok)throw Error('Schedule unavailable');
+    installSchedule(await r.json());
+  }catch{
+    if(!ready){$('notice').textContent='Unable to load the broadcast schedule. Retrying automatically.';if(on)show('Connecting to the station…')}
+  }
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();tick()}});
-tick();refresh();refreshDetails();setInterval(tick,1000);setInterval(refresh,30000);setInterval(refreshDetails,30000);
+tick();refresh();refreshDetails();setInterval(tick,1000);setInterval(()=>{if(on)refresh()},5000);setInterval(refreshDetails,30000);

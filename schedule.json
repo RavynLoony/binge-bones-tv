@@ -21331,6 +21331,13 @@
           "kind": "youtube",
           "videoId": "YWMUWFofMJA",
           "addedAt": "2026-12-22T00:31:33.172Z"
+        },
+        {
+          "title": "A Christmas Gift (2022)",
+          "duration": 5248,
+          "kind": "youtube",
+          "videoId": "Rrdpce__FlM",
+          "addedAt": "2026-12-22T00:31:33.172Z"
         }
       ],
       "specials": [
@@ -21453,6 +21460,16 @@
             "yt:_nMuykkWyN4"
           ],
           "checkedAt": 1797883798469
+        },
+        {
+          "at": 1797954864172,
+          "day": "2026-12-22",
+          "id": 356,
+          "key": "yt:Rrdpce__FlM",
+          "keys": [
+            "yt:Rrdpce__FlM"
+          ],
+          "checkedAt": 1797895890039
         }
       ]
     }

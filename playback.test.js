@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const s=fs.readFileSync('station.js','utf8');
 function setup(search=""){
   const timers=[],opened=[],nodes={},players=[];
-  const el=()=>({addEventListener(){},setAttribute(k,v){this[k]=v},replaceChildren(){},removeAttribute(k){delete this[k]},pause(){},load(){},classList:{toggle(){}}});
+  const el=()=>({addEventListener(){},setAttribute(k,v){this[k]=v},replaceChildren(...children){this.children=children},removeAttribute(k){delete this[k]},pause(){},load(){},classList:{toggle(){}}});
   const frames=[],reports=[];
   const ctx={URLSearchParams,document:{getElementById:id=>nodes[id]??=el(),createElement:tag=>{const e=el();if(tag==="iframe")frames.push(e);return e},addEventListener(){}},
     location:{search,origin:'https://ravynloony.github.io'},navigator:{userAgent:'other'},fetch:(url,opts)=>{reports.push([url,JSON.parse(opts.body)]);return new Promise(()=>{})},
@@ -30,12 +30,14 @@ test('error 5 switches embeds once at the same live offset without leaving the c
   assert.equal(src.searchParams.get('start'),'529');
   assert.equal(src.searchParams.get('origin'),ctx.location.origin);
   assert.equal(src.searchParams.get('enablejsapi'),'1');
-  assert.equal(players[1].playerVars.autoplay,0);
-  ctx.now=531000;
-  let load;
-  players[1].events.onReady({target:{setVolume(){},loadVideoById(p){load=p}}});
-  assert.equal(load.videoId,'4EWEfQegP5w');
-  assert.equal(load.startSeconds,531);
+  assert.equal(players[1].playerVars.autoplay,1);
+  ctx.now=534000;
+  let seek,loads=0;
+  const target={setVolume(){},loadVideoById(){loads++},getCurrentTime:()=>529,seekTo(t){seek=t}};
+  players[1].events.onReady({target});
+  players[1].events.onStateChange({data:1,target});
+  assert.equal(loads,0);
+  assert.equal(seek,534);
   players[0].events.onError({data:150});
   players[1].events.onError({data:5});
   await Promise.resolve();
@@ -71,13 +73,16 @@ test('late error honors the next slot at its exact boundary',async()=>{
   assert.equal(players[1].videoId,'By6ImJQjo3Q');
   assert.equal(players[1].playerVars.start,0);
 });
-test('unready embed has one bounded retry',async()=>{
-  const {run,nodes,timers}=setup();
+test('unready embed has one bounded retry then keeps the native controls accessible',async()=>{
+  const {run,nodes,timers,players,reports}=setup();
   await run('tune()');
   timers.find(t=>t.ms===12000).fn();
   await Promise.resolve();
   timers.at(-1).fn();
-  assert.equal(nodes.start.textContent,'Retry signal');
+  assert.equal(players.length,2);
+  assert.equal(reports.length,2);
+  assert.equal(nodes.overlay.hidden,true);
+  assert.equal(nodes.notice.children[1].textContent,'Reconnect live');
 });
 test('autoplay block exposes controls without changing programs',async()=>{
   const {run,nodes,players,opened}=setup();
@@ -155,7 +160,7 @@ test('a late ready event gives the video its own startup window',async()=>{
   run('checkPlayer()');
   assert.equal(reports.length,0);
 });
-test('a slow but ready recovery player has a bounded window starting at loadVideoById',async()=>{
+test('a slow recovery player gets a full window after ready and remains accessible',async()=>{
   const {ctx,run,players,reports,nodes,timers}=setup('?xbox=1');
   await run('tune()');
   players[0].events.onError({data:5});
@@ -170,7 +175,8 @@ test('a slow but ready recovery player has a bounded window starting at loadVide
   run('checkPlayer()');
   assert.equal(reports.length,2);
   assert.equal(reports[1][1].reason,'timeout');
-  assert.equal(nodes.start.textContent,'Retry signal');
+  assert.equal(nodes.overlay.hidden,true);
+  assert.equal(nodes.notice.children[1].textContent,'Reconnect live');
 });
 test('delayed checks do not discard a playing stream that advanced by the elapsed time',async()=>{
   const {ctx,run,players,reports}=setup();
@@ -186,4 +192,109 @@ test('delayed checks do not discard a playing stream that advanced by the elapse
   await Promise.resolve();
   assert.equal(reports.length,0);
   assert.equal(players.length,1);
+});
+test('Windom’s Way can start on Xbox while the API is still loading',async()=>{
+  const {run,frames,nodes,ctx,players}=setup('?xbox=1');
+  let release;
+  ctx.waitAPI=new Promise(resolve=>release=resolve);
+  const pending=run('versions[0].items[0].videoId="pPDTDP1CJDA";ensureYT=()=>waitAPI;tune()');
+  assert.equal(frames.length,1);
+  const url=new URL(frames[0].src);
+  assert.equal(url.pathname,'/embed/pPDTDP1CJDA');
+  assert.equal(url.searchParams.get('start'),'500');
+  assert.equal(url.searchParams.get('autoplay'),'1');
+  assert.equal(nodes.overlay.hidden,true);
+  assert.equal(players.length,0);
+  release();
+  await pending;
+  assert.equal(players.length,1);
+  assert.equal(frames.length,1);
+});
+test('a late start after both timeouts still joins live and counts only real progress',async()=>{
+  const {run,ctx,players,reports,nodes}=setup();
+  await run('tune()');
+  for(let i=0;i<2;i++){
+    const p=players[i];
+    p.getPlayerState=()=>3;
+    p.events.onReady({target:{setVolume(){},loadVideoById(){}}});
+    ctx.now+=12000;
+    run('checkPlayer()');
+    await Promise.resolve();
+  }
+  assert.equal(reports.length,2);
+  ctx.now+=12000;
+  run('checkPlayer()');
+  assert.equal(reports.length,2);
+  assert.equal(nodes.power['data-played-at'],undefined);
+  const p=players[1];
+  let seek;
+  p.getPlayerState=()=>1;
+  p.getCurrentTime=()=>seek===undefined?0:ctx.now/1000;
+  p.seekTo=t=>{seek=t};
+  p.events.onStateChange({data:1,target:p});
+  assert.equal(seek,536);
+  assert.equal(nodes.overlay.hidden,true);
+  assert.equal(nodes.notice.textContent,'');
+  run('checkPlayer()');
+  ctx.now+=1000;
+  run('checkPlayer()');
+  assert.ok(Number(nodes.power['data-played-at'])>0);
+  assert.equal(players.length,2);
+});
+test('a timed-out embed cannot restart after the television is switched off',async()=>{
+  const {run,ctx,players,timers}=setup('?xbox=1');
+  await run('tune()');
+  timers.find(t=>t.ms===12000).fn();
+  await Promise.resolve();
+  timers.at(-1).fn();
+  run('power()');
+  ctx.now+=3000;
+  let seeks=0;
+  players[0].events.onStateChange({data:1,target:{getCurrentTime:()=>0,seekTo(){seeks++}}});
+  assert.equal(seeks,0);
+  assert.equal(run('active'),'');
+  assert.equal(run('on'),false);
+  assert.equal(players.length,1);
+});
+test('control API outage leaves a playable native frame at the requested point',async()=>{
+  const {run,nodes,frames,players,reports}=setup('?xbox=1');
+  await run('ensureYT=async()=>{throw Error("API unavailable")};tune()');
+  assert.equal(players.length,0);
+  assert.equal(new URL(frames[0].src).searchParams.get('start'),'500');
+  assert.equal(nodes.overlay.hidden,true);
+  assert.equal(reports[0][1].reason,'connection');
+  assert.equal(nodes.notice.children[1].textContent,'Reconnect live');
+  assert.equal(nodes.power['data-played-at'],undefined);
+});
+test('manual reconnect uses the current slot and discards stale callbacks',async()=>{
+  const {run,ctx,players,timers,nodes,frames}=setup('?xbox=1');
+  await run('versions[0].total=1200000;versions[0].items.push({kind:"youtube",videoId:"By6ImJQjo3Q",duration:600});tune()');
+  timers.find(t=>t.ms===12000).fn();
+  const reconnect=nodes.notice.children[1];
+  ctx.now=604000;
+  reconnect.onclick();
+  await Promise.resolve();
+  assert.equal(players[1].videoId,'By6ImJQjo3Q');
+  assert.equal(new URL(frames[1].src).searchParams.get('start'),'4');
+  reconnect.onclick();
+  await Promise.resolve();
+  assert.equal(players.length,2);
+});
+test('API connecting after native playback has started syncs without a second load',async()=>{
+  const {ctx,run,players,nodes}=setup('?xbox=1');
+  await run('tune()');
+  ctx.now=525000;
+  let at;
+  players[0].events.onReady({target:{getPlayerState:()=>1,setVolume(){},getCurrentTime:()=>500,seekTo(t){at=t}}});
+  assert.equal(at,525);
+  assert.equal(nodes.overlay.hidden,true);
+  assert.equal(players.length,1);
+});
+test('muted Xbox players wait for mute before requesting playback',async()=>{
+  const {run,players,frames}=setup('?xbox=1');
+  await run('muted=true;tune()');
+  assert.equal(new URL(frames[0].src).searchParams.get('autoplay'),'0');
+  const calls=[];
+  players[0].events.onReady({target:{setVolume(){},mute(){calls.push('mute')},playVideo(){calls.push('play')}}});
+  assert.deepEqual(calls,['mute','play']);
 });

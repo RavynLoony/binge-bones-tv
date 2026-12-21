@@ -193,6 +193,7 @@ function renderGuide(pos){
   $('guide').replaceChildren(...nodes);
 }
 function stopMedia(){
+  $('notice').textContent='';
   checkPlayer=null;lastSync=-Infinity;$('power').removeAttribute('data-played-at');
   generation++;mediaType='';needsGesture=false;video.pause();video.removeAttribute('src');video.load();video.hidden=true;
   if(player){try{player.destroy()}catch{}player=null}
@@ -292,12 +293,37 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
   if(pos.p.kind==='direct'){
     video.hidden=false;video.src=pos.p.url;video.load();video.play().catch(()=>{if(valid()&&failed!==pos.key){needsGesture=true;show('Tap to start live playback','Watch live')}});return;
   }
+  // Mount the native YouTube frame synchronously on consoles and retries.
+  // The frame can start even before the control API finishes downloading.
+  const nativeFrame=xboxMode||retry||nativePlayOnly||privacy;
+  let waiting=false,frame=null;
+  function waitForMedia(reason){
+    if(waiting||!valid()||failed||reconnecting)return;
+    waiting=true;
+    reportPlaybackError(pos,reason,started);
+    // A timeout isn't a terminal player error. Keep the controls visible,
+    // listen for late playback, and offer a manual reconnect outside the frame.
+    $('overlay').hidden=true;
+    const notice=$('notice'),button=document.createElement('button');
+    button.textContent='Reconnect live';
+    button.onclick=()=>{
+      if(valid()&&waiting)tune(position(versions,stationNow()),!privacy);
+    };
+    notice.replaceChildren('Still loading. ',button);
+  }
+  function clearWait(){
+    if(waiting){waiting=false;$('notice').textContent=''}
+  }
   // Only one automatic failover per tune. Always derive the ID and
   // offset from the live clock, including when an error crosses a boundary.
   const recover=reason=>{
     if(!valid()||failed||reconnecting)return;
     const live=position(versions,stationNow());
     if(live.key!==pos.key){tune(live);return}
+    if(reason==='timeout'&&waiting)return;
+    if(frame&&((reason==='timeout'&&(retry||!playerReady))||reason==='connection')){
+      waitForMedia(reason);return;
+    }
     if(retry){advancePlaybackFailure(pos,reason,started);return}
     reconnecting=true;
     reportPlaybackError(pos,reason,started);
@@ -306,6 +332,20 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
   // A ready iframe may still be stalled at 0:00. Only a real pause
   // or autoplay block needs the viewer to press Play.
   let lastAt=null, lastMove=stationNow(), lastSample=lastMove;
+  function playing(target){
+    if(!started||waiting){
+      clearWait();lastMove=stationNow();
+      const live=position(versions,stationNow());
+      if(live.key!==pos.key){tune(live);return}
+      try{
+        const at=target.getCurrentTime();
+        if(!Number.isFinite(at)||Math.abs(at-live.offset)>2){lastSync=stationNow();target.seekTo(live.offset,true)}
+      }catch{}
+    }
+    started=true;preferPrivacy=privacy;if(captionsOn)applyYTCaption(target);
+    stableTimer=setTimeout(()=>{if(valid()&&target.getPlayerState()===1){consecutivePlaybackFailures=0;nativePlayOnly=false}},30000);
+    needsGesture=false;$('overlay').hidden=true;$('notice').textContent=pos.key.startsWith('fallback:')?'Device fallback: '+pos.p.title+' · Returns to live at the next transition.':'';
+  }
   checkPlayer=()=>{
     if(!valid()||reconnecting||failed||!playerReady)return;
     const now=stationNow();let state;
@@ -318,6 +358,7 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
       $('notice').textContent='Buffering…';
     }
     if(state===1){
+      if(!started||needsGesture){playing(player);if(!valid())return}
       let at;try{at=player.getCurrentTime()}catch{recover('connection');return}
       if(Number.isFinite(at)){
         // Delayed browser ticks can span more than five seconds of real
@@ -325,7 +366,7 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
         const elapsed=Math.max(0,now-lastSample)/1000;
         const delta=at-lastAt;
         if(lastAt!==null&&delta>0&&(delta<5||Math.abs(delta-elapsed)<=2)){
-          recordProgress();lastMove=now;
+          clearWait();recordProgress();lastMove=now;
         }
         lastAt=at;lastSample=now;
       }
@@ -338,23 +379,30 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
     checkPlayer?.();
   },12000);
   try{
-    await ensureYT();if(!valid()||failed)return;
+    if(!nativeFrame)await ensureYT();
+    if(!valid()||failed)return;
     const live=position(versions,stationNow());
     if(live.key!==pos.key){tune(live);return}
     const mount=$('ytMount');mount.hidden=false;
-    const params={autoplay:nativePlayOnly||retry?0:1,playsinline:1,start:Math.floor(live.offset),controls:1,disablekb:0,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin};
-    const host=document.createElement(privacy?'iframe':'div');
+    const params={autoplay:nativePlayOnly||(nativeFrame&&muted)?0:1,playsinline:1,start:Math.floor(live.offset),controls:1,disablekb:0,fs:0,rel:0,...(captionsOn?{cc_load_policy:1,cc_lang_pref:'en'}:{}),origin:location.origin};
+    const host=document.createElement(nativeFrame?'iframe':'div');
     const options={videoId:live.p.videoId,width:'100%',height:'100%',playerVars:params};
-    if(privacy){
-      // Attach the API to an existing privacy-enhanced iframe. Let the
-      // browser navigate it with the site origin and media permissions.
-      options.host='https://www.youtube-nocookie.com';
+    if(privacy)options.host='https://www.youtube-nocookie.com';
+    if(nativeFrame){
+      frame=host;
       host.title=live.p.title;
       host.referrerPolicy='strict-origin-when-cross-origin';
       host.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';
-      host.src=options.host+'/embed/'+live.p.videoId+'?'+new URLSearchParams({...params,enablejsapi:1});
+      host.src=(options.host||'https://www.youtube.com')+'/embed/'+live.p.videoId+'?'+new URLSearchParams({...params,enablejsapi:1});
     }
     mount.replaceChildren(host);
+    if(nativeFrame){
+      $('overlay').hidden=true;
+      await ensureYT();
+      if(!valid()||failed)return;
+      const current=position(versions,stationNow());
+      if(current.key!==pos.key){tune(current);return}
+    }
     player=new YT.Player(host,{...options,events:{
       onReady:e=>{
         if(!valid()||failed||reconnecting||playerReady)return;
@@ -365,42 +413,26 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
         e.target.setVolume(volume*100);
         if(muted)e.target.mute();
         if(captionsOn)applyYTCaption(e.target,true);
+        // A native frame may already be playing when the API attaches.
+        if(!started&&e.target.getPlayerState?.()===1){playing(e.target);return}
         if(nativePlayOnly&&!started){promptNativeYTPlay();return}
-        if(retry&&!started){
-          const current=position(versions,stationNow());
-          if(current.key!==pos.key){tune(current);return}
-          // On the alternate embed start after readiness, using the
-          // current broadcast time instead of repeating URL autoplay.
-          try{e.target.loadVideoById({videoId:current.p.videoId,startSeconds:current.offset})}
-          catch{recover('connection')}
-        }
+        if(nativeFrame&&muted&&!started)e.target.playVideo?.();
       },
       onApiChange:e=>{if(valid()&&captionsOn)applyYTCaption(e.target)},
       onStateChange:e=>{
         if(!valid()||reconnecting||failed)return;
         clearTimeout(stableTimer);
         if(e.data===1){
-          if(!started){
-            lastMove=stationNow();
-            const live=position(versions,stationNow());
-            if(live.key!==pos.key){tune(live);return}
-            try{
-              const at=e.target.getCurrentTime();
-              if(!Number.isFinite(at)||Math.abs(at-live.offset)>2){lastSync=stationNow();e.target.seekTo(live.offset,true)}
-            }catch{}
-          }
-          started=true;preferPrivacy=privacy;if(captionsOn)applyYTCaption(e.target);
-          stableTimer=setTimeout(()=>{if(valid()&&e.target.getPlayerState()===1){consecutivePlaybackFailures=0;nativePlayOnly=false}},30000);
-          needsGesture=false;$('overlay').hidden=true;$('notice').textContent=pos.key.startsWith('fallback:')?'Device fallback: '+pos.p.title+' · Returns to live at the next transition.':'';
+          playing(e.target);
         }else if(e.data===3&&needsGesture){
           needsGesture=false;lastMove=stationNow();$('notice').textContent='Buffering…';
-        }else if(e.data===2&&!needsGesture){promptNativeYTPlay()}
+        }else if(e.data===2&&!needsGesture){clearWait();promptNativeYTPlay()}
         else if(e.data===0){
           if(started&&pos.end-stationNow()>15000)advancePlaybackFailure(pos,'ended_early',true);
           else show('Station break · next program at '+stamp(pos.end));
         }
       },
-      onAutoplayBlocked:()=>{if(valid()&&!reconnecting&&!failed){if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay',started)}},
+      onAutoplayBlocked:()=>{if(valid()&&!reconnecting&&!failed){clearWait();if(nativePlayOnly)promptNativeYTPlay();else advancePlaybackFailure(pos,'autoplay',started)}},
       onError:e=>{
         if(!valid()||reconnecting||failed)return;
         if(e.data===5){recover(5);return}

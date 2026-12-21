@@ -35,3 +35,9 @@ The On the Air and Up Next cards use `program-details.json`, keyed by YouTube ID
 For a local Codex session, this repository includes the Cloudflare MCP server configuration in `.codex/config.toml`. From a trusted local checkout run `codex mcp login cloudflare` and authorize the Cloudflare account in the browser. Grant only the Workers access needed for this station. Restart Codex after authorization. A repository configuration file does not grant access to a hosted ChatGPT session.
 
 For verification, open `https://binge-bones-live.ravyngranholm.workers.dev/monitor-health`. A recent `cron` record proves the Worker scheduled handler ran. The `http` record reflects HTTP calls and can include manual checks. Check the airing-health Actions run history for the fallback schedule. Cloudflare trigger changes can take time to propagate.
+
+## Original release calendar
+
+For every addition, update release-dates.json with a permanent incrementing ID, title, videoIds, original public release date (YYYY-MM-DD) and source URL. Use original episode air dates and original web premieres. Leave unverified dates and sources null. Preserve entries when uploads disappear and attach verified replacements to the same ID.
+
+Calendar rotation is deferred until year-round coverage and owner activation. For each month and day keep an independent position by permanent ID. Resume next year at the first unplayed title. Allow the current program to finish, check availability at airtime and retain unavailable titles for replacement. Keep the existing live queue unchanged while collecting dates.

@@ -19061,6 +19061,13 @@
           "duration": 3988,
           "kind": "youtube",
           "addedAt": "2026-12-21T20:15:29.172Z"
+        },
+        {
+          "title": "Gilly and Keeves: Uncle Daycare (2020) (S01E02)",
+          "videoId": "KBtrQ0GJSV0",
+          "duration": 407,
+          "kind": "youtube",
+          "addedAt": "2026-12-21T20:15:29.172Z"
         }
       ],
       "specials": [
@@ -19143,6 +19150,16 @@
             "yt:vyJFz33l6BU"
           ],
           "checkedAt": 1797880401806
+        },
+        {
+          "at": 1797949947172,
+          "day": "2026-12-22",
+          "id": 351,
+          "key": "yt:KBtrQ0GJSV0",
+          "keys": [
+            "yt:KBtrQ0GJSV0"
+          ],
+          "checkedAt": 1797880674958
         }
       ]
     }

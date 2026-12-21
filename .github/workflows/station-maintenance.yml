@@ -2,7 +2,7 @@ name: Maintain Binge Bones TV
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/station-maintenance.yml', 'station-queue.js', 'station-run-maintenance.js']
+    paths: ['.github/workflows/station-maintenance.yml', 'station-queue.js', 'station-live.js', 'station-live.test.js', 'station-run-maintenance.js']
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
@@ -20,7 +20,7 @@ jobs:
         with:
           ref: main
       - name: Test rotation rules
-        run: node --test station-queue.test.js
+        run: node --test station-queue.test.js station-live.test.js
       - name: Record completed airings and retire eligible titles
         shell: bash
         run: |

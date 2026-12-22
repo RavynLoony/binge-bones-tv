@@ -9,6 +9,8 @@ on:
   push:
     paths:
       - station-request.json
+      - release-dates.json
+      - .github/workflows/station-program.yml
 permissions:
   contents: write
 concurrency:
@@ -26,13 +28,17 @@ jobs:
         env:
           PROGRAM: ${{ inputs.program }}
         run: |
-          if [ -z "$PROGRAM" ]; then PROGRAM="$(git show "$GITHUB_SHA:station-request.json")"; fi
+          if [ -z "$PROGRAM" ] && git diff --name-only HEAD^ HEAD | grep -qx station-request.json; then PROGRAM="$(git show "$GITHUB_SHA:station-request.json")"; fi
           git config user.name "Binge Bones programming"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard origin/main
-            node station-add.js "$PROGRAM" || exit 1
+            if [ -n "$PROGRAM" ]; then
+              node station-add.js "$PROGRAM" || exit 1
+            else
+              node -e 'const fs=require("fs");const read=p=>JSON.parse(fs.readFileSync(p));require("./station-priority").planAnniversaries(read("schedule.json"),read("release-dates.json")).then(s=>fs.writeFileSync("schedule.json",JSON.stringify(s,null,2)+"\n")).catch(e=>{console.error(e);process.exitCode=1})' || exit 1
+            fi
             git add schedule.json release-dates.json
             git diff --cached --quiet && exit 0
             git commit -m "Append verified station programming"

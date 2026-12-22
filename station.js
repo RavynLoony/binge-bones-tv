@@ -335,6 +335,7 @@ function advancePlaybackFailure(pos,reason,started=false){
   if(!on||active!==pos.key||failed===pos.key)return;
   reportPlaybackError(pos,reason,started);
   if(reason==='autoplay'){promptNativeYTPlay();return}
+  if(xboxMode&&!previewOnly){skipLocally(pos);return}
   signalError(pos.key,'Playback interrupted. Rejoin this program live.');
 }
 function signalError(key,msg){if(active!==key||!on)return;failed=key;needsGesture=false;show(msg,'Retry signal');$('notice').textContent='The next scheduled program will still start on time.'}
@@ -369,6 +370,9 @@ async function tune(pos=position(versions,stationNow()),privacy=preferPrivacy,re
   function waitForMedia(reason){
     if(waiting||!valid()||failed||reconnecting)return;
     waiting=true;
+    if(xboxMode&&!previewOnly){
+      setTimeout(()=>{if(valid()&&waiting&&!failed){advancePlaybackFailure(pos,reason,started)}},15000);
+    }
     reportPlaybackError(pos,reason,started);
     // A timeout isn't a terminal player error. Keep the controls visible,
     // listen for late playback, and offer a manual reconnect outside the frame.

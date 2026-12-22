@@ -1,0 +1,41 @@
+name: Station programming
+on:
+  workflow_dispatch:
+    inputs:
+      program:
+        description: Program JSON
+        required: true
+        type: string
+  push:
+    paths:
+      - station-request.json
+permissions:
+  contents: write
+concurrency:
+  group: station-programming
+  cancel-in-progress: false
+jobs:
+  program:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify and append
+        env:
+          PROGRAM: ${{ inputs.program }}
+        run: |
+          if [ -z "$PROGRAM" ]; then PROGRAM="$(git show "$GITHUB_SHA:station-request.json")"; fi
+          git config user.name "Binge Bones programming"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            node station-add.js "$PROGRAM" || exit 1
+            git add schedule.json release-dates.json
+            git diff --cached --quiet && exit 0
+            git commit -m "Append verified station programming"
+            git push origin HEAD:main && exit 0
+          done
+          exit 1

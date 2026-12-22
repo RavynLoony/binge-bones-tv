@@ -595,7 +595,7 @@ async function refresh(){
     }
     installSchedule(data);
   }catch{
-    if(!ready){$('notice').textContent='Unable to load the broadcast schedule. Retrying automatically.';if(on)show('Connecting to the station…')}
+    if(!ready){try{const backup=await fetch('https://raw.githubusercontent.com/RavynLoony/binge-bones-tv/main/schedule.json?'+Math.floor(Date.now()/5000),{cache:'no-store'});if(!backup.ok)throw Error('Backup unavailable');const base=await backup.json();installSchedule(broadcastSchedule(base,stationNow()));return}catch{}$('notice').textContent='Unable to load the broadcast schedule. Retrying automatically.';if(on)show('Connecting to the station…')}
   }
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();tick()}});

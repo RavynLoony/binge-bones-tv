@@ -599,4 +599,4 @@ async function refresh(){
   }
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh();tick()}});
-tick();refresh();refreshDetails();setInterval(tick,1000);setInterval(()=>{if(on)refresh()},5000);setInterval(refreshDetails,30000);
+tick();refresh();refreshDetails();setInterval(tick,1000);setInterval(refresh,5000);setInterval(refreshDetails,30000);

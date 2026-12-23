@@ -1,6 +1,12 @@
 {
   "schema": 1,
   "programs": {
+    "364": {
+      "imdbId": "tt28077068",
+      "summary": "A Sikh American Army officer challenges the military's demand that he abandon his religious attire, fighting for the right to serve while keeping his turban and beard.",
+      "excerpt": false,
+      "sourceUrl": "https://www.nyiff.us/film/Colonel-Kalsi_184/"
+    },
     "rxb5ibh6Hi0": {
       "imdbId": "tt0152778",
       "summary": "Mighty Mouse answers a message from three shipwrecked mice stranded on an island overrun by hostile cats.",

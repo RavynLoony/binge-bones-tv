@@ -3310,5 +3310,15 @@
     "date": "2021-12-25",
     "source": "https://www.youtube.com/watch?v=WJGacl8G1ug",
     "checkedAt": "2026-12-23T17:12:09.181Z"
+  },
+  {
+    "id": 363,
+    "title": "Doc Martin: Last Christmas in Portwenn (2022) (S10E09)",
+    "videoIds": [
+      "s2VKuz6Cnt8"
+    ],
+    "date": "2022-12-25",
+    "source": "https://www.itv.com/news/westcountry/2022-12-16/martin-clunes-on-what-to-expect-in-doc-martin-christmas-special",
+    "checkedAt": "2026-12-23T17:26:03.026Z"
   }
 ]

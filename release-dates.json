@@ -3330,5 +3330,15 @@
     "date": "2023-05-13",
     "source": "https://www.nyiff.us/film/Colonel-Kalsi_184/",
     "checkedAt": "2026-12-23T18:08:21.813Z"
+  },
+  {
+    "id": 365,
+    "title": "Midsomer Murders: A Climate of Death (2023) (S24E04)",
+    "videoIds": [
+      "echfw8b-9eU"
+    ],
+    "date": "2023-12-25",
+    "source": "https://tv.apple.com/us/episode/a-climate-of-death/umc.cmc.29p9v9g4dwx6ljwm7oern62n5",
+    "checkedAt": "2026-12-23T18:20:12.350Z"
   }
 ]

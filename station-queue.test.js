@@ -9,8 +9,14 @@ function embedPage(videoId,status={status:'OK',playableInEmbed:true},flags={}){
     embedded_player_response:JSON.stringify({previewPlayabilityStatus:status,videoFlags:flags})}};
   return '<script>ytcfg.set('+JSON.stringify(config)+');</script>';
 }
+function watchPage(videoId,formats=[{mimeType:'video/mp4'}],playabilityStatus={status:'OK'}){
+  return '<script>var ytInitialPlayerResponse = '+JSON.stringify({videoDetails:{videoId},playabilityStatus,streamingData:{adaptiveFormats:formats}})+';</script>';
+}
+function positivePage(url){
+  return url.includes('/watch?v=')?watchPage(url.split('=').pop()):embedPage(url.split('/').pop());
+}
 function allowEmbeds(t){
-  return t.mock.method(globalThis,'fetch',async url=>new Response(embedPage(url.split('/').pop())));
+  return t.mock.method(globalThis,'fetch',async url=>new Response(positivePage(url)));
 }
 const start=Date.parse('2026-12-01T00:00:00Z');
 const schedule={schema:1,versions:[{startAt:new Date(start).toISOString(),items:[a,b,c]}]};
@@ -23,7 +29,7 @@ test('append after the rotating queue without interrupting the current broadcast
   assert.equal(Date.parse(out.versions[1].startAt),start+600000);
   assert.equal(slotAt(versionsOf(out),now).item.videoId,a.videoId);
   assert.equal(schedule.versions.length,1);
-  assert.equal(requests.mock.callCount(),1);
+  assert.equal(requests.mock.callCount(),2);
   const [url,options]=requests.mock.calls[0].arguments;
   assert.equal(url,'https://www.youtube.com/embed/'+d.videoId);
   assert.equal(options.headers.Referer,'https://ravynloony.github.io/');
@@ -78,10 +84,10 @@ test('owner denial in HTTP 200 blocks the batch and identifies the upload',async
       description:{content:'Playback on other websites has been disabled by the video owner'}
     }}}}};
   const calls=t.mock.method(globalThis,'fetch',async url=>new Response(
-    url.endsWith(film.videoId)?embedPage(film.videoId,denied):embedPage(d.videoId)));
+    url.endsWith(film.videoId)?embedPage(film.videoId,denied):positivePage(url)));
   await assert.rejects(appendPrograms(schedule,[d,film],start+120000),
     /Mannequin in Red \(1958\) \[zpbOEeHM3sQ\] blocked - Owner disabled embedding/);
-  assert.equal(calls.mock.callCount(),2);
+  assert.equal(calls.mock.callCount(),3);
   assert.equal(JSON.stringify(schedule),original);
 });
 test('missing, contradictory and unrelated player results cannot approve an upload',async t=>{
@@ -121,13 +127,13 @@ test('a transient outage can recover and the cutover uses the clock after checki
   let now=start+120000;
   t.mock.method(Date,'now',()=>now);
   let tries=0;
-  t.mock.method(globalThis,'fetch',async()=>{
+  t.mock.method(globalThis,'fetch',async url=>{
     if(!tries++)return new Response('',{status:503});
     now=start+610000;
-    return new Response(embedPage(d.videoId));
+    return new Response(positivePage(url));
   });
   const result=await appendPrograms(schedule,[d]);
-  assert.equal(tries,2);
+  assert.equal(tries,3);
   assert.equal(result.versions.at(-1).startAt,iso(start+1200000));
   assert.equal(slotAt(versionsOf(result),now).item.videoId,b.videoId);
 });
@@ -159,8 +165,8 @@ test('CLI check is read-only and a failed batch leaves the file byte-for-byte in
   const source=JSON.stringify(schedule);
   fs.writeFileSync(file,source);
   const stub=path.join(cwd,'preview.cjs');
-  fs.writeFileSync(stub, 'const embedPage='+embedPage.toString()+';\n'+
-    "global.fetch=async url=>new Response(url.endsWith('EEEEEEEEEEE')?'unknown':embedPage(url.split('/').pop()));");
+  fs.writeFileSync(stub, 'const embedPage='+embedPage.toString()+';\nconst watchPage='+watchPage.toString()+';\nconst positivePage='+positivePage.toString()+';\n'+
+    "global.fetch=async url=>new Response(url.endsWith('EEEEEEEEEEE')?'unknown':positivePage(url));");
   const call=(...args)=>spawnSync(process.execPath,['--require',stub,path.join(__dirname,'station-add.js'),...args],{cwd,encoding:'utf8'});
   const check=call('--check',d.videoId);
   assert.equal(check.status,0,check.stderr);
@@ -185,7 +191,7 @@ test('CLI check is read-only and a failed batch leaves the file byte-for-byte in
   assert.deepEqual(JSON.parse(list.stdout).works.map(w=>w.id),[4]);
   assert.equal(fs.readFileSync(catalogPath,'utf8'),saved);
   assert.equal(fs.readFileSync(file,'utf8'),after);
-  fs.appendFileSync(stub,"\nglobal.fetch=async url=>{require('fs').writeFileSync('release-dates.json','[ ]');return new Response(embedPage(url.split('/').pop()))};");
+  fs.appendFileSync(stub,"\nglobal.fetch=async url=>{require('fs').writeFileSync('release-dates.json','[ ]');return new Response(positivePage(url))};");
   const changed=call(JSON.stringify(p('FFFFFFFFFFF')));
   assert.equal(changed.status,1);
   assert.match(changed.stderr,/release-dates.json changed/);
@@ -336,7 +342,7 @@ test('a pending same-day addition joins both lists immediately and still goes to
   assert.equal(last.items.at(-1).videoId,x.videoId);
   assert.equal(last.specials[0].id,out.catalog[0].id);
   assert.equal(last.specials[0].at,baseTime+hour);
-  assert.equal(spy.mock.callCount(),1);
+  assert.equal(spy.mock.callCount(),2);
   assert.equal(liveSlot(out.schedule.versions,baseTime+hour+600000).p.videoId,b.videoId);
 });
 test('adding during a special carries remaining appointments across the new version without taking a regular turn',async t=>{
@@ -459,4 +465,21 @@ test('D1 labels a delayed cron sample with the program airing at the minute boun
     [minute/60000,0,first.videoId,baseTime,cut],
     [minute/60000+1,0,second.videoId,cut,cut+second.duration*1000]
   ]);
+});
+
+
+test('positive embed preview still rejects DRM-protected picture, age gate and missing picture metadata',async t=>{
+  let page;
+  t.mock.method(globalThis,'fetch',async url=>new Response(url.includes('/watch?v=')?page:embedPage(d.videoId)));
+  page=watchPage(d.videoId,[{mimeType:'video/mp4',drmFamilies:['WIDEVINE']},{mimeType:'video/webm',drmFamilies:['WIDEVINE']}]);
+  await assert.rejects(appendPrograms(schedule,[d],start),/blocked - DRM-protected video/);
+  page=watchPage(d.videoId,[],{status:'LOGIN_REQUIRED',reason:'Sign in to confirm your age'});
+  await assert.rejects(appendPrograms(schedule,[d],start),/blocked - Age verification required/);
+  page=watchPage(d.videoId,[]);
+  await assert.rejects(appendPrograms(schedule,[d],start),/unverified - No video renditions/);
+  page=watchPage(c.videoId);
+  await assert.rejects(appendPrograms(schedule,[d],start),/unverified - No matching/);
+  assert.equal(schedule.versions.length,1);
+  page=watchPage(d.videoId);
+  assert.equal((await appendPrograms(schedule,[d],start)).versions.at(-1).items.at(-1).videoId,d.videoId);
 });

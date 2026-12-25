@@ -33,6 +33,33 @@ function readPreview(html,id){
   return unverified('No matching YouTube player status');
 }
 
+// A positive embed preview is not evidence that the picture will render.
+// Read the watch-page player metadata only. Do not fetch any media URLs.
+function readPicture(html,id){
+  const match=html.match(/ytInitialPlayerResponse\s*=\s*(\{.*?\});/s);
+  let p;
+  try{p=match&&JSON.parse(match[1]);}catch{}
+  if(p?.videoDetails?.videoId!==id)return unverified('No matching watch-page video metadata');
+  const reason=p.playabilityStatus?.reason||'';
+  if(p.playabilityStatus?.status==='LOGIN_REQUIRED'&&/confirm your age|age.restrict/i.test(reason))
+    return {status:'blocked',reason:'Age verification required'};
+  if(p.playabilityStatus?.status!=='OK')return unverified('Watch-page playback not confirmed');
+  const formats=[...(p.streamingData?.formats||[]),...(p.streamingData?.adaptiveFormats||[])].filter(f=>f.mimeType?.startsWith('video/'));
+  if(!formats.length)return unverified('No video renditions verified');
+  if(formats.some(f=>f.drmFamilies?.length||f.drmTrackType))
+    return {status:'blocked',reason:'DRM-protected video renditions; picture not reliably embeddable'};
+  return {status:'allowed',reason:'YouTube permits embedded playback and metadata shows non-DRM video renditions'};
+}
+async function checkPicture(id){
+  try{
+    const response=await fetch('https://www.youtube.com/watch?v='+id,{
+      headers:{'User-Agent':'Mozilla/5.0','Accept-Language':'en-US,en;q=0.9'},
+      redirect:'error',signal:AbortSignal.timeout(10000),cache:'no-store'
+    });
+    if(!response.ok){await response.body?.cancel();return unverified('Watch-page HTTP '+response.status)}
+    return readPicture(await response.text(),id);
+  }catch{return unverified('Watch-page video metadata unavailable')}
+}
 async function checkEmbed(id){
   if(typeof id!=='string'||!/^[A-Za-z0-9_-]{11}$/.test(id))throw Error('Invalid video ID');
   for(let attempt=0;attempt<2;attempt++){
@@ -41,7 +68,10 @@ async function checkEmbed(id){
         headers:{Referer:origin,'Accept-Language':'en-US,en;q=0.9'},
         redirect:'error',signal:AbortSignal.timeout(10000),cache:'no-store'
       });
-      if(response.ok)return readPreview(await response.text(),id);
+      if(response.ok){
+        const preview=readPreview(await response.text(),id);
+        return preview.status==='allowed'?await checkPicture(id):preview;
+      }
       await response.body?.cancel();
       if(response.status<500||attempt)return unverified('YouTube HTTP '+response.status);
     }catch{
@@ -61,4 +91,5 @@ async function requireEmbeds(programs){
   }
   if(failures.length)throw Error('No programs added.\n'+failures.join('\n'));
 }
-module.exports={checkEmbed,requireEmbeds};
+module.exports={checkEmbed,checkPicture,requireEmbeds};
+

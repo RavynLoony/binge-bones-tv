@@ -65,3 +65,10 @@ Store one-time airings as `specials` inside the corresponding schedule version. 
 
 On each hourly check run `node station-priority.js` for a read-only list of unresolved works with fully measured airings after their last check. Compare against the live history for recent completions missing from the ledger. Verify the upload and complete scheduled interval before following up. Research each work once for the latest qualifying airing, save the evidence or leave the date and source null, and record `checkedAt` even when unresolved. A later completed airing qualifies for another check. Keep daily research running independently. Research only edits the catalog. The normal maintenance job picks up newly verified dates.
 
+## Playback audit
+
+Read `playback-audit.json` before every hourly audit. Keep per-upload check times and evidence across runs. Prioritize uploads in the next 24 hours with no ledger entry, then the remaining active uploads. A metadata result permitting embedding and showing non-DRM video does not verify the picture. Record `verified_picture` only after observing changing visible video frames at multiple offsets. Record blocked testing, bot checks, referrer errors and unavailable visual testing as `unverified`. Inconclusive evidence cannot retire a source. Use the supported maintenance workflow for confirmed source failures and verify the live clock before and after.
+
+Apply these checks to newly approved uploads before programming and disclose any missing visual evidence. Continue batches using the ledger rather than repeatedly starting from the first title. Avoid paid browser runs at scale.
+
+Ravyn explicitly retired `Rrdpce__FlM` (A Christmas Gift, 2022), and `QYlAed4EaPc` (Garfield) is unapproved. Neither upload may enter regular or anniversary programming without Ravyn's explicit approval. Their catalog history remains available for reference.

@@ -36,7 +36,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T00:25:46.176Z"
     },
@@ -89,7 +89,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T02:16:13.176Z"
     },
@@ -105,7 +105,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T04:09:12.176Z"
     },
@@ -121,7 +121,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T05:46:22.176Z"
     },
@@ -137,7 +137,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T07:31:29.176Z"
     },
@@ -153,7 +153,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T07:56:17.176Z"
     },
@@ -169,7 +169,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T08:42:24.176Z"
     },
@@ -185,7 +185,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T10:03:25.176Z"
     },
@@ -201,7 +201,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T10:27:57.176Z"
     },
@@ -217,7 +217,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T10:49:44.176Z"
     },
@@ -233,7 +233,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T12:15:31.176Z"
     },
@@ -249,7 +249,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T13:49:10.176Z"
     },
@@ -265,7 +265,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T14:14:27.176Z"
     },
@@ -281,7 +281,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T14:39:21.176Z"
     },
@@ -297,7 +297,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T15:00:52.176Z"
     },
@@ -313,7 +313,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T16:00:08.176Z"
     },
@@ -329,7 +329,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T16:24:32.176Z"
     },
@@ -345,7 +345,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T17:49:40.176Z"
     },
@@ -361,7 +361,7 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No changing visible frames verified. Local Chromium could not launch because its executable is absent. The cloud preview attempt decoded no frames."
+        "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T19:11:37.176Z"
     }

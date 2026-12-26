@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T16:21:45.346Z",
+  "updatedAt": "2026-12-26T17:14:28.920Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -27,7 +27,7 @@
   "uploads": {
     "Xjyh0O0-XIs": {
       "title": "The Kingdom of Diamonds (1980)",
-      "checkedAt": "2026-12-25T23:21:53.719Z",
+      "checkedAt": "2026-12-26T17:13:28.265Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -39,11 +39,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T00:25:46.176Z"
+      "nextScheduledAt": "2026-12-26T00:25:46.176Z",
+      "firstCheckedAt": "2026-12-25T23:21:53.719Z",
+      "metadataRefreshes": 1
     },
     "4sRz964lfcU": {
       "title": "Lion of the Desert (1980)",
-      "checkedAt": "2026-12-25T23:21:53.703Z",
+      "checkedAt": "2026-12-26T17:13:27.599Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -76,11 +78,13 @@
         ],
         "reason": "The preview never decoded a video frame. This is inconclusive for source availability."
       },
-      "nextScheduledAt": "2026-12-25T21:47:04.176Z"
+      "nextScheduledAt": "2026-12-25T21:47:04.176Z",
+      "firstCheckedAt": "2026-12-25T23:21:53.703Z",
+      "metadataRefreshes": 1
     },
     "CmhALfPiQAw": {
       "title": "Inside Moves (1980)",
-      "checkedAt": "2026-12-25T23:22:00.181Z",
+      "checkedAt": "2026-12-26T17:13:28.569Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -92,11 +96,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T02:16:13.176Z"
+      "nextScheduledAt": "2026-12-26T02:16:13.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:00.181Z",
+      "metadataRefreshes": 1
     },
     "fP4G2tu0fk8": {
       "title": "Invasion: UFO (1980)",
-      "checkedAt": "2026-12-25T23:22:00.274Z",
+      "checkedAt": "2026-12-26T17:13:29.279Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -108,11 +114,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T04:09:12.176Z"
+      "nextScheduledAt": "2026-12-26T04:09:12.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:00.274Z",
+      "metadataRefreshes": 1
     },
     "U_m4sDM3eg4": {
       "title": "Io e Caterina (1980)",
-      "checkedAt": "2026-12-25T23:22:01.132Z",
+      "checkedAt": "2026-12-26T17:13:29.486Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -124,11 +132,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T05:46:22.176Z"
+      "nextScheduledAt": "2026-12-26T05:46:22.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:01.132Z",
+      "metadataRefreshes": 1
     },
     "03-5cMp8SxQ": {
       "title": "Tales of the Unexpected: The Party (1980) (S03E09)",
-      "checkedAt": "2026-12-25T23:22:01.227Z",
+      "checkedAt": "2026-12-26T17:13:30.374Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -140,11 +150,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T07:31:29.176Z"
+      "nextScheduledAt": "2026-12-26T07:31:29.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:01.227Z",
+      "metadataRefreshes": 1
     },
     "jsxype5qq5w": {
       "title": "A Snow White Christmas (1980)",
-      "checkedAt": "2026-12-25T23:22:01.996Z",
+      "checkedAt": "2026-12-26T17:13:30.508Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -156,11 +168,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T07:56:17.176Z"
+      "nextScheduledAt": "2026-12-26T07:56:17.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:01.996Z",
+      "metadataRefreshes": 1
     },
     "hpSPLagLU3M": {
       "title": "La guerra de los niños (1980)",
-      "checkedAt": "2026-12-25T23:22:02.227Z",
+      "checkedAt": "2026-12-26T17:13:31.427Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -172,11 +186,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T08:42:24.176Z"
+      "nextScheduledAt": "2026-12-26T08:42:24.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:02.227Z",
+      "metadataRefreshes": 1
     },
     "8FxZap0eTJU": {
       "title": "Benson: Benson's Groupie (1980) (S02E07)",
-      "checkedAt": "2026-12-25T23:22:02.928Z",
+      "checkedAt": "2026-12-26T17:13:31.439Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -188,11 +204,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T10:03:25.176Z"
+      "nextScheduledAt": "2026-12-26T10:03:25.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:02.928Z",
+      "metadataRefreshes": 1
     },
     "FOPBfi9W_vY": {
       "title": "Spider-Man: The Incredible Shrinking Spider-Man (1981) (S01E15)",
-      "checkedAt": "2026-12-25T23:22:03.286Z",
+      "checkedAt": "2026-12-26T17:13:32.358Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -204,11 +222,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T10:27:57.176Z"
+      "nextScheduledAt": "2026-12-26T10:27:57.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:03.286Z",
+      "metadataRefreshes": 1
     },
     "hUXaFj3HNOI": {
       "title": "Space Warrior Baldios: The Movie (1981)",
-      "checkedAt": "2026-12-25T23:22:03.935Z",
+      "checkedAt": "2026-12-26T17:13:32.393Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -220,11 +240,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T10:49:44.176Z"
+      "nextScheduledAt": "2026-12-26T10:49:44.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:03.935Z",
+      "metadataRefreshes": 1
     },
     "AyNwy5Fb2Og": {
       "title": "Outside Edge (1982)",
-      "checkedAt": "2026-12-25T23:22:04.256Z",
+      "checkedAt": "2026-12-26T17:13:33.322Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -236,11 +258,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T12:15:31.176Z"
+      "nextScheduledAt": "2026-12-26T12:15:31.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:04.256Z",
+      "metadataRefreshes": 1
     },
     "nnl-peDwG9w": {
       "title": "Super Dimension Fortress Macross: First Contact (1982) (S01E11)",
-      "checkedAt": "2026-12-25T23:22:04.865Z",
+      "checkedAt": "2026-12-26T17:13:33.408Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -252,11 +276,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T13:49:10.176Z"
+      "nextScheduledAt": "2026-12-26T13:49:10.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:04.865Z",
+      "metadataRefreshes": 1
     },
     "OpvHZxv91jU": {
       "title": "Archie Bunker's Place: Father Christmas (1982) (S04E11)",
-      "checkedAt": "2026-12-25T23:22:05.163Z",
+      "checkedAt": "2026-12-26T17:13:34.279Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -268,11 +294,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T14:14:27.176Z"
+      "nextScheduledAt": "2026-12-26T14:14:27.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:05.163Z",
+      "metadataRefreshes": 1
     },
     "GLWxJ8d1wu8": {
       "title": "He-Man and the Masters of the Universe: Evilseed (1983) (S01E25)",
-      "checkedAt": "2026-12-25T23:22:05.845Z",
+      "checkedAt": "2026-12-26T17:13:34.516Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -284,11 +312,13 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T14:39:21.176Z"
+      "nextScheduledAt": "2026-12-26T14:39:21.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:05.845Z",
+      "metadataRefreshes": 1
     },
     "1sCI8nhlLlg": {
       "title": "A Talent for Murder (1983)",
-      "checkedAt": "2026-12-25T23:22:05.969Z",
+      "checkedAt": "2026-12-26T17:13:35.191Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -300,7 +330,9 @@
         "status": "unverified",
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
-      "nextScheduledAt": "2026-12-26T15:00:52.176Z"
+      "nextScheduledAt": "2026-12-26T15:00:52.176Z",
+      "firstCheckedAt": "2026-12-25T23:22:05.969Z",
+      "metadataRefreshes": 1
     },
     "eM7K2KYDNHU": {
       "title": "Newhart: The Looks of Love (1983) (S02E09)",
@@ -322,7 +354,7 @@
     },
     "VbaSGbSf3zw": {
       "title": "Don't Open Till Christmas (1984)",
-      "checkedAt": "2026-12-26T16:20:48.488Z",
+      "checkedAt": "2026-12-26T17:13:23.861Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -336,11 +368,11 @@
       },
       "nextScheduledAt": "2026-12-26T16:24:32.176Z",
       "firstCheckedAt": "2026-12-25T23:22:06.910Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "KnB1D34hALU": {
       "title": "Die Wannseekonferenz (1984)",
-      "checkedAt": "2026-12-26T16:20:53.542Z",
+      "checkedAt": "2026-12-26T17:13:23.872Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -354,7 +386,7 @@
       },
       "nextScheduledAt": "2026-12-26T17:49:40.176Z",
       "firstCheckedAt": "2026-12-25T23:22:07.683Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "eo43KkOQzCQ": {
       "title": "Arch of Triumph (1984)",
@@ -444,7 +476,7 @@
     },
     "W-BeY5NDD1E": {
       "title": "The Life and Times of Grizzly Adams: Once Upon a Starry Night (1978) (S02E24)",
-      "checkedAt": "2026-12-26T00:20:41.395Z",
+      "checkedAt": "2026-12-26T17:13:35.466Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -455,7 +487,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T00:20:41.395Z",
+      "metadataRefreshes": 1
     },
     "KlvPIDHaVZA": {
       "title": "I... For Icarus (1979)",
@@ -783,7 +817,7 @@
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
-      "checkedAt": "2026-12-26T01:11:30.925Z",
+      "checkedAt": "2026-12-26T17:13:27.357Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -794,7 +828,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T01:11:30.925Z",
+      "metadataRefreshes": 1
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
@@ -5148,51 +5184,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T16:21:45.346Z",
+    "checkedAt": "2026-12-26T17:14:28.920Z",
     "uploads": [
       "VbaSGbSf3zw",
-      "eM7K2KYDNHU",
-      "eo43KkOQzCQ",
       "KnB1D34hALU",
-      "Jp0MqjNkL3c",
-      "t2lvizCGRnw",
-      "77PXoY_0Qeg",
-      "SePQq1nFSm4",
-      "AUmtjuVznfM",
-      "Dkkk9mRPp5w",
-      "eNfTUctQYOI",
-      "Dsl42sS_V2w",
-      "97EKruFytE0",
-      "5t_Pi5WTvRo",
-      "cUH2w9iic4c",
-      "ZJj_7C5NiNI",
-      "gG9lN3DQjdU",
-      "4H8FOkQSfJs",
-      "XFFjWlYGT6Q",
-      "C35_-tl98k8"
+      "wQXSewopUd4",
+      "4sRz964lfcU",
+      "Xjyh0O0-XIs",
+      "CmhALfPiQAw",
+      "fP4G2tu0fk8",
+      "U_m4sDM3eg4",
+      "03-5cMp8SxQ",
+      "jsxype5qq5w",
+      "8FxZap0eTJU",
+      "hpSPLagLU3M",
+      "hUXaFj3HNOI",
+      "FOPBfi9W_vY",
+      "AyNwy5Fb2Og",
+      "nnl-peDwG9w",
+      "OpvHZxv91jU",
+      "GLWxJ8d1wu8",
+      "1sCI8nhlLlg",
+      "W-BeY5NDD1E"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "VbaSGbSf3zw",
-      "eM7K2KYDNHU",
-      "eo43KkOQzCQ",
       "KnB1D34hALU",
-      "Jp0MqjNkL3c",
-      "t2lvizCGRnw",
-      "77PXoY_0Qeg",
-      "SePQq1nFSm4",
-      "AUmtjuVznfM",
-      "Dkkk9mRPp5w",
-      "eNfTUctQYOI",
-      "Dsl42sS_V2w",
-      "97EKruFytE0",
-      "5t_Pi5WTvRo",
-      "cUH2w9iic4c",
-      "ZJj_7C5NiNI",
-      "gG9lN3DQjdU",
-      "4H8FOkQSfJs",
-      "XFFjWlYGT6Q",
-      "C35_-tl98k8"
+      "wQXSewopUd4",
+      "4sRz964lfcU",
+      "Xjyh0O0-XIs",
+      "CmhALfPiQAw",
+      "fP4G2tu0fk8",
+      "U_m4sDM3eg4",
+      "03-5cMp8SxQ",
+      "jsxype5qq5w",
+      "8FxZap0eTJU",
+      "hpSPLagLU3M",
+      "hUXaFj3HNOI",
+      "FOPBfi9W_vY",
+      "AyNwy5Fb2Og",
+      "nnl-peDwG9w",
+      "OpvHZxv91jU",
+      "GLWxJ8d1wu8",
+      "1sCI8nhlLlg",
+      "W-BeY5NDD1E"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

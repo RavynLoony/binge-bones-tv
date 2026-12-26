@@ -7,7 +7,7 @@ const source=fs.readFileSync(__dirname+'/cloudflare-worker.js','utf8');
 const start=Date.parse('2026-12-26T08:42:24.176Z');
 const program=(videoId)=>({kind:'youtube',videoId,title:videoId,duration:600});
 const lineup=()=>({schema:1,versions:[{startAt:new Date(start).toISOString(),items:[program('AAAAAAAAAAA'),program('BBBBBBBBBBB')]}]});
-function setup(responses,{failures=[],clock=start+120000}={}){
+function setup(responses,{failures=[],clock=start+120000,cache}={}){
   const requests=[],warnings=[],errors=[],samples=[],queries=[];
   const db={prepare(sql){
     queries.push(sql);
@@ -20,7 +20,7 @@ function setup(responses,{failures=[],clock=start+120000}={}){
     return query;
   }};
   const state={clock};
-  const context={Response,URL,
+  const context={Response,URL,caches:cache?{default:cache}:undefined,
     Date:class extends Date{static now(){return state.clock}},
     console:{warn:(...args)=>warnings.push(args),error:(...args)=>errors.push(args)},
     fetch:async(url,options)=>{
@@ -39,6 +39,13 @@ function setup(responses,{failures=[],clock=start+120000}={}){
 }
 const ok=(data=lineup())=>new Response(JSON.stringify(data));
 const unavailable=()=>new Response('Temporarily unavailable',{status:503});
+function snapshotCache(){
+  const entries=new Map();
+  return {entries,
+    async put(key,response){entries.set(key,await response.text())},
+    async match(key){return entries.has(key)?new Response(entries.get(key)):undefined}
+  };
+}
 
 test('live schedule recovers from two upstream 503s with fresh requests and the same full slot',async()=>{
   const h=setup([unavailable(),unavailable(),ok()]);
@@ -121,4 +128,85 @@ test('monitor retries preserve the scheduled minute and complete slot boundaries
   assert.equal(await h.api.monitor({scheduledTime:boundary},{DB:h.env.DB}),true);
   assert.equal(h.requests.length,2);
   assert.deepEqual(h.samples,[[Math.floor(boundary/60000),0,'AAAAAAAAAAA',start,cut]]);
+});
+
+test('a fresh validated snapshot bridges a failed upstream burst across Worker instances',async()=>{
+  const cache=snapshotCache(),first=setup([ok()],{cache});
+  assert.equal((await first.live()).status,200);
+  const next=setup([unavailable(),unavailable(),unavailable()],{cache,clock:first.state.clock+30000});
+  const response=await next.live();
+  assert.equal(response.status,200);
+  assert.deepEqual((await response.json()).versions,lineup().versions);
+  assert.equal(next.requests.length,3);
+  assert.ok(next.warnings.some(w=>w[0]==='schedule_fetch_using_recent_snapshot'));
+});
+
+test('snapshot recovery uses the current clock and preserves an already published future boundary',async()=>{
+  const cache=snapshotCache(),data=lineup(),cut=start+130000;
+  data.versions.push({startAt:new Date(cut).toISOString(),items:[program('CCCCCCCCCCC')]});
+  const first=setup([ok(data)],{cache});await first.live();
+  const next=setup([unavailable(),unavailable(),unavailable()],{cache,clock:start+150000});
+  const result=await (await next.live()).json();
+  assert.equal(result.serverNow,next.state.clock);
+  assert.deepEqual(result.versions,[data.versions[1]]);
+  const slot=next.api.liveSlot(result.versions,next.state.clock);
+  assert.equal(slot.p.videoId,'CCCCCCCCCCC');assert.equal(slot.start,cut);assert.equal(slot.end,cut+600000);
+});
+
+test('snapshot recovery still applies fresh confirmed D1 source failures',async()=>{
+  const cache=snapshotCache(),first=setup([ok()],{cache});await first.live();
+  const next=setup([unavailable(),unavailable(),unavailable()],{cache,clock:first.state.clock+30000,
+    failures:[{video_id:'AAAAAAAAAAA',confirmed_at:start+60000}]});
+  const result=await (await next.live()).json();
+  assert.equal(next.api.liveSlot(result.versions,next.state.clock).p.videoId,'BBBBBBBBBBB');
+});
+
+test('expired snapshots fail closed and an outage cannot refresh their age',async()=>{
+  const cache=snapshotCache(),first=setup([ok()],{cache});await first.live();
+  const saved=[...cache.entries.values()][0];
+  const next=setup([unavailable(),unavailable(),unavailable()],{cache,clock:first.state.clock+90000});
+  assert.equal((await next.live()).status,503);
+  assert.equal([...cache.entries.values()][0],saved);
+});
+
+test('a permanent source error cannot fall back even to a recent snapshot',async()=>{
+  const cache=snapshotCache(),first=setup([ok()],{cache});await first.live();
+  const next=setup([new Response('Missing',{status:404})],{cache,clock:first.state.clock+1000});
+  assert.equal((await next.live()).status,503);assert.equal(next.requests.length,1);
+});
+
+test('invalid or future-dated cache records cannot supply programming',async()=>{
+  for(const record of [{fetchedAt:start+121000,schedule:lineup()},{fetchedAt:start+120000,schedule:{schema:1,versions:[]}}]){
+    const cache=snapshotCache();cache.entries.set('https://binge-bones-live.ravyngranholm.workers.dev/internal/published-schedule-v1',JSON.stringify(record));
+    const h=setup([unavailable(),unavailable(),unavailable()],{cache});
+    assert.equal((await h.live()).status,503);
+  }
+});
+
+test('fresh programming always replaces the recovery snapshot',async()=>{
+  const cache=snapshotCache(),changed=lineup();changed.versions[0].items[0]=program('CCCCCCCCCCC');
+  const first=setup([ok(),ok(changed)],{cache});await first.live();first.state.clock++;await first.live();
+  const next=setup([unavailable(),unavailable(),unavailable()],{cache,clock:first.state.clock+1000});
+  const result=await (await next.live()).json();assert.equal(result.versions[0].items[0].videoId,'CCCCCCCCCCC');
+});
+
+test('a cache write failure cannot break a successful source read',async()=>{
+  const cache={async put(){throw Error('Cache unavailable')},async match(){throw Error('Cache unavailable')}};
+  const h=setup([ok()],{cache});assert.equal((await h.live()).status,200);
+  assert.ok(h.warnings.some(w=>w[0]==='schedule_snapshot_write_failed'));
+});
+
+test('an empty or unavailable snapshot cache preserves the bounded service error',async()=>{
+  for(const cache of [snapshotCache(),{async match(){throw Error('Cache unavailable')}}]){
+    const h=setup([unavailable(),unavailable(),unavailable()],{cache});
+    assert.equal((await h.live()).status,503);assert.equal(h.requests.length,3);
+  }
+});
+
+test('monitoring from a snapshot still records the scheduled minute and original complete slot',async()=>{
+  const cache=snapshotCache(),first=setup([ok()],{cache});await first.live();
+  const clock=first.state.clock+30000;
+  const h=setup([unavailable(),unavailable(),unavailable()],{cache,clock});
+  assert.equal(await h.api.monitor({scheduledTime:clock},h.env),true);
+  assert.deepEqual(h.samples,[[Math.floor(clock/60000),0,'AAAAAAAAAAA',start,start+600000]]);
 });

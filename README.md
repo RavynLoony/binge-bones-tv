@@ -30,6 +30,8 @@ The viewer service at `binge-bones-live.ravyngranholm.workers.dev` supplies pres
 
 Run `node --test station-queue.test.js station-live.test.js playback.test.js cloudflare-worker.test.js` to test upload checks, playback, rotation, retirement and recovery from temporary schedule-fetch failures. The deployed Worker source is in `cloudflare-worker.js`. Its live-clock helper must match `station-live.js`. The maintenance job retries if the branch changes while it is committing.
 
+The Worker retries temporary schedule-fetch failures before using a validated snapshot younger than 90 seconds. The snapshot retains published future boundaries; the broadcast clock and confirmed D1 source failures are resolved afresh. A cold or expired cache and permanent upstream HTTP errors still return a service error. Snapshot use is recorded in Worker logs and requires no additional binding.
+
 GitHub Pages public repositories expose source and program listings. Never put API keys in these files.
 
 ## Program summaries

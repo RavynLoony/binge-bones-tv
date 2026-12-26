@@ -158,13 +158,20 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {status,
 const MINUTE=60000;
 const RETENTION=30*86400000;
 const SCHEDULE_URL='https://raw.githubusercontent.com/RavynLoony/binge-bones-tv/main/schedule.json';
+const SCHEDULE_SNAPSHOT_KEY='https://binge-bones-live.ravyngranholm.workers.dev/internal/published-schedule-v1';
+const SCHEDULE_SNAPSHOT_MAX_AGE=90000;
+function validPublishedSchedule(schedule){
+  return schedule?.schema===1&&Array.isArray(schedule.versions)&&schedule.versions.length>0;
+}
 // A transient upstream response must not strand viewers or lose a minute of
-// measured history. Every attempt is fresh; never substitute an older lineup.
+// measured history. Try fresh reads first. A validated snapshot can bridge only
+// a brief outage, within the planner's three-minute publication window.
 async function readPublishedSchedule(purpose,stamp){
-  let failure;
+  let failure,allowSnapshot=true;
   for(let attempt=0;attempt<3;attempt++){
     let status=0;
     try{
+      const fetchedAt=Date.now();
       const res=await fetch(SCHEDULE_URL+'?'+purpose+'='+stamp+'&attempt='+attempt,
         {cf:{cacheTtl:0,cacheEverything:false},headers:{'Cache-Control':'no-cache'}});
       status=res.status;
@@ -173,13 +180,32 @@ async function readPublishedSchedule(purpose,stamp){
         throw Error('Schedule HTTP '+status);
       }
       const schedule=await res.json();
-      if(schedule?.schema!==1||!Array.isArray(schedule.versions)||!schedule.versions.length)throw Error('Invalid schedule');
+      if(!validPublishedSchedule(schedule))throw Error('Invalid schedule');
+      // The cache is disposable and needs no new binding. Cache failures must
+      // never turn an otherwise successful source read into a service error.
+      if(globalThis.caches?.default){
+        try{await caches.default.put(SCHEDULE_SNAPSHOT_KEY,new Response(JSON.stringify({fetchedAt,schedule}),
+          {headers:{'Content-Type':'application/json','Cache-Control':'max-age=90'}}))}
+        catch(error){console.warn('schedule_snapshot_write_failed',{purpose,error:error.name})}
+      }
       return schedule;
     }catch(error){
       failure=error;
       console.warn('schedule_fetch_failed',{purpose,attempt:attempt+1,status,error:error.name});
-      if(status>=400&&status<500&&![408,425,429].includes(status))break;
+      if(status>=400&&status<500&&![408,425,429].includes(status)){allowSnapshot=false;break;}
     }
+  }
+  if(allowSnapshot&&globalThis.caches?.default){
+    try{
+      const cached=await caches.default.match(SCHEDULE_SNAPSHOT_KEY);
+      if(cached){
+        const snapshot=await cached.json(),age=Date.now()-snapshot.fetchedAt;
+        if(Number.isFinite(snapshot.fetchedAt)&&age>=0&&age<SCHEDULE_SNAPSHOT_MAX_AGE&&validPublishedSchedule(snapshot.schedule)){
+          console.warn('schedule_fetch_using_recent_snapshot',{purpose,ageMs:age});
+          return snapshot.schedule;
+        }
+      }
+    }catch(error){console.warn('schedule_snapshot_read_failed',{purpose,error:error.name})}
   }
   throw failure;
 }

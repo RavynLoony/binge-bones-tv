@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T12:25:54.429Z",
-  "activeUploadsAtCheck": 327,
+  "updatedAt": "2026-12-26T13:22:27.001Z",
+  "activeUploadsAtCheck": 326,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
   "exclusions": {
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 280,
-    "activeUploadsAttempted": 278,
-    "metadataAllowed": 277,
+    "attemptedUploads": 300,
+    "activeUploadsAttempted": 297,
+    "metadataAllowed": 296,
     "verifiedPicture": 0,
-    "confirmedFailures": 2,
-    "unverified": 278,
-    "remainingUploads": 49
+    "confirmedFailures": 3,
+    "unverified": 297,
+    "remainingUploads": 29
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -4323,31 +4323,349 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "y_iGuFeaLlI": {
+      "title": "The Saint: The Bunco Artists (S02E14) (1963)",
+      "checkedAt": "2026-12-26T13:17:55.298Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/y_iGuFeaLlI",
+        "watchUrl": "https://www.youtube.com/watch?v=y_iGuFeaLlI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Rdx-PhPm08U": {
+      "title": "Three Ruthless Ones (1963)",
+      "checkedAt": "2026-12-26T13:17:55.290Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Rdx-PhPm08U",
+        "watchUrl": "https://www.youtube.com/watch?v=Rdx-PhPm08U"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "p9n8oqUz7z8": {
+      "title": "Kraft Suspense Theatre: The Hunt (S01E09) (1963)",
+      "checkedAt": "2026-12-26T13:17:58.583Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/p9n8oqUz7z8",
+        "watchUrl": "https://www.youtube.com/watch?v=p9n8oqUz7z8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "tjq0R7oHuqE": {
+      "title": "My Three Sons: Windfall (S04E14) (1963)",
+      "checkedAt": "2026-12-26T13:17:58.640Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/tjq0R7oHuqE",
+        "watchUrl": "https://www.youtube.com/watch?v=tjq0R7oHuqE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "5AhBJCYjpb8": {
+      "title": "Bonanza: All Ye His Saints (S07E14) (1965)",
+      "checkedAt": "2026-12-26T13:17:59.556Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/5AhBJCYjpb8",
+        "watchUrl": "https://www.youtube.com/watch?v=5AhBJCYjpb8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "D5dMgU0USx4": {
+      "title": "Gideon C.I.D.: Big Fish Little Fish (S01E08) (1964)",
+      "checkedAt": "2026-12-26T13:17:59.486Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/D5dMgU0USx4",
+        "watchUrl": "https://www.youtube.com/watch?v=D5dMgU0USx4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "aUyb6cD0sgE": {
+      "title": "Voyage to the Bottom of the Sea: The Monster from Outer Space (S02E13) (1965)",
+      "checkedAt": "2026-12-26T13:20:09.408Z",
+      "status": "confirmed_failure",
+      "availability": {
+        "status": "blocked",
+        "reason": "Owner disabled embedding",
+        "embedUrl": "https://www.youtube.com/embed/aUyb6cD0sgE",
+        "watchUrl": "https://www.youtube.com/watch?v=aUyb6cD0sgE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "Embedding is disabled by the owner. No visible frame test could be performed."
+      },
+      "confirmedAt": "2026-12-26T13:20:09.408Z",
+      "confirmationEvidence": [
+        {
+          "method": "YouTube embed preview",
+          "checkedAt": "2026-12-26T13:20:09.408Z",
+          "result": "Owner disabled embedding"
+        },
+        {
+          "method": "Independent repeat of embed preview and YouTube oEmbed",
+          "checkedAt": "2026-12-26T13:20:09.408Z",
+          "result": "Owner disabled embedding",
+          "oEmbedHttpStatus": 401
+        }
+      ],
+      "retirement": {
+        "effectiveAt": "2026-12-26T13:49:10.176Z",
+        "method": "Existing station-queue.js planMaintenance source-failure path"
+      }
+    },
+    "7dYGMd2V7Jg": {
+      "title": "Misunderstood (1966)",
+      "checkedAt": "2026-12-26T13:18:00.365Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/7dYGMd2V7Jg",
+        "watchUrl": "https://www.youtube.com/watch?v=7dYGMd2V7Jg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "3tX4PvL2qmY": {
+      "title": "The Spy with a Cold Nose (1966)",
+      "checkedAt": "2026-12-26T13:18:00.560Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/3tX4PvL2qmY",
+        "watchUrl": "https://www.youtube.com/watch?v=3tX4PvL2qmY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "4jufhb8t_Fg": {
+      "title": "Nelia (2021)",
+      "checkedAt": "2026-12-26T13:18:01.320Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/4jufhb8t_Fg",
+        "watchUrl": "https://www.youtube.com/watch?v=4jufhb8t_Fg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "WJGacl8G1ug": {
+      "title": "7 vs. Wild: Niklas' 7 Tage (2021) (S01E15)",
+      "checkedAt": "2026-12-26T13:18:01.393Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/WJGacl8G1ug",
+        "watchUrl": "https://www.youtube.com/watch?v=WJGacl8G1ug"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "s2VKuz6Cnt8": {
+      "title": "Doc Martin: Last Christmas in Portwenn (2022) (S10E09)",
+      "checkedAt": "2026-12-26T13:18:02.302Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/s2VKuz6Cnt8",
+        "watchUrl": "https://www.youtube.com/watch?v=s2VKuz6Cnt8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "235vjS-qR7M": {
+      "title": "The Big Valley: Hide the Children (1966) (S02E14)",
+      "checkedAt": "2026-12-26T13:18:02.334Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/235vjS-qR7M",
+        "watchUrl": "https://www.youtube.com/watch?v=235vjS-qR7M"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "EspOW88R5_4": {
+      "title": "Colonel Kalsi (2022)",
+      "checkedAt": "2026-12-26T13:18:03.154Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/EspOW88R5_4",
+        "watchUrl": "https://www.youtube.com/watch?v=EspOW88R5_4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "echfw8b-9eU": {
+      "title": "Midsomer Murders: A Climate of Death (2023) (S24E04)",
+      "checkedAt": "2026-12-26T13:18:03.233Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/echfw8b-9eU",
+        "watchUrl": "https://www.youtube.com/watch?v=echfw8b-9eU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "xi1YS_HfNyY": {
+      "title": "Lisa: My Only Wish (2023) (Music Video)",
+      "checkedAt": "2026-12-26T13:18:04.137Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/xi1YS_HfNyY",
+        "watchUrl": "https://www.youtube.com/watch?v=xi1YS_HfNyY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "02KeKrjxL8Y": {
+      "title": "Wenn Ludwig ins Manöver zieht (1967)",
+      "checkedAt": "2026-12-26T13:18:04.166Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/02KeKrjxL8Y",
+        "watchUrl": "https://www.youtube.com/watch?v=02KeKrjxL8Y"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ZFQVV1i7TfI": {
+      "title": "Asterix and Cleopatra (1968)",
+      "checkedAt": "2026-12-26T13:18:05.069Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ZFQVV1i7TfI",
+        "watchUrl": "https://www.youtube.com/watch?v=ZFQVV1i7TfI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "hFNo-w_3LJU": {
+      "title": "Something's Happening (1967)",
+      "checkedAt": "2026-12-26T13:18:05.065Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/hFNo-w_3LJU",
+        "watchUrl": "https://www.youtube.com/watch?v=hFNo-w_3LJU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "-LHl0zf09pE": {
+      "title": "The Dean Martin Show: 1968 Christmas Show (1968) (S04E14)",
+      "checkedAt": "2026-12-26T13:18:05.956Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-LHl0zf09pE",
+        "watchUrl": "https://www.youtube.com/watch?v=-LHl0zf09pE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T12:25:54.429Z",
+    "checkedAt": "2026-12-26T13:22:27.001Z",
     "uploads": [
-      "EbfIhuC25Z4",
-      "XaKT-q4NYQM",
-      "QLYmkrOmxy4",
-      "YWMUWFofMJA",
-      "hHuyaEY5Mhw",
-      "IUs_qvTveC4",
-      "1KOt4Zrwb5I",
-      "lxVj1K8LSmc",
-      "-Wqg3vD1KXk",
-      "q3aK9tPqPyQ",
-      "7eN-czNXFbM",
-      "kulz1X1Rl3w",
-      "jyU1VZzvIMM",
-      "adtIbOVphYI",
-      "qGIxw77_YsY",
-      "4sFK4ieCAcY",
-      "gDxBBNtj-vo",
-      "BvlCEBFGYys",
-      "AXSOy4Ckaik",
-      "AcyJ7F4_lQo"
+      "y_iGuFeaLlI",
+      "Rdx-PhPm08U",
+      "p9n8oqUz7z8",
+      "tjq0R7oHuqE",
+      "5AhBJCYjpb8",
+      "D5dMgU0USx4",
+      "aUyb6cD0sgE",
+      "7dYGMd2V7Jg",
+      "3tX4PvL2qmY",
+      "4jufhb8t_Fg",
+      "WJGacl8G1ug",
+      "s2VKuz6Cnt8",
+      "235vjS-qR7M",
+      "EspOW88R5_4",
+      "echfw8b-9eU",
+      "xi1YS_HfNyY",
+      "02KeKrjxL8Y",
+      "ZFQVV1i7TfI",
+      "hFNo-w_3LJU",
+      "-LHl0zf09pE"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

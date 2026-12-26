@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T04:16:11.590Z",
+  "updatedAt": "2026-12-26T05:19:34.932Z",
   "activeUploadsAtCheck": 328,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 120,
-    "activeUploadsAttempted": 119,
-    "metadataAllowed": 119,
+    "attemptedUploads": 140,
+    "activeUploadsAttempted": 139,
+    "metadataAllowed": 139,
     "verifiedPicture": 0,
     "confirmedFailures": 1,
-    "unverified": 119,
-    "remainingUploads": 209
+    "unverified": 139,
+    "remainingUploads": 189
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -1883,31 +1883,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "aiOBmyeWhn4": {
+      "title": "The Stork Club (1945)",
+      "checkedAt": "2026-12-26T05:18:42.744Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/aiOBmyeWhn4",
+        "watchUrl": "https://www.youtube.com/watch?v=aiOBmyeWhn4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "-7oD6GmYibI": {
+      "title": "Sorelle Materassi (1944)",
+      "checkedAt": "2026-12-26T05:18:42.731Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-7oD6GmYibI",
+        "watchUrl": "https://www.youtube.com/watch?v=-7oD6GmYibI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "doNxRIZj2rs": {
+      "title": "The Drew Carey Show: Drew and the King (2001) (S07E13)",
+      "checkedAt": "2026-12-26T05:18:46.980Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/doNxRIZj2rs",
+        "watchUrl": "https://www.youtube.com/watch?v=doNxRIZj2rs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "CKi1y03_apQ": {
+      "title": "The Bernie Mac Show: A Christmas Story (2001) (S01E07)",
+      "checkedAt": "2026-12-26T05:18:46.973Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/CKi1y03_apQ",
+        "watchUrl": "https://www.youtube.com/watch?v=CKi1y03_apQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "rxb5ibh6Hi0": {
+      "title": "Swiss Cheese Family Robinson (1947)",
+      "checkedAt": "2026-12-26T05:18:47.951Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/rxb5ibh6Hi0",
+        "watchUrl": "https://www.youtube.com/watch?v=rxb5ibh6Hi0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "rr5_aRm0wPw": {
+      "title": "El santuario no se rinde (1949)",
+      "checkedAt": "2026-12-26T05:18:47.976Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/rr5_aRm0wPw",
+        "watchUrl": "https://www.youtube.com/watch?v=rr5_aRm0wPw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "xt53VWnZ-2U": {
+      "title": "Titus: Houseboat (2001) (S03E06)",
+      "checkedAt": "2026-12-26T05:18:48.917Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/xt53VWnZ-2U",
+        "watchUrl": "https://www.youtube.com/watch?v=xt53VWnZ-2U"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "YoEv8luV1JI": {
+      "title": "Pokémon: In the Knicker of Time! (2002) (S06E05)",
+      "checkedAt": "2026-12-26T05:18:49.045Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/YoEv8luV1JI",
+        "watchUrl": "https://www.youtube.com/watch?v=YoEv8luV1JI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "wHIbGyIOg8I": {
+      "title": "Andai Ia Tahu (2002)",
+      "checkedAt": "2026-12-26T05:18:49.964Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/wHIbGyIOg8I",
+        "watchUrl": "https://www.youtube.com/watch?v=wHIbGyIOg8I"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Z4GkhlCCMGM": {
+      "title": "Paycheck (2003)",
+      "checkedAt": "2026-12-26T05:18:50.119Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Z4GkhlCCMGM",
+        "watchUrl": "https://www.youtube.com/watch?v=Z4GkhlCCMGM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "B7gRwSHLDGA": {
+      "title": "Dudes in the 10th Century (2003)",
+      "checkedAt": "2026-12-26T05:18:50.948Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/B7gRwSHLDGA",
+        "watchUrl": "https://www.youtube.com/watch?v=B7gRwSHLDGA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "mts7nkbM8n8": {
+      "title": "El Cid: The Legend (2003)",
+      "checkedAt": "2026-12-26T05:18:51.215Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/mts7nkbM8n8",
+        "watchUrl": "https://www.youtube.com/watch?v=mts7nkbM8n8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "8c9A9rKNzEo": {
+      "title": "Ennaku 20 Unakku 18 (2003)",
+      "checkedAt": "2026-12-26T05:18:52.142Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/8c9A9rKNzEo",
+        "watchUrl": "https://www.youtube.com/watch?v=8c9A9rKNzEo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Z7BnmjE8y70": {
+      "title": "Totò Sapore: The Pizza Story (2003)",
+      "checkedAt": "2026-12-26T05:18:52.325Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Z7BnmjE8y70",
+        "watchUrl": "https://www.youtube.com/watch?v=Z7BnmjE8y70"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Ivq1iiJx0XU": {
+      "title": "Satyam (2003)",
+      "checkedAt": "2026-12-26T05:18:53.174Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Ivq1iiJx0XU",
+        "watchUrl": "https://www.youtube.com/watch?v=Ivq1iiJx0XU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "hxtS6dxFOKQ": {
+      "title": "Le lion (2003)",
+      "checkedAt": "2026-12-26T05:18:53.462Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/hxtS6dxFOKQ",
+        "watchUrl": "https://www.youtube.com/watch?v=hxtS6dxFOKQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "wGv2BF7UGkE": {
+      "title": "Miracles: The Letter (2003) (S01E12)",
+      "checkedAt": "2026-12-26T05:18:54.191Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/wGv2BF7UGkE",
+        "watchUrl": "https://www.youtube.com/watch?v=wGv2BF7UGkE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "g-_xOD-bxSQ": {
+      "title": "Agatha Christie's Marple: The Murder at the Vicarage (2004) (S01E02)",
+      "checkedAt": "2026-12-26T05:18:54.460Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/g-_xOD-bxSQ",
+        "watchUrl": "https://www.youtube.com/watch?v=g-_xOD-bxSQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "NMEL1C-FuUE": {
+      "title": "The Venture Bros.: A Very Venture Christmas (2004) (S01E14)",
+      "checkedAt": "2026-12-26T05:18:55.236Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/NMEL1C-FuUE",
+        "watchUrl": "https://www.youtube.com/watch?v=NMEL1C-FuUE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "BgcU8wj9E30": {
+      "title": "Totally Spies!: Super Nerd Much? (2004) (S03E10)",
+      "checkedAt": "2026-12-26T05:18:55.494Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/BgcU8wj9E30",
+        "watchUrl": "https://www.youtube.com/watch?v=BgcU8wj9E30"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T04:13:51.996Z",
+    "checkedAt": "2026-12-26T05:19:34.932Z",
     "uploads": [
-      "K0rPW-bdxeU",
-      "9T8XvmHAFUE",
-      "9jnCjlioSkU",
-      "7Q4RlvCoORc",
-      "ek-FlKPusQQ",
-      "NN6oKj5xI4c",
-      "v1TktwG7L54",
-      "HCt8Rij1X94",
-      "X3QvOV5zjk0",
-      "Vm3Ue-JeFnM",
-      "oLUOCrrfGxU",
-      "EMuLOxhJV2c",
-      "wRCifT2SXCw",
-      "k-hUckYd7bE",
-      "KaogS-OIbro",
-      "DtFNE7jtTG4",
-      "71yemX-zvgc",
-      "gnoHtOs-ggM",
-      "FXJDxeEpr9o",
-      "PQYjpKaryAA"
+      "aiOBmyeWhn4",
+      "-7oD6GmYibI",
+      "doNxRIZj2rs",
+      "CKi1y03_apQ",
+      "rxb5ibh6Hi0",
+      "rr5_aRm0wPw",
+      "xt53VWnZ-2U",
+      "YoEv8luV1JI",
+      "wHIbGyIOg8I",
+      "Z4GkhlCCMGM",
+      "B7gRwSHLDGA",
+      "mts7nkbM8n8",
+      "8c9A9rKNzEo",
+      "Z7BnmjE8y70",
+      "Ivq1iiJx0XU",
+      "hxtS6dxFOKQ",
+      "wGv2BF7UGkE",
+      "g-_xOD-bxSQ",
+      "NMEL1C-FuUE",
+      "BgcU8wj9E30"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

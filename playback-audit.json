@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T23:25:53.005Z",
+  "updatedAt": "2026-12-26T00:21:26.202Z",
   "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,12 +15,12 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 20,
-    "metadataAllowed": 20,
+    "attemptedUploads": 40,
+    "metadataAllowed": 40,
     "verifiedPicture": 0,
     "confirmedFailures": 0,
-    "unverified": 20,
-    "remainingUploads": 309
+    "unverified": 40,
+    "remainingUploads": 289
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale.",
   "uploads": {
@@ -364,6 +364,333 @@
         "reason": "No actual frame test was performed for this upload. The local Chromium executable is absent; no visible picture evidence is available."
       },
       "nextScheduledAt": "2026-12-26T19:11:37.176Z"
+    },
+    "Jp0MqjNkL3c": {
+      "title": "Tutti dentro (1984)",
+      "checkedAt": "2026-12-26T00:20:33.571Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Jp0MqjNkL3c",
+        "watchUrl": "https://www.youtube.com/watch?v=Jp0MqjNkL3c"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "t2lvizCGRnw": {
+      "title": "Highway to Heaven: Another Song for Christmas (1984) (S01E13)",
+      "checkedAt": "2026-12-26T00:20:33.586Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/t2lvizCGRnw",
+        "watchUrl": "https://www.youtube.com/watch?v=t2lvizCGRnw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "SePQq1nFSm4": {
+      "title": "Captain Tsubasa: Dream Goal (1985) (S05E11)",
+      "checkedAt": "2026-12-26T00:20:40.498Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/SePQq1nFSm4",
+        "watchUrl": "https://www.youtube.com/watch?v=SePQq1nFSm4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "77PXoY_0Qeg": {
+      "title": "St. Elsewhere: Dr. Wyler, I Presume (1984) (S03E13)",
+      "checkedAt": "2026-12-26T00:20:40.451Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/77PXoY_0Qeg",
+        "watchUrl": "https://www.youtube.com/watch?v=77PXoY_0Qeg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "W-BeY5NDD1E": {
+      "title": "The Life and Times of Grizzly Adams: Once Upon a Starry Night (1978) (S02E24)",
+      "checkedAt": "2026-12-26T00:20:41.395Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/W-BeY5NDD1E",
+        "watchUrl": "https://www.youtube.com/watch?v=W-BeY5NDD1E"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "KlvPIDHaVZA": {
+      "title": "I... For Icarus (1979)",
+      "checkedAt": "2026-12-26T00:20:41.476Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/KlvPIDHaVZA",
+        "watchUrl": "https://www.youtube.com/watch?v=KlvPIDHaVZA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Alkqaua0tio": {
+      "title": "The Magnificent Butcher (1979)",
+      "checkedAt": "2026-12-26T00:20:42.238Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Alkqaua0tio",
+        "watchUrl": "https://www.youtube.com/watch?v=Alkqaua0tio"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Wv0f685tGVg": {
+      "title": "Banjo the Woodpile Cat (1979)",
+      "checkedAt": "2026-12-26T00:20:42.445Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Wv0f685tGVg",
+        "watchUrl": "https://www.youtube.com/watch?v=Wv0f685tGVg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "0A_U3ykbpDs": {
+      "title": "Nero Wolfe (1979)",
+      "checkedAt": "2026-12-26T00:20:43.304Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/0A_U3ykbpDs",
+        "watchUrl": "https://www.youtube.com/watch?v=0A_U3ykbpDs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "xRPAGHdt3kc": {
+      "title": "Pink Suds (1979)",
+      "checkedAt": "2026-12-26T00:20:43.343Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/xRPAGHdt3kc",
+        "watchUrl": "https://www.youtube.com/watch?v=xRPAGHdt3kc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "r7tpYCLJBK0": {
+      "title": "Vega$: Classic Connection (1979) (S02E10)",
+      "checkedAt": "2026-12-26T00:20:44.219Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/r7tpYCLJBK0",
+        "watchUrl": "https://www.youtube.com/watch?v=r7tpYCLJBK0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "PZCC-3v81r4": {
+      "title": "Lady Oscar: The Rose of Versailles: Fersen kitaguni he saru (1979) (S01E11)",
+      "checkedAt": "2026-12-26T00:20:44.320Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/PZCC-3v81r4",
+        "watchUrl": "https://www.youtube.com/watch?v=PZCC-3v81r4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "AUmtjuVznfM": {
+      "title": "The Colbys: A House Divided (1985) (S01E06)",
+      "checkedAt": "2026-12-26T00:20:44.908Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/AUmtjuVznfM",
+        "watchUrl": "https://www.youtube.com/watch?v=AUmtjuVznfM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Dkkk9mRPp5w": {
+      "title": "Hyper Sapien: People from Another Star (1986)",
+      "checkedAt": "2026-12-26T00:20:45.421Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Dkkk9mRPp5w",
+        "watchUrl": "https://www.youtube.com/watch?v=Dkkk9mRPp5w"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "eNfTUctQYOI": {
+      "title": "Anubhav (1986)",
+      "checkedAt": "2026-12-26T00:20:45.917Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/eNfTUctQYOI",
+        "watchUrl": "https://www.youtube.com/watch?v=eNfTUctQYOI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Dsl42sS_V2w": {
+      "title": "Inspector Chocolate (1986)",
+      "checkedAt": "2026-12-26T00:20:46.428Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Dsl42sS_V2w",
+        "watchUrl": "https://www.youtube.com/watch?v=Dsl42sS_V2w"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "97EKruFytE0": {
+      "title": "Råttis (1986)",
+      "checkedAt": "2026-12-26T00:20:46.915Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/97EKruFytE0",
+        "watchUrl": "https://www.youtube.com/watch?v=97EKruFytE0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "5t_Pi5WTvRo": {
+      "title": "Io e mia sorella (1987)",
+      "checkedAt": "2026-12-26T00:20:47.420Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/5t_Pi5WTvRo",
+        "watchUrl": "https://www.youtube.com/watch?v=5t_Pi5WTvRo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "cUH2w9iic4c": {
+      "title": "The Tale of Genji (1987)",
+      "checkedAt": "2026-12-26T00:20:47.953Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/cUH2w9iic4c",
+        "watchUrl": "https://www.youtube.com/watch?v=cUH2w9iic4c"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ZJj_7C5NiNI": {
+      "title": "Robert Townsend and His Partners in Crime (1987)",
+      "checkedAt": "2026-12-26T00:20:48.464Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ZJj_7C5NiNI",
+        "watchUrl": "https://www.youtube.com/watch?v=ZJj_7C5NiNI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
+  },
+  "lastBatch": {
+    "checkedAt": "2026-12-26T00:21:26.202Z",
+    "uploads": [
+      "Jp0MqjNkL3c",
+      "t2lvizCGRnw",
+      "SePQq1nFSm4",
+      "77PXoY_0Qeg",
+      "W-BeY5NDD1E",
+      "KlvPIDHaVZA",
+      "Alkqaua0tio",
+      "Wv0f685tGVg",
+      "0A_U3ykbpDs",
+      "xRPAGHdt3kc",
+      "r7tpYCLJBK0",
+      "PZCC-3v81r4",
+      "AUmtjuVznfM",
+      "Dkkk9mRPp5w",
+      "eNfTUctQYOI",
+      "Dsl42sS_V2w",
+      "97EKruFytE0",
+      "5t_Pi5WTvRo",
+      "cUH2w9iic4c",
+      "ZJj_7C5NiNI"
+    ],
+    "availabilityOnly": true,
+    "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence was gathered in this batch."
   }
 }

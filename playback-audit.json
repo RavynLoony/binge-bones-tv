@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T03:13:50.259Z",
+  "updatedAt": "2026-12-26T04:13:51.996Z",
   "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,12 +15,12 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 100,
-    "metadataAllowed": 100,
+    "attemptedUploads": 120,
+    "metadataAllowed": 119,
     "verifiedPicture": 0,
     "confirmedFailures": 0,
-    "unverified": 100,
-    "remainingUploads": 229
+    "unverified": 120,
+    "remainingUploads": 209
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale.",
   "uploads": {
@@ -1564,31 +1564,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "K0rPW-bdxeU": {
+      "title": "Tom & Jerry: A Swiss Trick (1931)",
+      "checkedAt": "2026-12-26T04:13:08.644Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/K0rPW-bdxeU",
+        "watchUrl": "https://www.youtube.com/watch?v=K0rPW-bdxeU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "9T8XvmHAFUE": {
+      "title": "Teacher's Pests (1932)",
+      "checkedAt": "2026-12-26T04:13:08.659Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/9T8XvmHAFUE",
+        "watchUrl": "https://www.youtube.com/watch?v=9T8XvmHAFUE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "9jnCjlioSkU": {
+      "title": "Lorna Doone (1934)",
+      "checkedAt": "2026-12-26T04:13:12.676Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/9jnCjlioSkU",
+        "watchUrl": "https://www.youtube.com/watch?v=9jnCjlioSkU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "7Q4RlvCoORc": {
+      "title": "The Littlest Rebel (1935)",
+      "checkedAt": "2026-12-26T04:13:12.789Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/7Q4RlvCoORc",
+        "watchUrl": "https://www.youtube.com/watch?v=7Q4RlvCoORc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ek-FlKPusQQ": {
+      "title": "The Widow from Monte Carlo (1935)",
+      "checkedAt": "2026-12-26T04:13:13.669Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ek-FlKPusQQ",
+        "watchUrl": "https://www.youtube.com/watch?v=ek-FlKPusQQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "NN6oKj5xI4c": {
+      "title": "Silly Symphony: More Kittens (1936)",
+      "checkedAt": "2026-12-26T04:13:13.866Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/NN6oKj5xI4c",
+        "watchUrl": "https://www.youtube.com/watch?v=NN6oKj5xI4c"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "v1TktwG7L54": {
+      "title": "Give Me Liberty (1936)",
+      "checkedAt": "2026-12-26T04:13:14.656Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/v1TktwG7L54",
+        "watchUrl": "https://www.youtube.com/watch?v=v1TktwG7L54"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "HCt8Rij1X94": {
+      "title": "College Holiday (1936)",
+      "checkedAt": "2026-12-26T04:13:14.834Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/HCt8Rij1X94",
+        "watchUrl": "https://www.youtube.com/watch?v=HCt8Rij1X94"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "X3QvOV5zjk0": {
+      "title": "Jimmie Lunceford and His Dance Orchestra (1936)",
+      "checkedAt": "2026-12-26T04:13:15.722Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/X3QvOV5zjk0",
+        "watchUrl": "https://www.youtube.com/watch?v=X3QvOV5zjk0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Vm3Ue-JeFnM": {
+      "title": "Będzie lepiej (1936)",
+      "checkedAt": "2026-12-26T04:13:15.827Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Vm3Ue-JeFnM",
+        "watchUrl": "https://www.youtube.com/watch?v=Vm3Ue-JeFnM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "oLUOCrrfGxU": {
+      "title": "Rangle River (1936)",
+      "checkedAt": "2026-12-26T04:13:16.725Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/oLUOCrrfGxU",
+        "watchUrl": "https://www.youtube.com/watch?v=oLUOCrrfGxU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "EMuLOxhJV2c": {
+      "title": "Artists and Models Abroad (1938)",
+      "checkedAt": "2026-12-26T04:13:16.825Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/EMuLOxhJV2c",
+        "watchUrl": "https://www.youtube.com/watch?v=EMuLOxhJV2c"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "wRCifT2SXCw": {
+      "title": "Michael Shayne, Private Detective (1940)",
+      "checkedAt": "2026-12-26T04:13:17.929Z",
+      "status": "unverified",
+      "availability": {
+        "status": "blocked",
+        "reason": "Owner disabled embedding",
+        "embedUrl": "https://www.youtube.com/embed/wRCifT2SXCw",
+        "watchUrl": "https://www.youtube.com/watch?v=wRCifT2SXCw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "k-hUckYd7bE": {
+      "title": "Miracle on Main Street (1939)",
+      "checkedAt": "2026-12-26T04:13:17.717Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/k-hUckYd7bE",
+        "watchUrl": "https://www.youtube.com/watch?v=k-hUckYd7bE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "KaogS-OIbro": {
+      "title": "Sieben Jahre Pech (1940)",
+      "checkedAt": "2026-12-26T04:13:18.191Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/KaogS-OIbro",
+        "watchUrl": "https://www.youtube.com/watch?v=KaogS-OIbro"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "DtFNE7jtTG4": {
+      "title": "The Perfect Snob (1941)",
+      "checkedAt": "2026-12-26T04:13:18.683Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/DtFNE7jtTG4",
+        "watchUrl": "https://www.youtube.com/watch?v=DtFNE7jtTG4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "71yemX-zvgc": {
+      "title": "Road to Happiness (1941)",
+      "checkedAt": "2026-12-26T04:13:19.289Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/71yemX-zvgc",
+        "watchUrl": "https://www.youtube.com/watch?v=71yemX-zvgc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "gnoHtOs-ggM": {
+      "title": "Law of the Timber (1941)",
+      "checkedAt": "2026-12-26T04:13:19.636Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/gnoHtOs-ggM",
+        "watchUrl": "https://www.youtube.com/watch?v=gnoHtOs-ggM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "FXJDxeEpr9o": {
+      "title": "Vaudeville Days (1942)",
+      "checkedAt": "2026-12-26T04:13:20.411Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/FXJDxeEpr9o",
+        "watchUrl": "https://www.youtube.com/watch?v=FXJDxeEpr9o"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "PQYjpKaryAA": {
+      "title": "Der Engel mit dem Saitenspiel (1944)",
+      "checkedAt": "2026-12-26T04:13:20.525Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/PQYjpKaryAA",
+        "watchUrl": "https://www.youtube.com/watch?v=PQYjpKaryAA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T03:13:50.259Z",
+    "checkedAt": "2026-12-26T04:13:51.996Z",
     "uploads": [
-      "HBaDbWfVmAI",
-      "sV93_b9eFr4",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "-F-JfWqMG6g",
-      "YnuX4RpvOSs",
-      "g3QBOnP8r_Y",
-      "N7cax31cxpo",
-      "7A3GJVXIdJk",
-      "eprR9XbIGIY",
-      "m7_VcFcgApY",
-      "HRryU3Tt30g",
-      "UGIwHFyFBes",
-      "r5oGdgr3iF8",
-      "em51rkiL8vc",
-      "FFbEMNvU_U0",
-      "P1XFw2ZvZhM",
-      "K1KkiV8yoxg",
-      "zcrNS3mm2xo",
-      "LKzg7HnaVWk"
+      "K0rPW-bdxeU",
+      "9T8XvmHAFUE",
+      "9jnCjlioSkU",
+      "7Q4RlvCoORc",
+      "ek-FlKPusQQ",
+      "NN6oKj5xI4c",
+      "v1TktwG7L54",
+      "HCt8Rij1X94",
+      "X3QvOV5zjk0",
+      "Vm3Ue-JeFnM",
+      "oLUOCrrfGxU",
+      "EMuLOxhJV2c",
+      "wRCifT2SXCw",
+      "k-hUckYd7bE",
+      "KaogS-OIbro",
+      "DtFNE7jtTG4",
+      "71yemX-zvgc",
+      "gnoHtOs-ggM",
+      "FXJDxeEpr9o",
+      "PQYjpKaryAA"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

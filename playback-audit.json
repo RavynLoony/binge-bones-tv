@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T09:14:17.819Z",
+  "updatedAt": "2026-12-26T10:18:58.843Z",
   "activeUploadsAtCheck": 328,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 220,
-    "activeUploadsAttempted": 219,
-    "metadataAllowed": 218,
+    "attemptedUploads": 240,
+    "activeUploadsAttempted": 239,
+    "metadataAllowed": 238,
     "verifiedPicture": 0,
     "confirmedFailures": 1,
-    "unverified": 219,
-    "remainingUploads": 109
+    "unverified": 239,
+    "remainingUploads": 89
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -3403,31 +3403,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "zum_y4kJO0Q": {
+      "title": "Minecraft: Story Mode: Above and Beyond (2017) (S02E05)",
+      "checkedAt": "2026-12-26T10:17:33.848Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/zum_y4kJO0Q",
+        "watchUrl": "https://www.youtube.com/watch?v=zum_y4kJO0Q"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "6BJokXg8eLE": {
+      "title": "The Nostalgia Critic: Home Alone 2: Lost in New York (2017) (S10E50)",
+      "checkedAt": "2026-12-26T10:17:33.859Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/6BJokXg8eLE",
+        "watchUrl": "https://www.youtube.com/watch?v=6BJokXg8eLE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "L9hwGZFPSmw": {
+      "title": "Half in the Bag: Star Wars: The Last Jedi (2017) (S07E16)",
+      "checkedAt": "2026-12-26T10:17:38.935Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/L9hwGZFPSmw",
+        "watchUrl": "https://www.youtube.com/watch?v=L9hwGZFPSmw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "_lUiJsnGXh8": {
+      "title": "Honest Trailers: Jumanji (2017) (S06E46)",
+      "checkedAt": "2026-12-26T10:17:38.956Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/_lUiJsnGXh8",
+        "watchUrl": "https://www.youtube.com/watch?v=_lUiJsnGXh8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "TO_lLb8pI84": {
+      "title": "The Abbott and Costello Show: Jail (1952)",
+      "checkedAt": "2026-12-26T10:17:39.798Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/TO_lLb8pI84",
+        "watchUrl": "https://www.youtube.com/watch?v=TO_lLb8pI84"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "GZ-Gw-i60Bc": {
+      "title": "Quelque chose a changé (2017)",
+      "checkedAt": "2026-12-26T10:17:39.819Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/GZ-Gw-i60Bc",
+        "watchUrl": "https://www.youtube.com/watch?v=GZ-Gw-i60Bc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "l_lblj8Cq0o": {
+      "title": "G-Eazy feat. A$AP Rocky, Cardi B, French Montana, Juicy J, Belly: No Limit (2017)",
+      "checkedAt": "2026-12-26T10:17:40.694Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/l_lblj8Cq0o",
+        "watchUrl": "https://www.youtube.com/watch?v=l_lblj8Cq0o"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "iKFZLrWPP4k": {
+      "title": "The Adventures of Ozzie and Harriet: Boys' Christmas Money (1952)",
+      "checkedAt": "2026-12-26T10:17:40.707Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/iKFZLrWPP4k",
+        "watchUrl": "https://www.youtube.com/watch?v=iKFZLrWPP4k"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "PPMwCsDpd0o": {
+      "title": "Little Audrey: Case of the Cockeyed Canary (1952)",
+      "checkedAt": "2026-12-26T10:17:41.598Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/PPMwCsDpd0o",
+        "watchUrl": "https://www.youtube.com/watch?v=PPMwCsDpd0o"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "YQH6OimMN6g": {
+      "title": "Father Knows Best: The Christmas Story (1958)",
+      "checkedAt": "2026-12-26T10:17:41.676Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/YQH6OimMN6g",
+        "watchUrl": "https://www.youtube.com/watch?v=YQH6OimMN6g"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "4Pf_6cytBEo": {
+      "title": "Highway Patrol: Phony Insurance (1955)",
+      "checkedAt": "2026-12-26T10:17:42.448Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/4Pf_6cytBEo",
+        "watchUrl": "https://www.youtube.com/watch?v=4Pf_6cytBEo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "m8ORPpHyPCM": {
+      "title": "The Adventures of Robin Hood: The Youngest Outlaw (1955)",
+      "checkedAt": "2026-12-26T10:17:42.631Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/m8ORPpHyPCM",
+        "watchUrl": "https://www.youtube.com/watch?v=m8ORPpHyPCM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "cB7WQkTcDwc": {
+      "title": "Der Kongress tanzt (1955)",
+      "checkedAt": "2026-12-26T10:17:43.382Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/cB7WQkTcDwc",
+        "watchUrl": "https://www.youtube.com/watch?v=cB7WQkTcDwc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "h6J7nBTTzrs": {
+      "title": "Death Valley Days: The Hangman Waits (S04E08) (1955)",
+      "checkedAt": "2026-12-26T10:17:43.591Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/h6J7nBTTzrs",
+        "watchUrl": "https://www.youtube.com/watch?v=h6J7nBTTzrs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "4EWEfQegP5w": {
+      "title": "The Girl Can't Help It (1956)",
+      "checkedAt": "2026-12-26T10:17:44.239Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/4EWEfQegP5w",
+        "watchUrl": "https://www.youtube.com/watch?v=4EWEfQegP5w"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "By6ImJQjo3Q": {
+      "title": "The Adventures of Ozzie and Harriet: The Busy Christmas (S05E12) (1956)",
+      "checkedAt": "2026-12-26T10:17:44.463Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/By6ImJQjo3Q",
+        "watchUrl": "https://www.youtube.com/watch?v=By6ImJQjo3Q"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "pPDTDP1CJDA": {
+      "title": "Windom's Way (1957)",
+      "checkedAt": "2026-12-26T10:17:45.369Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/pPDTDP1CJDA",
+        "watchUrl": "https://www.youtube.com/watch?v=pPDTDP1CJDA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "mCOjyXiXX6M": {
+      "title": "Father Knows Best: The Angel's Sweater (S03E15) (1956)",
+      "checkedAt": "2026-12-26T10:17:45.197Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/mCOjyXiXX6M",
+        "watchUrl": "https://www.youtube.com/watch?v=mCOjyXiXX6M"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "nbaOJ9fc7zQ": {
+      "title": "Wien, du Stadt meiner Träume (1957)",
+      "checkedAt": "2026-12-26T10:17:46.237Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/nbaOJ9fc7zQ",
+        "watchUrl": "https://www.youtube.com/watch?v=nbaOJ9fc7zQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "A9UactPnzd4": {
+      "title": "Magoo's Private War (1957)",
+      "checkedAt": "2026-12-26T10:17:46.271Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/A9UactPnzd4",
+        "watchUrl": "https://www.youtube.com/watch?v=A9UactPnzd4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T09:14:17.819Z",
+    "checkedAt": "2026-12-26T10:18:58.843Z",
     "uploads": [
-      "6-A4zT8wp8E",
-      "mwzH7eSOwAc",
-      "NFEtS2XaVaE",
-      "Ys1CgqrhT7k",
-      "_iWp3TUDZA0",
-      "rtJVRleZHJk",
-      "LYKwaoQNQxU",
-      "ln96dfTnbeQ",
-      "ddB_E46XG7k",
-      "yAyNEj3mc_U",
-      "ug0XQ06a10Y",
-      "mNtuYgrI6Gk",
-      "GWL6CfFNfEg",
-      "KPD7KVzQaHI",
-      "1yLMxCICq60",
-      "Kc2kFk5M9x4",
-      "FaakDBgfJ7I",
-      "nfbEzfudb9w",
-      "GWYHcmRNwPE",
-      "fW7cG0apZwU"
+      "zum_y4kJO0Q",
+      "6BJokXg8eLE",
+      "L9hwGZFPSmw",
+      "_lUiJsnGXh8",
+      "TO_lLb8pI84",
+      "GZ-Gw-i60Bc",
+      "l_lblj8Cq0o",
+      "iKFZLrWPP4k",
+      "PPMwCsDpd0o",
+      "YQH6OimMN6g",
+      "4Pf_6cytBEo",
+      "m8ORPpHyPCM",
+      "cB7WQkTcDwc",
+      "h6J7nBTTzrs",
+      "4EWEfQegP5w",
+      "By6ImJQjo3Q",
+      "pPDTDP1CJDA",
+      "mCOjyXiXX6M",
+      "nbaOJ9fc7zQ",
+      "A9UactPnzd4"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

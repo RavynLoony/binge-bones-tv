@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T08:18:27.530Z",
+  "updatedAt": "2026-12-26T09:14:17.819Z",
   "activeUploadsAtCheck": 328,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 200,
-    "activeUploadsAttempted": 199,
-    "metadataAllowed": 198,
+    "attemptedUploads": 220,
+    "activeUploadsAttempted": 219,
+    "metadataAllowed": 218,
     "verifiedPicture": 0,
     "confirmedFailures": 1,
-    "unverified": 199,
-    "remainingUploads": 129
+    "unverified": 219,
+    "remainingUploads": 109
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -3103,31 +3103,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "6-A4zT8wp8E": {
+      "title": "The Unfixable Thought Machine: Health Reminder 3 (2014)",
+      "checkedAt": "2026-12-26T09:13:04.606Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/6-A4zT8wp8E",
+        "watchUrl": "https://www.youtube.com/watch?v=6-A4zT8wp8E"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "mwzH7eSOwAc": {
+      "title": "Death Battle: Kirby VS Majin Buu (2014) (S02E15)",
+      "checkedAt": "2026-12-26T09:13:04.615Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/mwzH7eSOwAc",
+        "watchUrl": "https://www.youtube.com/watch?v=mwzH7eSOwAc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "NFEtS2XaVaE": {
+      "title": "The Next Step: What Are You Waiting For? (2014) (S02E31)",
+      "checkedAt": "2026-12-26T09:13:08.219Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/NFEtS2XaVaE",
+        "watchUrl": "https://www.youtube.com/watch?v=NFEtS2XaVaE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Ys1CgqrhT7k": {
+      "title": "Chivalry of a Failed Knight: Another One: Uncrowned Sword King II (2015) (S01E12)",
+      "checkedAt": "2026-12-26T09:13:08.497Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Ys1CgqrhT7k",
+        "watchUrl": "https://www.youtube.com/watch?v=Ys1CgqrhT7k"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "_iWp3TUDZA0": {
+      "title": "Mariah Carey's Merriest Christmas (2015)",
+      "checkedAt": "2026-12-26T09:13:09.227Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/_iWp3TUDZA0",
+        "watchUrl": "https://www.youtube.com/watch?v=_iWp3TUDZA0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "rtJVRleZHJk": {
+      "title": "Bad Game Cover Art: Scrapyard Dog (2015) (S01E19)",
+      "checkedAt": "2026-12-26T09:13:09.454Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/rtJVRleZHJk",
+        "watchUrl": "https://www.youtube.com/watch?v=rtJVRleZHJk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "LYKwaoQNQxU": {
+      "title": "Eiga Youkai wocchi: Enma daiou to 5-tsu no monogataridanyan! (2015)",
+      "checkedAt": "2026-12-26T09:13:10.113Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/LYKwaoQNQxU",
+        "watchUrl": "https://www.youtube.com/watch?v=LYKwaoQNQxU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ln96dfTnbeQ": {
+      "title": "Taskara (2015)",
+      "checkedAt": "2026-12-26T09:13:10.508Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ln96dfTnbeQ",
+        "watchUrl": "https://www.youtube.com/watch?v=ln96dfTnbeQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ddB_E46XG7k": {
+      "title": "Thunderbirds Are Go: Comet Chasers (2016) (S01E21)",
+      "checkedAt": "2026-12-26T09:13:11.026Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ddB_E46XG7k",
+        "watchUrl": "https://www.youtube.com/watch?v=ddB_E46XG7k"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "yAyNEj3mc_U": {
+      "title": "Hunting Hitler: Friends in High Places (2015) (S01E07)",
+      "checkedAt": "2026-12-26T09:13:11.490Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/yAyNEj3mc_U",
+        "watchUrl": "https://www.youtube.com/watch?v=yAyNEj3mc_U"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ug0XQ06a10Y": {
+      "title": "Imagine: John Lennon 75th Birthday Concert (2015)",
+      "checkedAt": "2026-12-26T09:13:11.937Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ug0XQ06a10Y",
+        "watchUrl": "https://www.youtube.com/watch?v=ug0XQ06a10Y"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "mNtuYgrI6Gk": {
+      "title": "Double Mommy (2016)",
+      "checkedAt": "2026-12-26T09:13:12.386Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/mNtuYgrI6Gk",
+        "watchUrl": "https://www.youtube.com/watch?v=mNtuYgrI6Gk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "GWL6CfFNfEg": {
+      "title": "Risky Drinking (2016)",
+      "checkedAt": "2026-12-26T09:13:13.002Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/GWL6CfFNfEg",
+        "watchUrl": "https://www.youtube.com/watch?v=GWL6CfFNfEg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "KPD7KVzQaHI": {
+      "title": "Irresponsible (2016)",
+      "checkedAt": "2026-12-26T09:13:13.354Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/KPD7KVzQaHI",
+        "watchUrl": "https://www.youtube.com/watch?v=KPD7KVzQaHI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "1yLMxCICq60": {
+      "title": "The Keys of Christmas (2016)",
+      "checkedAt": "2026-12-26T09:13:13.879Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/1yLMxCICq60",
+        "watchUrl": "https://www.youtube.com/watch?v=1yLMxCICq60"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Kc2kFk5M9x4": {
+      "title": "Half in the Bag: Rogue One (2016) (S06E21)",
+      "checkedAt": "2026-12-26T09:13:14.416Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Kc2kFk5M9x4",
+        "watchUrl": "https://www.youtube.com/watch?v=Kc2kFk5M9x4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "FaakDBgfJ7I": {
+      "title": "Yona of the Dawn OVA: The Yellow Dragon Zeno's Past, Part 2: A Red Star Rises (2016) (S01E03)",
+      "checkedAt": "2026-12-26T09:13:14.888Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/FaakDBgfJ7I",
+        "watchUrl": "https://www.youtube.com/watch?v=FaakDBgfJ7I"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "nfbEzfudb9w": {
+      "title": "Would I Lie to You?: At Christmas (2016) (S10E10)",
+      "checkedAt": "2026-12-26T09:13:15.363Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/nfbEzfudb9w",
+        "watchUrl": "https://www.youtube.com/watch?v=nfbEzfudb9w"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "GWYHcmRNwPE": {
+      "title": "The Film Prayer (2016)",
+      "checkedAt": "2026-12-26T09:13:15.843Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/GWYHcmRNwPE",
+        "watchUrl": "https://www.youtube.com/watch?v=GWYHcmRNwPE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "fW7cG0apZwU": {
+      "title": "Drain Alcatraz (2017)",
+      "checkedAt": "2026-12-26T09:13:16.300Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/fW7cG0apZwU",
+        "watchUrl": "https://www.youtube.com/watch?v=fW7cG0apZwU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T08:18:27.530Z",
+    "checkedAt": "2026-12-26T09:14:17.819Z",
     "uploads": [
-      "kFh6c_CwdBg",
-      "OFNGlXuk-9Q",
-      "lf1WQLy5J0A",
-      "hpVV2X2fI8k",
-      "-FCOjeHru6s",
-      "OwGDVMptn8k",
-      "GNolxn9CjBQ",
-      "cP6VqB4klpQ",
-      "nXuqqy2ZWdE",
-      "DRAlK2TaTLk",
-      "FV8pas46V64",
-      "sBmlLKzMA_s",
-      "fr5A3UTD2h4",
-      "m3Qhrs_Uh1c",
-      "qJqgvLPTol0",
-      "qk7DT43hwFw",
-      "Rt6ETe753is",
-      "bN0Y3GuR-9A",
-      "Bknt00olZ0Q",
-      "a9THmo2xBkk"
+      "6-A4zT8wp8E",
+      "mwzH7eSOwAc",
+      "NFEtS2XaVaE",
+      "Ys1CgqrhT7k",
+      "_iWp3TUDZA0",
+      "rtJVRleZHJk",
+      "LYKwaoQNQxU",
+      "ln96dfTnbeQ",
+      "ddB_E46XG7k",
+      "yAyNEj3mc_U",
+      "ug0XQ06a10Y",
+      "mNtuYgrI6Gk",
+      "GWL6CfFNfEg",
+      "KPD7KVzQaHI",
+      "1yLMxCICq60",
+      "Kc2kFk5M9x4",
+      "FaakDBgfJ7I",
+      "nfbEzfudb9w",
+      "GWYHcmRNwPE",
+      "fW7cG0apZwU"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

@@ -20,7 +20,7 @@ function setup(responses,{failures=[],clock=start+120000,cache}={}){
     return query;
   }};
   const state={clock};
-  const context={Response,URL,caches:cache?{default:cache}:undefined,
+  const context={Response,URL,AbortSignal,caches:cache?{default:cache}:undefined,
     Date:class extends Date{static now(){return state.clock}},
     console:{warn:(...args)=>warnings.push(args),error:(...args)=>errors.push(args)},
     fetch:async(url,options)=>{
@@ -32,7 +32,7 @@ function setup(responses,{failures=[],clock=start+120000,cache}={}){
       return next;
     }
   };
-  const api=vm.runInNewContext(source.replace('export default','const worker =')+';({worker,loadLiveSchedule,monitor,liveSlot})',context);
+  const api=vm.runInNewContext(source.replace('export default','const worker =')+';({worker,loadLiveSchedule,monitor,liveSlot,verifySource})',context);
   const env={DB:db};
   const live=()=>api.worker.fetch({url:'https://station.invalid/live-schedule',method:'GET'},env);
   return {api,env,live,state,requests,warnings,errors,samples,queries};
@@ -209,4 +209,39 @@ test('monitoring from a snapshot still records the scheduled minute and original
   const h=setup([unavailable(),unavailable(),unavailable()],{cache,clock});
   assert.equal(await h.api.monitor({scheduledTime:clock},h.env),true);
   assert.deepEqual(h.samples,[[Math.floor(clock/60000),0,'AAAAAAAAAAA',start,start+600000]]);
+});
+
+function sourcePreview(id,status,description){
+  return 'ytcfg.set('+JSON.stringify({VIDEO_ID:id,PLAYER_VARS:{video_id:id,
+    embedded_player_response:JSON.stringify({previewPlayabilityStatus:{status,reason:'Video unavailable',errorScreen:{
+      playerInterstitialRenderer:{content:{interstitialViewModel:{description:{content:description}}}}
+    }}})}})+');';
+}
+test('source verification recognizes both owner-denial variants despite positive oEmbed metadata',async()=>{
+  for(const description of ['Playback on other websites has been disabled by the video owner',
+    'This video contains content from Starmedia, who has blocked it from display on this website or application']){
+    const h=setup([new Response('{}'),new Response(sourcePreview('AAAAAAAAAAA','UNPLAYABLE',description))]);
+    assert.equal(await h.api.verifySource('AAAAAAAAAAA'),true);
+    assert.equal(h.requests.length,2);
+    const request=h.requests[1];assert.equal(new URL(request.url).searchParams.get('origin'),'https://ravynloony.github.io');
+    assert.equal(request.options.headers.Referer,'https://ravynloony.github.io/');
+  }
+});
+test('unrelated uploads, generic page text and device or region errors cannot confirm a shared source failure',async()=>{
+  const denied='This video contains content from Starmedia, who has blocked it from display on this website or application';
+  const pages=[sourcePreview('BBBBBBBBBBB','UNPLAYABLE',denied),'AAAAAAAAAAA '+denied,
+    sourcePreview('AAAAAAAAAAA','OK',denied),sourcePreview('AAAAAAAAAAA','ERROR','Video player configuration error'),
+    sourcePreview('AAAAAAAAAAA','UNPLAYABLE','This video is not available in your country'),
+    sourcePreview('AAAAAAAAAAA','LOGIN_REQUIRED','Sign in to confirm you are not a bot')];
+  for(const page of pages){
+    const h=setup([new Response('{}'),new Response(page)]);
+    assert.equal(await h.api.verifySource('AAAAAAAAAAA'),false);
+  }
+});
+test('temporary source metadata errors remain inconclusive while existing 401 and 404 handling is preserved',async()=>{
+  for(const status of [401,403,404,429,503]){
+    const h=setup([new Response('Unavailable',{status})]);
+    assert.equal(await h.api.verifySource('AAAAAAAAAAA'),status===401||status===404);
+    assert.equal(h.requests.length,1);
+  }
 });

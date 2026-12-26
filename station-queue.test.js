@@ -117,6 +117,23 @@ test('an HTTP error by itself is inconclusive, including a rate limit',async t=>
   t.mock.method(globalThis,'fetch',async()=>new Response('no confirmation',{status}));
   for(status of [401,403,404,429])await assert.rejects(appendPrograms(schedule,[d],start),/unverified/);
 });
+test('content-owner embedding restrictions block only the matching upload and leave programming unchanged',async t=>{
+  const original=JSON.stringify(schedule);
+  const restricted={status:'UNPLAYABLE',reason:'Video unavailable',errorScreen:{
+    playerInterstitialRenderer:{content:{interstitialViewModel:{description:{
+      content:'This video contains content from Starmedia, who has blocked it from display on this website or application'
+    }}}}}};
+  let page=embedPage(d.videoId,restricted);
+  t.mock.method(globalThis,'fetch',async()=>new Response(page));
+  await assert.rejects(appendPrograms(schedule,[d],start),/blocked - Content owner blocked embedded playback/);
+  page=embedPage(c.videoId,restricted);
+  await assert.rejects(appendPrograms(schedule,[d],start),/unverified - Video ID mismatch/);
+  page=embedPage(d.videoId,{status:'UNPLAYABLE',reason:'This video is not available in your country'});
+  await assert.rejects(appendPrograms(schedule,[d],start),/unverified/);
+  page=embedPage(d.videoId,{status:'ERROR',reason:'Video player configuration error'});
+  await assert.rejects(appendPrograms(schedule,[d],start),/unverified/);
+  assert.equal(JSON.stringify(schedule),original);
+});
 test('an exact-upload account termination blocks programming while unrelated and temporary errors remain inconclusive',async t=>{
   const original=JSON.stringify(schedule);
   const terminated={status:'ERROR',reason:'Video unavailable',errorScreen:{

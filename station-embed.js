@@ -23,6 +23,8 @@ function readPreview(html,id){
     const reason=[preview.reason,error?.title?.content,error?.description?.content].join(' ');
     if(/playback on other websites has been disabled by the video owner|embedding disabled by owner/i.test(reason))
       return {status:'blocked',reason:'Owner disabled embedding'};
+    if(preview.status!=='OK'&&/this video contains content from [\s\S]+?who has blocked it from display on this website or application/i.test(reason))
+      return {status:'blocked',reason:'Content owner blocked embedded playback'};
     if(/this video is private|this video has been removed|this video has been deleted/i.test(reason))
       return {status:'blocked',reason:'Private or removed upload'};
     if(/this video is no longer available because the youtube account associated with this video has been terminated/i.test(reason))

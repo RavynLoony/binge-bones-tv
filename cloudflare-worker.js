@@ -265,16 +265,32 @@ function ensureFailures(db){
   if(!failuresReady)failuresReady=db.prepare('CREATE TABLE IF NOT EXISTS source_failures (video_id TEXT PRIMARY KEY, code INTEGER NOT NULL, reported_at INTEGER NOT NULL, checked_at INTEGER NOT NULL DEFAULT 0, confirmed_at INTEGER)').run().catch(e=>{failuresReady=null;throw e});
   return failuresReady;
 }
+function embedSourceFailure(html,id){
+  for(const match of html.matchAll(/ytcfg\.set\(\s*(\{.*?\})\s*\);/gs)){
+    try{
+      const config=JSON.parse(match[1]),vars=config.PLAYER_VARS;
+      if(!vars)continue;
+      if(vars.video_id!==id||(config.VIDEO_ID&&config.VIDEO_ID!==id))return false;
+      const preview=JSON.parse(vars.embedded_player_response)?.previewPlayabilityStatus;
+      if(!preview||preview.status==='OK')return false;
+      const error=preview.errorScreen?.playerInterstitialRenderer?.content?.interstitialViewModel;
+      const reason=[preview.reason,error?.title?.content,error?.description?.content].join(' ');
+      return /playback on other websites has been disabled by the video owner|embedding disabled by owner|this video contains content from [\s\S]+?who has blocked it from display on this website or application/i.test(reason);
+    }catch{}
+  }
+  return false;
+}
 async function verifySource(id){
   const url='https://www.youtube.com/oembed?format=json&url='+encodeURIComponent('https://www.youtube.com/watch?v='+id);
   try{
     const r=await fetch(url,{signal:AbortSignal.timeout(10000),cf:{cacheTtl:0}});
     if(r.status===401||r.status===404)return true;
     if(!r.ok)return false;
-    const e=await fetch('https://www.youtube.com/embed/'+id,{signal:AbortSignal.timeout(10000),cf:{cacheTtl:0}});
+    const e=await fetch('https://www.youtube.com/embed/'+id+'?enablejsapi=1&origin='+encodeURIComponent(SITE_ORIGIN),{
+      signal:AbortSignal.timeout(10000),cf:{cacheTtl:0},headers:{Referer:SITE_ORIGIN+'/','Accept-Language':'en-US,en;q=0.9'}
+    });
     if(!e.ok)return false;
-    const body=await e.text();
-    return body.includes(id)&&/Playback on other websites has been disabled by the video owner|Embedding disabled by owner/i.test(body);
+    return embedSourceFailure(await e.text(),id);
   }catch{return false}
 }
 async function checkFailure(db,id){

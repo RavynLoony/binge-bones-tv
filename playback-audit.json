@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T14:22:32.282Z",
-  "activeUploadsAtCheck": 326,
+  "updatedAt": "2026-12-26T15:22:13.812Z",
+  "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
   "exclusions": {
@@ -15,15 +15,15 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 320,
-    "activeUploadsAttempted": 317,
-    "metadataAllowed": 316,
+    "attemptedUploads": 329,
+    "activeUploadsAttempted": 325,
+    "metadataAllowed": 325,
     "verifiedPicture": 0,
-    "confirmedFailures": 3,
-    "unverified": 317,
-    "remainingUploads": 9
+    "confirmedFailures": 4,
+    "unverified": 325,
+    "remainingUploads": 0
   },
-  "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
+  "nextRun": "Read this ledger and current GitHub schedule first. Initial metadata coverage is complete, but picture playback is unverified. Continue hourly batches up to 20: prioritize new untested uploads, then current/next-24-hour uploads with stale metadata, then remaining active uploads by oldest checkedAt, including inconclusive checks. Preserve retired-upload evidence and never restore excluded or retired programming. Refresh availability before near-term airing where needed. Continue seeking changing visible-frame evidence without paid browser runs at scale. Recalculate coverage from the latest programmed lineup.",
   "uploads": {
     "Xjyh0O0-XIs": {
       "title": "The Kingdom of Diamonds (1980)",
@@ -2666,17 +2666,17 @@
     },
     "jzw6-gOni9I": {
       "title": "Okhotniki za karavanami (2010)",
-      "checkedAt": "2026-12-26T07:17:23.942Z",
-      "status": "unverified",
+      "checkedAt": "2026-12-26T15:20:54.670Z",
+      "status": "confirmed_failure",
       "availability": {
-        "status": "unverified",
-        "reason": "YouTube did not confirm embedded playback",
+        "status": "blocked",
+        "reason": "Content owner blocked embedded playback",
         "embedUrl": "https://www.youtube.com/embed/jzw6-gOni9I",
         "watchUrl": "https://www.youtube.com/watch?v=jzw6-gOni9I"
       },
       "visual": {
         "status": "unverified",
-        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+        "reason": "No actual frame test performed. Both YouTube embed hosts explicitly report a content-owner playback restriction."
       },
       "availabilityEvidence": [
         {
@@ -2697,7 +2697,36 @@
           "oEmbedHttpStatus": 200,
           "oEmbedTitle": "Охотники за Караванами. Фильм. Все серии подряд. Военная Драма."
         }
-      ]
+      ],
+      "confirmedAt": "2026-12-26T15:19:14.277Z",
+      "confirmationEvidence": [
+        {
+          "method": "Exact-upload embed and watch-page metadata",
+          "checkedAt": "2026-12-26T15:17:49.646Z",
+          "result": "Starmedia blocked website/application embedding while the ordinary watch page reports OK",
+          "embedHttpStatus": 200,
+          "watchHttpStatus": 200,
+          "oEmbedHttpStatus": 200
+        },
+        {
+          "method": "Independent YouTube and youtube-nocookie embed checks using the station origin and referrer",
+          "checkedAt": "2026-12-26T15:19:14.277Z",
+          "result": "Both embed hosts return UNPLAYABLE with explicit Starmedia embedding restriction",
+          "urls": [
+            "https://www.youtube.com/embed/jzw6-gOni9I?enablejsapi=1&origin=https%3A%2F%2Fravynloony.github.io",
+            "https://www.youtube-nocookie.com/embed/jzw6-gOni9I?enablejsapi=1&origin=https%3A%2F%2Fravynloony.github.io"
+          ]
+        },
+        {
+          "method": "Updated exact-upload source checker repeat",
+          "checkedAt": "2026-12-26T15:20:54.670Z",
+          "result": "Content owner blocked embedded playback"
+        }
+      ],
+      "retirement": {
+        "effectiveAt": "2026-12-26T16:00:08.176Z",
+        "method": "Existing station-queue.js planMaintenance source-failure path"
+      }
     },
     "SZyoW8rUcN4": {
       "title": "Beyblade: Metal Fusion: The Wicked Peacock: Befall (2010) (S02E38)",
@@ -4941,34 +4970,162 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "dmaCQrUtFVU": {
+      "title": "The Good Life: Mr. Fix-It (1975) (S02E03)",
+      "checkedAt": "2026-12-26T15:17:08.973Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/dmaCQrUtFVU",
+        "watchUrl": "https://www.youtube.com/watch?v=dmaCQrUtFVU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "8n1hHG54zu4": {
+      "title": "The Wishing Tree (1976)",
+      "checkedAt": "2026-12-26T15:17:08.985Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/8n1hHG54zu4",
+        "watchUrl": "https://www.youtube.com/watch?v=8n1hHG54zu4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "X6ne2PooaOM": {
+      "title": "Heavenly Swallows (1976)",
+      "checkedAt": "2026-12-26T15:17:14.599Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/X6ne2PooaOM",
+        "watchUrl": "https://www.youtube.com/watch?v=X6ne2PooaOM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "9SqN8z_SqYk": {
+      "title": "Menya eto ne kasaetsya (1976)",
+      "checkedAt": "2026-12-26T15:17:14.668Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/9SqN8z_SqYk",
+        "watchUrl": "https://www.youtube.com/watch?v=9SqN8z_SqYk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "cka30m-VpYM": {
+      "title": "Wilma (1977)",
+      "checkedAt": "2026-12-26T15:17:15.502Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/cka30m-VpYM",
+        "watchUrl": "https://www.youtube.com/watch?v=cka30m-VpYM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "-M9x0C9Kqrk": {
+      "title": "Ota ala nar (1977)",
+      "checkedAt": "2026-12-26T15:17:15.689Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-M9x0C9Kqrk",
+        "watchUrl": "https://www.youtube.com/watch?v=-M9x0C9Kqrk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "_ucBpt5J9Vs": {
+      "title": "Tobi (1978)",
+      "checkedAt": "2026-12-26T15:17:16.615Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/_ucBpt5J9Vs",
+        "watchUrl": "https://www.youtube.com/watch?v=_ucBpt5J9Vs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ERCNVgZ8Ukc": {
+      "title": "George & Mildred: The Dorothy Letters (1977) (S02E06)",
+      "checkedAt": "2026-12-26T15:17:16.504Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ERCNVgZ8Ukc",
+        "watchUrl": "https://www.youtube.com/watch?v=ERCNVgZ8Ukc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Rzaxs_QD5TU": {
+      "title": "The Carpenters: A Christmas Portrait (1978)",
+      "checkedAt": "2026-12-26T15:17:17.415Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Rzaxs_QD5TU",
+        "watchUrl": "https://www.youtube.com/watch?v=Rzaxs_QD5TU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T14:22:32.282Z",
+    "checkedAt": "2026-12-26T15:22:13.812Z",
     "uploads": [
-      "k0AbD54CR6U",
-      "gNtjCke5ocU",
-      "YudGVcyDUrk",
-      "R4Wdv1imaT4",
-      "pO5lNzRarAg",
-      "QFPDLEXINbI",
-      "G6ZLZQGydPc",
-      "pTclv2CtQ7o",
-      "f0Amoz6kCMQ",
-      "1gyf5ii4hWg",
-      "Ri5V_xyi0Kw",
-      "bs6WJ-2BVu0",
-      "Ue3e6Sx34ZM",
-      "wXVekTBalsk",
-      "DG0lOXFWgUg",
-      "rHqFGwty5CM",
-      "u_UD4wxC7qc",
-      "E6sJFbMhGW0",
-      "u6HM5oVNRtI",
-      "vjePb2R6q4Q"
+      "dmaCQrUtFVU",
+      "8n1hHG54zu4",
+      "X6ne2PooaOM",
+      "9SqN8z_SqYk",
+      "cka30m-VpYM",
+      "-M9x0C9Kqrk",
+      "_ucBpt5J9Vs",
+      "ERCNVgZ8Ukc",
+      "Rzaxs_QD5TU"
+    ],
+    "recheckedUploads": [
+      "jzw6-gOni9I"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."
   },
-  "activeLineupEffectiveAt": "2026-12-26T13:49:10.176Z"
+  "activeLineupEffectiveAt": "2026-12-26T16:00:08.176Z",
+  "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z"
 }

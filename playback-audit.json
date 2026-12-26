@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T05:19:34.932Z",
+  "updatedAt": "2026-12-26T06:14:06.550Z",
   "activeUploadsAtCheck": 328,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 140,
-    "activeUploadsAttempted": 139,
-    "metadataAllowed": 139,
+    "attemptedUploads": 160,
+    "activeUploadsAttempted": 159,
+    "metadataAllowed": 159,
     "verifiedPicture": 0,
     "confirmedFailures": 1,
-    "unverified": 139,
-    "remainingUploads": 189
+    "unverified": 159,
+    "remainingUploads": 169
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -2183,31 +2183,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "g8TufQ0WWrU": {
+      "title": "His and Her Christmas (2005)",
+      "checkedAt": "2026-12-26T06:12:52.739Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/g8TufQ0WWrU",
+        "watchUrl": "https://www.youtube.com/watch?v=g8TufQ0WWrU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "1ovcyF_ynJs": {
+      "title": "The Master and Margarita (2005)",
+      "checkedAt": "2026-12-26T06:12:52.729Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/1ovcyF_ynJs",
+        "watchUrl": "https://www.youtube.com/watch?v=1ovcyF_ynJs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "iPsKkHcCTA4": {
+      "title": "The Deader the Better (2005)",
+      "checkedAt": "2026-12-26T06:12:56.076Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/iPsKkHcCTA4",
+        "watchUrl": "https://www.youtube.com/watch?v=iPsKkHcCTA4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ZF0uFIrWZLM": {
+      "title": "Il mio amico Babbo Natale (2005)",
+      "checkedAt": "2026-12-26T06:12:56.113Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ZF0uFIrWZLM",
+        "watchUrl": "https://www.youtube.com/watch?v=ZF0uFIrWZLM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "TUSNzqqLFT0": {
+      "title": "The Story of Fairytale of New York (2005)",
+      "checkedAt": "2026-12-26T06:12:56.985Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/TUSNzqqLFT0",
+        "watchUrl": "https://www.youtube.com/watch?v=TUSNzqqLFT0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "zGtmOsMv_2o": {
+      "title": "Zwei Weihnachtshunde (2005)",
+      "checkedAt": "2026-12-26T06:12:57.052Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/zGtmOsMv_2o",
+        "watchUrl": "https://www.youtube.com/watch?v=zGtmOsMv_2o"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "elVF7oG0pQs": {
+      "title": "Kanye West: Heard 'Em Say, Version 1 (2005)",
+      "checkedAt": "2026-12-26T06:12:57.947Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/elVF7oG0pQs",
+        "watchUrl": "https://www.youtube.com/watch?v=elVF7oG0pQs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "kIN8qlIzIQk": {
+      "title": "Altered (2006)",
+      "checkedAt": "2026-12-26T06:12:58.018Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/kIN8qlIzIQk",
+        "watchUrl": "https://www.youtube.com/watch?v=kIN8qlIzIQk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ufMf7XgcR80": {
+      "title": "Ramsay's Kitchen Nightmares: Momma Cherri's Soul Food Shack Revisited (2006) (S04E06)",
+      "checkedAt": "2026-12-26T06:12:58.993Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ufMf7XgcR80",
+        "watchUrl": "https://www.youtube.com/watch?v=ufMf7XgcR80"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Prd4TDBjgCc": {
+      "title": "Reflections of Lady in the Water (2006)",
+      "checkedAt": "2026-12-26T06:12:59.030Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Prd4TDBjgCc",
+        "watchUrl": "https://www.youtube.com/watch?v=Prd4TDBjgCc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "qkEpuOyaJvo": {
+      "title": "Ruby Gentry (1952)",
+      "checkedAt": "2026-12-26T06:12:59.989Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qkEpuOyaJvo",
+        "watchUrl": "https://www.youtube.com/watch?v=qkEpuOyaJvo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "eepGHKMdcLg": {
+      "title": "The Worst Week of My Life: The Worst Christmas of My Life: Part 1 (2006) (S03E01)",
+      "checkedAt": "2026-12-26T06:12:59.961Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/eepGHKMdcLg",
+        "watchUrl": "https://www.youtube.com/watch?v=eepGHKMdcLg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "jTScUYJeNDM": {
+      "title": "Fröhliche Weihnachten (2007)",
+      "checkedAt": "2026-12-26T06:13:01.064Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/jTScUYJeNDM",
+        "watchUrl": "https://www.youtube.com/watch?v=jTScUYJeNDM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "w4cEG2Vl8iM": {
+      "title": "Biography: The Monkees (2007) (S21E30)",
+      "checkedAt": "2026-12-26T06:13:01.111Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/w4cEG2Vl8iM",
+        "watchUrl": "https://www.youtube.com/watch?v=w4cEG2Vl8iM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "tqqhZ8Fsseg": {
+      "title": "Masha and the Bear: Pilot (2007) (S01E00)",
+      "checkedAt": "2026-12-26T06:13:02.091Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/tqqhZ8Fsseg",
+        "watchUrl": "https://www.youtube.com/watch?v=tqqhZ8Fsseg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "lPArheJqTCI": {
+      "title": "MonsterQuest: Gigantic Killer Fish (2007) (S01E08)",
+      "checkedAt": "2026-12-26T06:13:02.176Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/lPArheJqTCI",
+        "watchUrl": "https://www.youtube.com/watch?v=lPArheJqTCI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "8R3GDqqJWA0": {
+      "title": "The Making of Dr. Horrible’s Sing-Along Blog (2008)",
+      "checkedAt": "2026-12-26T06:13:03.031Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/8R3GDqqJWA0",
+        "watchUrl": "https://www.youtube.com/watch?v=8R3GDqqJWA0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "MNNpjBtu1W0": {
+      "title": "Il cosmo sul comò (2008)",
+      "checkedAt": "2026-12-26T06:13:03.154Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/MNNpjBtu1W0",
+        "watchUrl": "https://www.youtube.com/watch?v=MNNpjBtu1W0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "7x3-EAvFqog": {
+      "title": "Abhiyum Naanum (2008)",
+      "checkedAt": "2026-12-26T06:13:04.025Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/7x3-EAvFqog",
+        "watchUrl": "https://www.youtube.com/watch?v=7x3-EAvFqog"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Zg6NFCE9xfs": {
+      "title": "Neninthe (2008)",
+      "checkedAt": "2026-12-26T06:13:04.037Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Zg6NFCE9xfs",
+        "watchUrl": "https://www.youtube.com/watch?v=Zg6NFCE9xfs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T05:19:34.932Z",
+    "checkedAt": "2026-12-26T06:14:06.550Z",
     "uploads": [
-      "aiOBmyeWhn4",
-      "-7oD6GmYibI",
-      "doNxRIZj2rs",
-      "CKi1y03_apQ",
-      "rxb5ibh6Hi0",
-      "rr5_aRm0wPw",
-      "xt53VWnZ-2U",
-      "YoEv8luV1JI",
-      "wHIbGyIOg8I",
-      "Z4GkhlCCMGM",
-      "B7gRwSHLDGA",
-      "mts7nkbM8n8",
-      "8c9A9rKNzEo",
-      "Z7BnmjE8y70",
-      "Ivq1iiJx0XU",
-      "hxtS6dxFOKQ",
-      "wGv2BF7UGkE",
-      "g-_xOD-bxSQ",
-      "NMEL1C-FuUE",
-      "BgcU8wj9E30"
+      "g8TufQ0WWrU",
+      "1ovcyF_ynJs",
+      "iPsKkHcCTA4",
+      "ZF0uFIrWZLM",
+      "TUSNzqqLFT0",
+      "zGtmOsMv_2o",
+      "elVF7oG0pQs",
+      "kIN8qlIzIQk",
+      "ufMf7XgcR80",
+      "Prd4TDBjgCc",
+      "qkEpuOyaJvo",
+      "eepGHKMdcLg",
+      "jTScUYJeNDM",
+      "w4cEG2Vl8iM",
+      "tqqhZ8Fsseg",
+      "lPArheJqTCI",
+      "8R3GDqqJWA0",
+      "MNNpjBtu1W0",
+      "7x3-EAvFqog",
+      "Zg6NFCE9xfs"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

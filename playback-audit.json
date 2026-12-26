@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T18:22:04.961Z",
+  "updatedAt": "2026-12-26T19:20:48.687Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -390,7 +390,7 @@
     },
     "eo43KkOQzCQ": {
       "title": "Arch of Triumph (1984)",
-      "checkedAt": "2026-12-26T18:20:51.878Z",
+      "checkedAt": "2026-12-26T19:19:33.952Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -404,11 +404,11 @@
       },
       "nextScheduledAt": "2026-12-26T19:11:37.176Z",
       "firstCheckedAt": "2026-12-25T23:22:07.785Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Jp0MqjNkL3c": {
       "title": "Tutti dentro (1984)",
-      "checkedAt": "2026-12-26T16:20:54.499Z",
+      "checkedAt": "2026-12-26T19:19:33.941Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -421,7 +421,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:33.571Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "t2lvizCGRnw": {
       "title": "Highway to Heaven: Another Song for Christmas (1984) (S01E13)",
@@ -1003,7 +1003,7 @@
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
-      "checkedAt": "2026-12-26T01:11:36.931Z",
+      "checkedAt": "2026-12-26T19:19:38.205Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1014,7 +1014,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T01:11:36.931Z",
+      "metadataRefreshes": 1
     },
     "qkm4JYSzE70": {
       "title": "Highlander: See No Evil (1992) (S01E11)",
@@ -1035,7 +1037,7 @@
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
-      "checkedAt": "2026-12-26T01:11:37.957Z",
+      "checkedAt": "2026-12-26T19:19:38.234Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1046,11 +1048,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T01:11:37.957Z",
+      "metadataRefreshes": 1
     },
     "u5iG4PCQEk0": {
       "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
-      "checkedAt": "2026-12-26T01:11:38.175Z",
+      "checkedAt": "2026-12-26T19:19:38.998Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1061,11 +1065,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T01:11:38.175Z",
+      "metadataRefreshes": 1
     },
     "O1r0ARstcSc": {
       "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
-      "checkedAt": "2026-12-26T01:11:39.023Z",
+      "checkedAt": "2026-12-26T19:19:39.252Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1076,11 +1082,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T01:11:39.023Z",
+      "metadataRefreshes": 1
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
-      "checkedAt": "2026-12-26T02:20:35.479Z",
+      "checkedAt": "2026-12-26T19:19:40.262Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1091,11 +1099,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:35.479Z",
+      "metadataRefreshes": 1
     },
     "PGhkXFQF62I": {
       "title": "The Adventures of Pete & Pete: Rangeboy (1993) (S01E04)",
-      "checkedAt": "2026-12-26T02:20:35.434Z",
+      "checkedAt": "2026-12-26T19:19:40.004Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1106,11 +1116,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:35.434Z",
+      "metadataRefreshes": 1
     },
     "rQCjse6LJVk": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
-      "checkedAt": "2026-12-26T02:20:39.599Z",
+      "checkedAt": "2026-12-26T19:19:41.056Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1121,11 +1133,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:39.599Z",
+      "metadataRefreshes": 1
     },
     "gozOHoiHles": {
       "title": "One Christmas (1994)",
-      "checkedAt": "2026-12-26T02:20:39.710Z",
+      "checkedAt": "2026-12-26T19:19:41.224Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1136,11 +1150,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:39.710Z",
+      "metadataRefreshes": 1
     },
     "KgYcDtUx4DI": {
       "title": "Magic Island (1995)",
-      "checkedAt": "2026-12-26T02:20:40.498Z",
+      "checkedAt": "2026-12-26T19:19:42.068Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1151,11 +1167,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:40.498Z",
+      "metadataRefreshes": 1
     },
     "nE2ld66WpTA": {
       "title": "NewsRadio: The Cane (1995) (S02E09)",
-      "checkedAt": "2026-12-26T02:20:40.613Z",
+      "checkedAt": "2026-12-26T19:19:42.202Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1166,11 +1184,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:40.613Z",
+      "metadataRefreshes": 1
     },
     "qCNa123eAK0": {
       "title": "NewsRadio: Xmas Story (1995) (S02E10)",
-      "checkedAt": "2026-12-26T02:20:41.436Z",
+      "checkedAt": "2026-12-26T19:19:43.147Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1181,11 +1201,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:41.436Z",
+      "metadataRefreshes": 1
     },
     "sf9Jze81Exo": {
       "title": "Facciamo paradiso (1995)",
-      "checkedAt": "2026-12-26T02:20:41.576Z",
+      "checkedAt": "2026-12-26T19:19:43.199Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1196,11 +1218,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:41.576Z",
+      "metadataRefreshes": 1
     },
     "j_Fv1JSxEUk": {
       "title": "The Thin Blue Line: Road Rage (1996) (S02E06)",
-      "checkedAt": "2026-12-26T02:20:42.297Z",
+      "checkedAt": "2026-12-26T19:19:44.079Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1211,11 +1235,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:42.297Z",
+      "metadataRefreshes": 1
     },
     "aAJCyyx-Puo": {
       "title": "Forensic Files: Raw Terror (1996) (S01E13)",
-      "checkedAt": "2026-12-26T02:20:42.494Z",
+      "checkedAt": "2026-12-26T19:19:44.237Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1226,11 +1252,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:42.494Z",
+      "metadataRefreshes": 1
     },
     "bzP9II7Lj3M": {
       "title": "Kommissar Rex: Warum starb Romeo (1996) (S03E09)",
-      "checkedAt": "2026-12-26T02:20:43.297Z",
+      "checkedAt": "2026-12-26T19:19:45.183Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1241,11 +1269,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:43.297Z",
+      "metadataRefreshes": 1
     },
     "KXUWnGL_Kcc": {
       "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
-      "checkedAt": "2026-12-26T02:20:43.623Z",
+      "checkedAt": "2026-12-26T19:19:45.208Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1256,11 +1286,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:43.623Z",
+      "metadataRefreshes": 1
     },
     "QsUspOBEsw8": {
       "title": "Auguri professore (1997)",
-      "checkedAt": "2026-12-26T02:20:44.289Z",
+      "checkedAt": "2026-12-26T19:19:46.174Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1271,11 +1303,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:44.289Z",
+      "metadataRefreshes": 1
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
-      "checkedAt": "2026-12-26T02:20:44.757Z",
+      "checkedAt": "2026-12-26T19:19:46.256Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1286,7 +1320,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T02:20:44.757Z",
+      "metadataRefreshes": 1
     },
     "4FwSQbsjnUc": {
       "title": "Who Is Running? (1997)",
@@ -5220,51 +5256,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T18:22:04.961Z",
+    "checkedAt": "2026-12-26T19:20:48.687Z",
     "uploads": [
-      "KnB1D34hALU",
       "eo43KkOQzCQ",
-      "n43lPF8laTU",
-      "PBZcuSrnHVc",
-      "rLK5SzSoPUQ",
-      "KlvPIDHaVZA",
-      "Alkqaua0tio",
-      "Wv0f685tGVg",
-      "xRPAGHdt3kc",
-      "0A_U3ykbpDs",
-      "r7tpYCLJBK0",
-      "PZCC-3v81r4",
-      "QHeD-GsBoBk",
-      "5Z2_mCmzjVE",
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "qkm4JYSzE70",
-      "Z4xKgFUAwu8"
+      "Jp0MqjNkL3c",
+      "eLhJnFccTCU",
+      "TDmgFmj1vYk",
+      "u5iG4PCQEk0",
+      "O1r0ARstcSc",
+      "PGhkXFQF62I",
+      "aWWRDeJ9H5o",
+      "rQCjse6LJVk",
+      "gozOHoiHles",
+      "KgYcDtUx4DI",
+      "nE2ld66WpTA",
+      "qCNa123eAK0",
+      "sf9Jze81Exo",
+      "j_Fv1JSxEUk",
+      "aAJCyyx-Puo",
+      "bzP9II7Lj3M",
+      "KXUWnGL_Kcc",
+      "ioTEgEcBPXU",
+      "QsUspOBEsw8"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "KnB1D34hALU",
       "eo43KkOQzCQ",
-      "n43lPF8laTU",
-      "PBZcuSrnHVc",
-      "rLK5SzSoPUQ",
-      "KlvPIDHaVZA",
-      "Alkqaua0tio",
-      "Wv0f685tGVg",
-      "xRPAGHdt3kc",
-      "0A_U3ykbpDs",
-      "r7tpYCLJBK0",
-      "PZCC-3v81r4",
-      "QHeD-GsBoBk",
-      "5Z2_mCmzjVE",
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "qkm4JYSzE70",
-      "Z4xKgFUAwu8"
+      "Jp0MqjNkL3c",
+      "eLhJnFccTCU",
+      "TDmgFmj1vYk",
+      "u5iG4PCQEk0",
+      "O1r0ARstcSc",
+      "PGhkXFQF62I",
+      "aWWRDeJ9H5o",
+      "rQCjse6LJVk",
+      "gozOHoiHles",
+      "KgYcDtUx4DI",
+      "nE2ld66WpTA",
+      "qCNa123eAK0",
+      "sf9Jze81Exo",
+      "j_Fv1JSxEUk",
+      "aAJCyyx-Puo",
+      "bzP9II7Lj3M",
+      "KXUWnGL_Kcc",
+      "ioTEgEcBPXU",
+      "QsUspOBEsw8"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

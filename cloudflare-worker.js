@@ -158,6 +158,31 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {status,
 const MINUTE=60000;
 const RETENTION=30*86400000;
 const SCHEDULE_URL='https://raw.githubusercontent.com/RavynLoony/binge-bones-tv/main/schedule.json';
+// A transient upstream response must not strand viewers or lose a minute of
+// measured history. Every attempt is fresh; never substitute an older lineup.
+async function readPublishedSchedule(purpose,stamp){
+  let failure;
+  for(let attempt=0;attempt<3;attempt++){
+    let status=0;
+    try{
+      const res=await fetch(SCHEDULE_URL+'?'+purpose+'='+stamp+'&attempt='+attempt,
+        {cf:{cacheTtl:0,cacheEverything:false},headers:{'Cache-Control':'no-cache'}});
+      status=res.status;
+      if(!res.ok){
+        await res.body?.cancel();
+        throw Error('Schedule HTTP '+status);
+      }
+      const schedule=await res.json();
+      if(schedule?.schema!==1||!Array.isArray(schedule.versions)||!schedule.versions.length)throw Error('Invalid schedule');
+      return schedule;
+    }catch(error){
+      failure=error;
+      console.warn('schedule_fetch_failed',{purpose,attempt:attempt+1,status,error:error.name});
+      if(status>=400&&status<500&&![408,425,429].includes(status))break;
+    }
+  }
+  throw failure;
+}
 let historyReady;
 function ensureHistory(db){
   if(!historyReady)historyReady=db.prepare('CREATE TABLE IF NOT EXISTS airing_minutes (minute INTEGER PRIMARY KEY, seen INTEGER NOT NULL DEFAULT 0, video_id TEXT, start_ms INTEGER, end_ms INTEGER)').run().catch(e=>{historyReady=null;throw e});
@@ -175,11 +200,10 @@ async function monitor(event,env){
   await ensureHistory(env.DB);
   const existing=await env.DB.prepare('SELECT video_id FROM airing_minutes WHERE minute=?').bind(bucket).first();
   if(existing?.video_id)return true;
-  const res=await fetch(SCHEDULE_URL+'?monitor='+bucket,{cf:{cacheTtl:0}});
-  if(!res.ok)throw Error('Schedule unavailable');
+  const base=await readPublishedSchedule('monitor',bucket);
   // History treats a sample's minute as its timestamp. Cron may arrive
   // partway through that minute, so resolve the slot at the minute boundary.
-  const slot=airingAt(effectiveSchedule(await res.json(),await confirmedFailures(env.DB)),bucket*MINUTE);
+  const slot=airingAt(effectiveSchedule(base,await confirmedFailures(env.DB)),bucket*MINUTE);
   if(!slot)return false;
   const count=await env.DB.prepare('SELECT COUNT(*) AS watching FROM viewers WHERE expires_at>?').bind(Math.floor(now/1000)).first();
   await env.DB.prepare('INSERT INTO airing_minutes (minute, seen, video_id, start_ms, end_ms) VALUES (?,?,?,?,?) ON CONFLICT(minute) DO UPDATE SET seen=MAX(airing_minutes.seen,excluded.seen),video_id=excluded.video_id,start_ms=excluded.start_ms,end_ms=excluded.end_ms').bind(bucket,Number(count.watching)>0?1:0,slot.id,slot.start,slot.end).run();
@@ -239,10 +263,8 @@ async function confirmedFailures(db){
   return rows.results.map(r=>({videoId:r.video_id,confirmedAt:r.confirmed_at}));
 }
 async function loadLiveSchedule(env){
-  const bucket=Math.floor(Date.now()/15000);
-  const r=await fetch(SCHEDULE_URL+'?live='+bucket,{cf:{cacheTtl:15,cacheEverything:true}});
-  if(!r.ok)throw Error('Schedule unavailable');
-  return effectiveSchedule(await r.json(),await confirmedFailures(env.DB));
+  const base=await readPublishedSchedule('live',Date.now());
+  return effectiveSchedule(base,await confirmedFailures(env.DB));
 }
 function recentSchedule(schedule,now=Date.now()){
   return broadcastSchedule(schedule,now);
@@ -309,7 +331,7 @@ export default {
   },
   async fetch(request, env) {
     const url = new URL(request.url);
-    if(url.pathname==='/live-schedule'&&request.method==='GET'){try{return json({...recentSchedule(await loadLiveSchedule(env)),serverNow:Date.now()})}catch{return json({error:'Live schedule unavailable'},503)}}
+    if(url.pathname==='/live-schedule'&&request.method==='GET'){try{return json({...recentSchedule(await loadLiveSchedule(env)),serverNow:Date.now()})}catch(error){console.error('live_schedule_unavailable',{error:error.name,message:error.message});return json({error:'Live schedule unavailable'},503)}}
     if(url.pathname==='/monitor-health'&&request.method==='GET'){try{return json(await monitorHealth(env.DB))}catch{return json({error:'Health unavailable'},503)}}
     if(url.pathname==='/playback-error'&&request.method==='POST'){try{return await reportPlayback(request,env)}catch{return json({error:'Playback report unavailable'},503)}}
     if(url.pathname==='/playback-errors'&&request.method==='GET'){try{return json(await playbackErrors(env.DB))}catch{return json({error:'Playback history unavailable'},503)}}

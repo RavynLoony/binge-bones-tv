@@ -1,0 +1,124 @@
+'use strict';
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const vm=require('node:vm');
+const fs=require('node:fs');
+const source=fs.readFileSync(__dirname+'/cloudflare-worker.js','utf8');
+const start=Date.parse('2026-12-26T08:42:24.176Z');
+const program=(videoId)=>({kind:'youtube',videoId,title:videoId,duration:600});
+const lineup=()=>({schema:1,versions:[{startAt:new Date(start).toISOString(),items:[program('AAAAAAAAAAA'),program('BBBBBBBBBBB')]}]});
+function setup(responses,{failures=[],clock=start+120000}={}){
+  const requests=[],warnings=[],errors=[],samples=[],queries=[];
+  const db={prepare(sql){
+    queries.push(sql);
+    const query={
+      bind(...params){return {...query,params}},
+      async first(){return sql.includes('COUNT(*)')?{watching:0}:null},
+      async all(){return {results:failures}},
+      async run(){if(sql.startsWith('INSERT INTO airing_minutes'))samples.push(this.params)}
+    };
+    return query;
+  }};
+  const state={clock};
+  const context={Response,URL,
+    Date:class extends Date{static now(){return state.clock}},
+    console:{warn:(...args)=>warnings.push(args),error:(...args)=>errors.push(args)},
+    fetch:async(url,options)=>{
+      requests.push({url,options});
+      const next=responses.shift();
+      if(next instanceof Error)throw next;
+      if(typeof next==='function')return next(state);
+      if(!next)throw Error('Unexpected fetch');
+      return next;
+    }
+  };
+  const api=vm.runInNewContext(source.replace('export default','const worker =')+';({worker,loadLiveSchedule,monitor,liveSlot})',context);
+  const env={DB:db};
+  const live=()=>api.worker.fetch({url:'https://station.invalid/live-schedule',method:'GET'},env);
+  return {api,env,live,state,requests,warnings,errors,samples,queries};
+}
+const ok=(data=lineup())=>new Response(JSON.stringify(data));
+const unavailable=()=>new Response('Temporarily unavailable',{status:503});
+
+test('live schedule recovers from two upstream 503s with fresh requests and the same full slot',async()=>{
+  const h=setup([unavailable(),unavailable(),ok()]);
+  const response=await h.live();
+  assert.equal(response.status,200);
+  const result=await response.json();
+  assert.deepEqual(result.versions,lineup().versions);
+  assert.equal(result.serverNow,h.state.clock);
+  assert.equal(h.requests.length,3);
+  assert.equal(new Set(h.requests.map(r=>r.url)).size,3);
+  for(const {options} of h.requests){
+    assert.equal(options.cf.cacheTtl,0);
+    assert.equal(options.cf.cacheEverything,false);
+    assert.equal(options.headers['Cache-Control'],'no-cache');
+  }
+  assert.equal(h.warnings.length,2);
+  assert.equal(h.errors.length,0);
+});
+
+test('a later request loads updated programming instead of reusing a cached lineup',async()=>{
+  const next=lineup();
+  next.versions[0].items[0]=program('CCCCCCCCCCC');
+  const h=setup([ok(),ok(next)]);
+  await h.live();
+  h.state.clock++;
+  const result=await (await h.live()).json();
+  assert.equal(result.versions[0].items[0].videoId,'CCCCCCCCCCC');
+  assert.equal(h.requests.length,2);
+});
+
+test('network and malformed JSON responses retry without inventing programming',async()=>{
+  const h=setup([new TypeError('Network failure'),new Response('<html>temporary upstream error</html>'),ok()]);
+  assert.equal((await h.live()).status,200);
+  assert.equal(h.requests.length,3);
+  assert.equal(h.warnings.length,2);
+});
+
+test('invalid schedules exhaust their retries and return a service error',async()=>{
+  const h=setup([ok({schema:1,versions:[]}),ok({schema:1,versions:[]}),ok({schema:1,versions:[]})]);
+  const response=await h.live();
+  assert.equal(response.status,503);
+  assert.deepEqual(await response.json(),{error:'Live schedule unavailable'});
+  assert.equal(h.requests.length,3);
+  assert.equal(h.queries.length,0);
+});
+
+test('an exhausted outage remains a 503, and a later call can recover',async()=>{
+  const h=setup([unavailable(),unavailable(),unavailable(),ok()]);
+  assert.equal((await h.live()).status,503);
+  assert.equal(h.requests.length,3);
+  assert.equal(h.errors.length,1);
+  h.state.clock++;
+  assert.equal((await h.live()).status,200);
+  assert.equal(h.requests.length,4);
+});
+
+test('permanent HTTP errors do not trigger repeated upstream requests',async()=>{
+  const h=setup([new Response('Missing',{status:404})]);
+  assert.equal((await h.live()).status,503);
+  assert.equal(h.requests.length,1);
+});
+
+test('fresh confirmed source failures still filter the recovered lineup',async()=>{
+  const h=setup([unavailable(),ok()],{failures:[{video_id:'AAAAAAAAAAA',confirmed_at:start+60000}]});
+  const schedule=await h.api.loadLiveSchedule(h.env);
+  const slot=h.api.liveSlot(schedule.versions,h.state.clock);
+  assert.equal(slot.p.videoId,'BBBBBBBBBBB');
+  assert.equal(h.requests.length,2);
+  assert.ok(h.queries.some(q=>q.includes('confirmed_at IS NOT NULL')));
+});
+
+test('monitor retries preserve the scheduled minute and complete slot boundaries',async()=>{
+  const boundary=start+60000;
+  const cut=boundary+13172;
+  const data={schema:1,versions:[
+    {startAt:new Date(start).toISOString(),items:[program('AAAAAAAAAAA')]},
+    {startAt:new Date(cut).toISOString(),items:[program('BBBBBBBBBBB')]}
+  ]};
+  const h=setup([unavailable(),state=>{state.clock+=1000;return ok(data)}],{clock:boundary+28000});
+  assert.equal(await h.api.monitor({scheduledTime:boundary},{DB:h.env.DB}),true);
+  assert.equal(h.requests.length,2);
+  assert.deepEqual(h.samples,[[Math.floor(boundary/60000),0,'AAAAAAAAAAA',start,cut]]);
+});

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T07:18:25.072Z",
+  "updatedAt": "2026-12-26T08:18:27.530Z",
   "activeUploadsAtCheck": 328,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 180,
-    "activeUploadsAttempted": 179,
-    "metadataAllowed": 178,
+    "attemptedUploads": 200,
+    "activeUploadsAttempted": 199,
+    "metadataAllowed": 198,
     "verifiedPicture": 0,
     "confirmedFailures": 1,
-    "unverified": 179,
-    "remainingUploads": 149
+    "unverified": 199,
+    "remainingUploads": 129
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -2803,31 +2803,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "kFh6c_CwdBg": {
+      "title": "Half in the Bag: The Hobbit: An Unexpected Journey (2012) (S02E23)",
+      "checkedAt": "2026-12-26T08:17:19.878Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/kFh6c_CwdBg",
+        "watchUrl": "https://www.youtube.com/watch?v=kFh6c_CwdBg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "OFNGlXuk-9Q": {
+      "title": "Ozu: Passageways (2012)",
+      "checkedAt": "2026-12-26T08:17:19.870Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/OFNGlXuk-9Q",
+        "watchUrl": "https://www.youtube.com/watch?v=OFNGlXuk-9Q"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "lf1WQLy5J0A": {
+      "title": "Ninjago: The Art of the Silent Fist (2014) (S03E02)",
+      "checkedAt": "2026-12-26T08:17:24.269Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/lf1WQLy5J0A",
+        "watchUrl": "https://www.youtube.com/watch?v=lf1WQLy5J0A"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "hpVV2X2fI8k": {
+      "title": "Endrendrum Punnagai (2013)",
+      "checkedAt": "2026-12-26T08:17:24.241Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/hpVV2X2fI8k",
+        "watchUrl": "https://www.youtube.com/watch?v=hpVV2X2fI8k"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "-FCOjeHru6s": {
+      "title": "The Great Train Robbery: A Copper’s Tale (2013) (S01E02)",
+      "checkedAt": "2026-12-26T08:17:25.143Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-FCOjeHru6s",
+        "watchUrl": "https://www.youtube.com/watch?v=-FCOjeHru6s"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "OwGDVMptn8k": {
+      "title": "The Angry Video Game Nerd: Wish List: Part 2 (2013) (S07E11)",
+      "checkedAt": "2026-12-26T08:17:25.161Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/OwGDVMptn8k",
+        "watchUrl": "https://www.youtube.com/watch?v=OwGDVMptn8k"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "GNolxn9CjBQ": {
+      "title": "Die goldene Gans (2013)",
+      "checkedAt": "2026-12-26T08:17:26.153Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/GNolxn9CjBQ",
+        "watchUrl": "https://www.youtube.com/watch?v=GNolxn9CjBQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "cP6VqB4klpQ": {
+      "title": "Epic Rap Battles of History: Donald Trump vs. Ebenezer Scrooge (2013) (S03E06)",
+      "checkedAt": "2026-12-26T08:17:26.115Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/cP6VqB4klpQ",
+        "watchUrl": "https://www.youtube.com/watch?v=cP6VqB4klpQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "nXuqqy2ZWdE": {
+      "title": "Cyril and Methodius: The Apostles of the Slavs (2013)",
+      "checkedAt": "2026-12-26T08:17:27.058Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/nXuqqy2ZWdE",
+        "watchUrl": "https://www.youtube.com/watch?v=nXuqqy2ZWdE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "DRAlK2TaTLk": {
+      "title": "BoJack Horseman Christmas Special: Sabrina's Christmas Wish (2014)",
+      "checkedAt": "2026-12-26T08:17:27.231Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/DRAlK2TaTLk",
+        "watchUrl": "https://www.youtube.com/watch?v=DRAlK2TaTLk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "FV8pas46V64": {
+      "title": "Byomkesh Phire Elo (2014)",
+      "checkedAt": "2026-12-26T08:17:28.066Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/FV8pas46V64",
+        "watchUrl": "https://www.youtube.com/watch?v=FV8pas46V64"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "sBmlLKzMA_s": {
+      "title": "Dji. Death Sails (2014)",
+      "checkedAt": "2026-12-26T08:17:28.087Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/sBmlLKzMA_s",
+        "watchUrl": "https://www.youtube.com/watch?v=sBmlLKzMA_s"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "fr5A3UTD2h4": {
+      "title": "How the 'Dook Stole Christmas (2014)",
+      "checkedAt": "2026-12-26T08:17:28.986Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/fr5A3UTD2h4",
+        "watchUrl": "https://www.youtube.com/watch?v=fr5A3UTD2h4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "m3Qhrs_Uh1c": {
+      "title": "The Angry Video Game Nerd: Porky’s (2014) (S08E13)",
+      "checkedAt": "2026-12-26T08:17:29.003Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/m3Qhrs_Uh1c",
+        "watchUrl": "https://www.youtube.com/watch?v=m3Qhrs_Uh1c"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "qJqgvLPTol0": {
+      "title": "Not Going Out: Lucy (2014) (S07E09)",
+      "checkedAt": "2026-12-26T08:17:29.985Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qJqgvLPTol0",
+        "watchUrl": "https://www.youtube.com/watch?v=qJqgvLPTol0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "qk7DT43hwFw": {
+      "title": "Nicki Minaj: The Pinkprint Movie (2014)",
+      "checkedAt": "2026-12-26T08:17:30.080Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qk7DT43hwFw",
+        "watchUrl": "https://www.youtube.com/watch?v=qk7DT43hwFw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Rt6ETe753is": {
+      "title": "Shaun the Sheep: Fruit and Nuts (2014) (S04E30)",
+      "checkedAt": "2026-12-26T08:17:30.921Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Rt6ETe753is",
+        "watchUrl": "https://www.youtube.com/watch?v=Rt6ETe753is"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "bN0Y3GuR-9A": {
+      "title": "Torpedo Alley (1952)",
+      "checkedAt": "2026-12-26T08:17:31.112Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/bN0Y3GuR-9A",
+        "watchUrl": "https://www.youtube.com/watch?v=bN0Y3GuR-9A"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Bknt00olZ0Q": {
+      "title": "The Late Late Show with Craig Ferguson: Final Show (2014) (S11E73)",
+      "checkedAt": "2026-12-26T08:17:31.988Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Bknt00olZ0Q",
+        "watchUrl": "https://www.youtube.com/watch?v=Bknt00olZ0Q"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "a9THmo2xBkk": {
+      "title": "Haggada Kone: End of the Rope (2014)",
+      "checkedAt": "2026-12-26T08:17:32.126Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/a9THmo2xBkk",
+        "watchUrl": "https://www.youtube.com/watch?v=a9THmo2xBkk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T07:18:25.072Z",
+    "checkedAt": "2026-12-26T08:18:27.530Z",
     "uploads": [
-      "CktrsNANqjs",
-      "Bct0SrG0dKE",
-      "nmjO1p9Oxrk",
-      "3UaH6Jq7qKg",
-      "-UCOfo2n3y8",
-      "ZMKHbUnu7VI",
-      "-D5zgiD99d0",
-      "I7rOwj4BJS0",
-      "yVbKH_RnvCo",
-      "n_edsw_uKQE",
-      "nS3um-L-3WM",
-      "lQlIhraqL7o",
-      "jzw6-gOni9I",
-      "SZyoW8rUcN4",
-      "IBw8Jz7IwUY",
-      "xQtXsp4tIbw",
-      "0T4YDHw0-VQ",
-      "ZB8LdjHuwEo",
-      "Rq7sUPikhdw",
-      "0uW9qG_sXXE"
+      "kFh6c_CwdBg",
+      "OFNGlXuk-9Q",
+      "lf1WQLy5J0A",
+      "hpVV2X2fI8k",
+      "-FCOjeHru6s",
+      "OwGDVMptn8k",
+      "GNolxn9CjBQ",
+      "cP6VqB4klpQ",
+      "nXuqqy2ZWdE",
+      "DRAlK2TaTLk",
+      "FV8pas46V64",
+      "sBmlLKzMA_s",
+      "fr5A3UTD2h4",
+      "m3Qhrs_Uh1c",
+      "qJqgvLPTol0",
+      "qk7DT43hwFw",
+      "Rt6ETe753is",
+      "bN0Y3GuR-9A",
+      "Bknt00olZ0Q",
+      "a9THmo2xBkk"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

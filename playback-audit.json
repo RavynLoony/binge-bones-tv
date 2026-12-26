@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T10:18:58.843Z",
+  "updatedAt": "2026-12-26T11:12:29.311Z",
   "activeUploadsAtCheck": 328,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 240,
-    "activeUploadsAttempted": 239,
-    "metadataAllowed": 238,
+    "attemptedUploads": 260,
+    "activeUploadsAttempted": 259,
+    "metadataAllowed": 258,
     "verifiedPicture": 0,
     "confirmedFailures": 1,
-    "unverified": 239,
-    "remainingUploads": 89
+    "unverified": 259,
+    "remainingUploads": 69
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -3703,31 +3703,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "LRExaNVSUzc": {
+      "title": "Christine (1958)",
+      "checkedAt": "2026-12-26T11:11:43.723Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/LRExaNVSUzc",
+        "watchUrl": "https://www.youtube.com/watch?v=LRExaNVSUzc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "q1XBom-gYVs": {
+      "title": "Immer wenn der Tag beginnt (1957)",
+      "checkedAt": "2026-12-26T11:11:43.713Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/q1XBom-gYVs",
+        "watchUrl": "https://www.youtube.com/watch?v=q1XBom-gYVs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "zrW-h7S0VJU": {
+      "title": "A Date by Christmas Eve (2019)",
+      "checkedAt": "2026-12-26T11:11:46.717Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/zrW-h7S0VJU",
+        "watchUrl": "https://www.youtube.com/watch?v=zrW-h7S0VJU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "jZbaNnoZPNA": {
+      "title": "Vater, Mutter und neun Kinder (1958)",
+      "checkedAt": "2026-12-26T11:11:46.848Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/jZbaNnoZPNA",
+        "watchUrl": "https://www.youtube.com/watch?v=jZbaNnoZPNA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "o-it0Qt5MM8": {
+      "title": "Amore e guai... (1958)",
+      "checkedAt": "2026-12-26T11:11:47.669Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/o-it0Qt5MM8",
+        "watchUrl": "https://www.youtube.com/watch?v=o-it0Qt5MM8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "aDdhSCnJEtA": {
+      "title": "77 Sunset Strip (1959) (S01E11)",
+      "checkedAt": "2026-12-26T11:11:47.764Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/aDdhSCnJEtA",
+        "watchUrl": "https://www.youtube.com/watch?v=aDdhSCnJEtA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "kmo6lZcdkO0": {
+      "title": "Patriot Act with Hasan Minhaj: How America Is Causing Global Obesity (2019) (S05E07)",
+      "checkedAt": "2026-12-26T11:11:48.526Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/kmo6lZcdkO0",
+        "watchUrl": "https://www.youtube.com/watch?v=kmo6lZcdkO0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "2t1YsPF9M3U": {
+      "title": "A Sina do Aventureiro (1958)",
+      "checkedAt": "2026-12-26T11:11:48.663Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/2t1YsPF9M3U",
+        "watchUrl": "https://www.youtube.com/watch?v=2t1YsPF9M3U"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "oqW3_AZRSlw": {
+      "title": "The Goes Wrong Show: The Nativity (2020) (S02E00)",
+      "checkedAt": "2026-12-26T11:11:49.532Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/oqW3_AZRSlw",
+        "watchUrl": "https://www.youtube.com/watch?v=oqW3_AZRSlw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "7LF3RRbVm5g": {
+      "title": "IMDb Originals: In Memoriam 2020 (2020) (S03E123)",
+      "checkedAt": "2026-12-26T11:11:49.791Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/7LF3RRbVm5g",
+        "watchUrl": "https://www.youtube.com/watch?v=7LF3RRbVm5g"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Ak2U-DBRnzQ": {
+      "title": "Loves Spell (2020)",
+      "checkedAt": "2026-12-26T11:11:50.351Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Ak2U-DBRnzQ",
+        "watchUrl": "https://www.youtube.com/watch?v=Ak2U-DBRnzQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "kb02fXJfcMQ": {
+      "title": "Being Bridget Jones (2020)",
+      "checkedAt": "2026-12-26T11:11:50.694Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/kb02fXJfcMQ",
+        "watchUrl": "https://www.youtube.com/watch?v=kb02fXJfcMQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "gEL8aHfSk-4": {
+      "title": "Vader: A Star Wars Theory Fan Series: The Amethyst Blade (2020) (S01E02)",
+      "checkedAt": "2026-12-26T11:11:51.223Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/gEL8aHfSk-4",
+        "watchUrl": "https://www.youtube.com/watch?v=gEL8aHfSk-4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "vyJFz33l6BU": {
+      "title": "Bình Ngô Đại Chiến (2020)",
+      "checkedAt": "2026-12-26T11:11:51.620Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/vyJFz33l6BU",
+        "watchUrl": "https://www.youtube.com/watch?v=vyJFz33l6BU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "KBtrQ0GJSV0": {
+      "title": "Gilly and Keeves: Uncle Daycare (2020) (S01E02)",
+      "checkedAt": "2026-12-26T11:11:52.289Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/KBtrQ0GJSV0",
+        "watchUrl": "https://www.youtube.com/watch?v=KBtrQ0GJSV0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ONy6Tzse5yU": {
+      "title": "IMDbrief: The Future of Star Wars (2020) (S03E10)",
+      "checkedAt": "2026-12-26T11:11:52.481Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ONy6Tzse5yU",
+        "watchUrl": "https://www.youtube.com/watch?v=ONy6Tzse5yU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "1sCBEzxF_K4": {
+      "title": "A Smiling Woman Christmas (2021)",
+      "checkedAt": "2026-12-26T11:11:53.166Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/1sCBEzxF_K4",
+        "watchUrl": "https://www.youtube.com/watch?v=1sCBEzxF_K4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "_nMuykkWyN4": {
+      "title": "7 vs. Wild: Die letzte Challenge (2021) (S01E14)",
+      "checkedAt": "2026-12-26T11:11:53.426Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/_nMuykkWyN4",
+        "watchUrl": "https://www.youtube.com/watch?v=_nMuykkWyN4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Ykj-NjBwL7w": {
+      "title": "Man with a Camera: Six Faces of Satan (1958) (S01E10)",
+      "checkedAt": "2026-12-26T11:11:54.209Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Ykj-NjBwL7w",
+        "watchUrl": "https://www.youtube.com/watch?v=Ykj-NjBwL7w"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "D17HTEhMh3s": {
+      "title": "Ssora v Lukashakh (1959)",
+      "checkedAt": "2026-12-26T11:11:54.417Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/D17HTEhMh3s",
+        "watchUrl": "https://www.youtube.com/watch?v=D17HTEhMh3s"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T10:18:58.843Z",
+    "checkedAt": "2026-12-26T11:12:29.311Z",
     "uploads": [
-      "zum_y4kJO0Q",
-      "6BJokXg8eLE",
-      "L9hwGZFPSmw",
-      "_lUiJsnGXh8",
-      "TO_lLb8pI84",
-      "GZ-Gw-i60Bc",
-      "l_lblj8Cq0o",
-      "iKFZLrWPP4k",
-      "PPMwCsDpd0o",
-      "YQH6OimMN6g",
-      "4Pf_6cytBEo",
-      "m8ORPpHyPCM",
-      "cB7WQkTcDwc",
-      "h6J7nBTTzrs",
-      "4EWEfQegP5w",
-      "By6ImJQjo3Q",
-      "pPDTDP1CJDA",
-      "mCOjyXiXX6M",
-      "nbaOJ9fc7zQ",
-      "A9UactPnzd4"
+      "LRExaNVSUzc",
+      "q1XBom-gYVs",
+      "zrW-h7S0VJU",
+      "jZbaNnoZPNA",
+      "o-it0Qt5MM8",
+      "aDdhSCnJEtA",
+      "kmo6lZcdkO0",
+      "2t1YsPF9M3U",
+      "oqW3_AZRSlw",
+      "7LF3RRbVm5g",
+      "Ak2U-DBRnzQ",
+      "kb02fXJfcMQ",
+      "gEL8aHfSk-4",
+      "vyJFz33l6BU",
+      "KBtrQ0GJSV0",
+      "ONy6Tzse5yU",
+      "1sCBEzxF_K4",
+      "_nMuykkWyN4",
+      "Ykj-NjBwL7w",
+      "D17HTEhMh3s"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

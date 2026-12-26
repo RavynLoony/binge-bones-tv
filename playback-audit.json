@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T01:12:25.072Z",
+  "updatedAt": "2026-12-26T02:21:27.909Z",
   "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,12 +15,12 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 60,
-    "metadataAllowed": 60,
+    "attemptedUploads": 80,
+    "metadataAllowed": 80,
     "verifiedPicture": 0,
     "confirmedFailures": 0,
-    "unverified": 60,
-    "remainingUploads": 269
+    "unverified": 80,
+    "remainingUploads": 249
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale.",
   "uploads": {
@@ -964,31 +964,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "aWWRDeJ9H5o": {
+      "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
+      "checkedAt": "2026-12-26T02:20:35.479Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/aWWRDeJ9H5o",
+        "watchUrl": "https://www.youtube.com/watch?v=aWWRDeJ9H5o"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "PGhkXFQF62I": {
+      "title": "The Adventures of Pete & Pete: Rangeboy (1993) (S01E04)",
+      "checkedAt": "2026-12-26T02:20:35.434Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/PGhkXFQF62I",
+        "watchUrl": "https://www.youtube.com/watch?v=PGhkXFQF62I"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "rQCjse6LJVk": {
+      "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
+      "checkedAt": "2026-12-26T02:20:39.599Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/rQCjse6LJVk",
+        "watchUrl": "https://www.youtube.com/watch?v=rQCjse6LJVk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "gozOHoiHles": {
+      "title": "One Christmas (1994)",
+      "checkedAt": "2026-12-26T02:20:39.710Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/gozOHoiHles",
+        "watchUrl": "https://www.youtube.com/watch?v=gozOHoiHles"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "KgYcDtUx4DI": {
+      "title": "Magic Island (1995)",
+      "checkedAt": "2026-12-26T02:20:40.498Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/KgYcDtUx4DI",
+        "watchUrl": "https://www.youtube.com/watch?v=KgYcDtUx4DI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "nE2ld66WpTA": {
+      "title": "NewsRadio: The Cane (1995) (S02E09)",
+      "checkedAt": "2026-12-26T02:20:40.613Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/nE2ld66WpTA",
+        "watchUrl": "https://www.youtube.com/watch?v=nE2ld66WpTA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "qCNa123eAK0": {
+      "title": "NewsRadio: Xmas Story (1995) (S02E10)",
+      "checkedAt": "2026-12-26T02:20:41.436Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qCNa123eAK0",
+        "watchUrl": "https://www.youtube.com/watch?v=qCNa123eAK0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "sf9Jze81Exo": {
+      "title": "Facciamo paradiso (1995)",
+      "checkedAt": "2026-12-26T02:20:41.576Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/sf9Jze81Exo",
+        "watchUrl": "https://www.youtube.com/watch?v=sf9Jze81Exo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "j_Fv1JSxEUk": {
+      "title": "The Thin Blue Line: Road Rage (1996) (S02E06)",
+      "checkedAt": "2026-12-26T02:20:42.297Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/j_Fv1JSxEUk",
+        "watchUrl": "https://www.youtube.com/watch?v=j_Fv1JSxEUk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "aAJCyyx-Puo": {
+      "title": "Forensic Files: Raw Terror (1996) (S01E13)",
+      "checkedAt": "2026-12-26T02:20:42.494Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/aAJCyyx-Puo",
+        "watchUrl": "https://www.youtube.com/watch?v=aAJCyyx-Puo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "bzP9II7Lj3M": {
+      "title": "Kommissar Rex: Warum starb Romeo (1996) (S03E09)",
+      "checkedAt": "2026-12-26T02:20:43.297Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/bzP9II7Lj3M",
+        "watchUrl": "https://www.youtube.com/watch?v=bzP9II7Lj3M"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "KXUWnGL_Kcc": {
+      "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
+      "checkedAt": "2026-12-26T02:20:43.623Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/KXUWnGL_Kcc",
+        "watchUrl": "https://www.youtube.com/watch?v=KXUWnGL_Kcc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "QsUspOBEsw8": {
+      "title": "Auguri professore (1997)",
+      "checkedAt": "2026-12-26T02:20:44.289Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/QsUspOBEsw8",
+        "watchUrl": "https://www.youtube.com/watch?v=QsUspOBEsw8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "ioTEgEcBPXU": {
+      "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
+      "checkedAt": "2026-12-26T02:20:44.757Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ioTEgEcBPXU",
+        "watchUrl": "https://www.youtube.com/watch?v=ioTEgEcBPXU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "4FwSQbsjnUc": {
+      "title": "Who Is Running? (1997)",
+      "checkedAt": "2026-12-26T02:20:45.188Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/4FwSQbsjnUc",
+        "watchUrl": "https://www.youtube.com/watch?v=4FwSQbsjnUc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "_F7C1gKnKfo": {
+      "title": "Beast Wars II: Lio Convoy's Close Call! (1998)",
+      "checkedAt": "2026-12-26T02:20:45.908Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/_F7C1gKnKfo",
+        "watchUrl": "https://www.youtube.com/watch?v=_F7C1gKnKfo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "hq22q7yNzLM": {
+      "title": "Miracle on the 17th Green (1999)",
+      "checkedAt": "2026-12-26T02:20:46.158Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/hq22q7yNzLM",
+        "watchUrl": "https://www.youtube.com/watch?v=hq22q7yNzLM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "aPm6poWNtcw": {
+      "title": "One Love: The Bob Marley All-Star Tribute (1999)",
+      "checkedAt": "2026-12-26T02:20:46.861Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/aPm6poWNtcw",
+        "watchUrl": "https://www.youtube.com/watch?v=aPm6poWNtcw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "0m7RE5yxxKY": {
+      "title": "The Crippled Lamb (1999)",
+      "checkedAt": "2026-12-26T02:20:47.106Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/0m7RE5yxxKY",
+        "watchUrl": "https://www.youtube.com/watch?v=0m7RE5yxxKY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "j61KjVNGEIs": {
+      "title": "Tatort: Offene Rechnung (1999) (E431)",
+      "checkedAt": "2026-12-26T02:20:47.946Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/j61KjVNGEIs",
+        "watchUrl": "https://www.youtube.com/watch?v=j61KjVNGEIs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T01:12:25.072Z",
+    "checkedAt": "2026-12-26T02:21:27.909Z",
     "uploads": [
-      "4H8FOkQSfJs",
-      "gG9lN3DQjdU",
-      "C35_-tl98k8",
-      "XFFjWlYGT6Q",
-      "PBZcuSrnHVc",
-      "wQXSewopUd4",
-      "n43lPF8laTU",
-      "rLK5SzSoPUQ",
-      "5Z2_mCmzjVE",
-      "QHeD-GsBoBk",
-      "iKDIxs7zQoc",
-      "-rwN_-yx7Jo",
-      "Xj2IaCHiOOw",
-      "_bTRq-hEj0E",
-      "Z4xKgFUAwu8",
-      "eLhJnFccTCU",
-      "qkm4JYSzE70",
-      "TDmgFmj1vYk",
-      "u5iG4PCQEk0",
-      "O1r0ARstcSc"
+      "aWWRDeJ9H5o",
+      "PGhkXFQF62I",
+      "rQCjse6LJVk",
+      "gozOHoiHles",
+      "KgYcDtUx4DI",
+      "nE2ld66WpTA",
+      "qCNa123eAK0",
+      "sf9Jze81Exo",
+      "j_Fv1JSxEUk",
+      "aAJCyyx-Puo",
+      "bzP9II7Lj3M",
+      "KXUWnGL_Kcc",
+      "QsUspOBEsw8",
+      "ioTEgEcBPXU",
+      "4FwSQbsjnUc",
+      "_F7C1gKnKfo",
+      "hq22q7yNzLM",
+      "aPm6poWNtcw",
+      "0m7RE5yxxKY",
+      "j61KjVNGEIs"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

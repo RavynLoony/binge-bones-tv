@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T04:13:51.996Z",
-  "activeUploadsAtCheck": 329,
+  "updatedAt": "2026-12-26T04:16:11.590Z",
+  "activeUploadsAtCheck": 328,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
   "exclusions": {
@@ -16,13 +16,14 @@
   },
   "coverage": {
     "attemptedUploads": 120,
+    "activeUploadsAttempted": 119,
     "metadataAllowed": 119,
     "verifiedPicture": 0,
-    "confirmedFailures": 0,
-    "unverified": 120,
+    "confirmedFailures": 1,
+    "unverified": 119,
     "remainingUploads": 209
   },
-  "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale.",
+  "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
     "Xjyh0O0-XIs": {
       "title": "The Kingdom of Diamonds (1980)",
@@ -1748,7 +1749,7 @@
     "wRCifT2SXCw": {
       "title": "Michael Shayne, Private Detective (1940)",
       "checkedAt": "2026-12-26T04:13:17.929Z",
-      "status": "unverified",
+      "status": "confirmed_failure",
       "availability": {
         "status": "blocked",
         "reason": "Owner disabled embedding",
@@ -1757,7 +1758,25 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+        "reason": "Embedding is disabled by the owner. No visible frame test could be performed."
+      },
+      "confirmedAt": "2026-12-26T04:16:11.590Z",
+      "confirmationEvidence": [
+        {
+          "method": "YouTube embed preview",
+          "checkedAt": "2026-12-26T04:13:17.929Z",
+          "result": "Owner disabled embedding"
+        },
+        {
+          "method": "Independent repeat of embed preview and YouTube oEmbed",
+          "checkedAt": "2026-12-26T04:16:11.590Z",
+          "result": "Owner disabled embedding",
+          "oEmbedHttpStatus": 401
+        }
+      ],
+      "retirement": {
+        "effectiveAt": "2026-12-26T05:46:22.176Z",
+        "method": "Existing station-queue.js planMaintenance source-failure path"
       }
     },
     "k-hUckYd7bE": {
@@ -1892,5 +1911,6 @@
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."
-  }
+  },
+  "activeLineupEffectiveAt": "2026-12-26T05:46:22.176Z"
 }

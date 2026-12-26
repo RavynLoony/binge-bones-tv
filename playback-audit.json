@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T00:21:26.202Z",
+  "updatedAt": "2026-12-26T01:12:25.072Z",
   "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,12 +15,12 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 40,
-    "metadataAllowed": 40,
+    "attemptedUploads": 60,
+    "metadataAllowed": 60,
     "verifiedPicture": 0,
     "confirmedFailures": 0,
-    "unverified": 40,
-    "remainingUploads": 289
+    "unverified": 60,
+    "remainingUploads": 269
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale.",
   "uploads": {
@@ -664,33 +664,333 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "4H8FOkQSfJs": {
+      "title": "The Jeweller's Shop (1988)",
+      "checkedAt": "2026-12-26T01:11:23.134Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/4H8FOkQSfJs",
+        "watchUrl": "https://www.youtube.com/watch?v=4H8FOkQSfJs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "gG9lN3DQjdU": {
+      "title": "Sõda (1987)",
+      "checkedAt": "2026-12-26T01:11:23.124Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/gG9lN3DQjdU",
+        "watchUrl": "https://www.youtube.com/watch?v=gG9lN3DQjdU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "C35_-tl98k8": {
+      "title": "Marcus Welby, M.D.: A Holiday Affair (1988)",
+      "checkedAt": "2026-12-26T01:11:30.029Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/C35_-tl98k8",
+        "watchUrl": "https://www.youtube.com/watch?v=C35_-tl98k8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "XFFjWlYGT6Q": {
+      "title": "Newhart: I Came, I Saw, I Sat (1988) (S07E06)",
+      "checkedAt": "2026-12-26T01:11:29.999Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/XFFjWlYGT6Q",
+        "watchUrl": "https://www.youtube.com/watch?v=XFFjWlYGT6Q"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "PBZcuSrnHVc": {
+      "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
+      "checkedAt": "2026-12-26T01:11:30.979Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/PBZcuSrnHVc",
+        "watchUrl": "https://www.youtube.com/watch?v=PBZcuSrnHVc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "wQXSewopUd4": {
+      "title": "Hunden som log (1989)",
+      "checkedAt": "2026-12-26T01:11:30.925Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/wQXSewopUd4",
+        "watchUrl": "https://www.youtube.com/watch?v=wQXSewopUd4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "n43lPF8laTU": {
+      "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
+      "checkedAt": "2026-12-26T01:11:31.932Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/n43lPF8laTU",
+        "watchUrl": "https://www.youtube.com/watch?v=n43lPF8laTU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "rLK5SzSoPUQ": {
+      "title": "Degrassi High: Little White Lies (1989) (S04E08)",
+      "checkedAt": "2026-12-26T01:11:32.265Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/rLK5SzSoPUQ",
+        "watchUrl": "https://www.youtube.com/watch?v=rLK5SzSoPUQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "5Z2_mCmzjVE": {
+      "title": "Lovushka dlya odinokogo muzhchiny (1990)",
+      "checkedAt": "2026-12-26T01:11:32.858Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/5Z2_mCmzjVE",
+        "watchUrl": "https://www.youtube.com/watch?v=5Z2_mCmzjVE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "QHeD-GsBoBk": {
+      "title": "The Trials of Life: Continuing the Line (1990) (S01E12)",
+      "checkedAt": "2026-12-26T01:11:33.186Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/QHeD-GsBoBk",
+        "watchUrl": "https://www.youtube.com/watch?v=QHeD-GsBoBk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "iKDIxs7zQoc": {
+      "title": "Saviour of the Soul (1991)",
+      "checkedAt": "2026-12-26T01:11:33.795Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/iKDIxs7zQoc",
+        "watchUrl": "https://www.youtube.com/watch?v=iKDIxs7zQoc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "-rwN_-yx7Jo": {
+      "title": "Silk Stalkings: Hardcopy (1991) (S01E07)",
+      "checkedAt": "2026-12-26T01:11:34.612Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-rwN_-yx7Jo",
+        "watchUrl": "https://www.youtube.com/watch?v=-rwN_-yx7Jo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Xj2IaCHiOOw": {
+      "title": "Marcellino (1991)",
+      "checkedAt": "2026-12-26T01:11:34.264Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Xj2IaCHiOOw",
+        "watchUrl": "https://www.youtube.com/watch?v=Xj2IaCHiOOw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "_bTRq-hEj0E": {
+      "title": "The Moon Warriors (1992)",
+      "checkedAt": "2026-12-26T01:11:35.668Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/_bTRq-hEj0E",
+        "watchUrl": "https://www.youtube.com/watch?v=_bTRq-hEj0E"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Z4xKgFUAwu8": {
+      "title": "Ricky & Barabba (1992)",
+      "checkedAt": "2026-12-26T01:11:35.903Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Z4xKgFUAwu8",
+        "watchUrl": "https://www.youtube.com/watch?v=Z4xKgFUAwu8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "eLhJnFccTCU": {
+      "title": "Homewrecker (1992)",
+      "checkedAt": "2026-12-26T01:11:36.931Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/eLhJnFccTCU",
+        "watchUrl": "https://www.youtube.com/watch?v=eLhJnFccTCU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "qkm4JYSzE70": {
+      "title": "Highlander: See No Evil (1992) (S01E11)",
+      "checkedAt": "2026-12-26T01:11:36.521Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qkm4JYSzE70",
+        "watchUrl": "https://www.youtube.com/watch?v=qkm4JYSzE70"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "TDmgFmj1vYk": {
+      "title": "Scattered Dreams (1993)",
+      "checkedAt": "2026-12-26T01:11:37.957Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/TDmgFmj1vYk",
+        "watchUrl": "https://www.youtube.com/watch?v=TDmgFmj1vYk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "u5iG4PCQEk0": {
+      "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
+      "checkedAt": "2026-12-26T01:11:38.175Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/u5iG4PCQEk0",
+        "watchUrl": "https://www.youtube.com/watch?v=u5iG4PCQEk0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "O1r0ARstcSc": {
+      "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
+      "checkedAt": "2026-12-26T01:11:39.023Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/O1r0ARstcSc",
+        "watchUrl": "https://www.youtube.com/watch?v=O1r0ARstcSc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T00:21:26.202Z",
+    "checkedAt": "2026-12-26T01:12:25.072Z",
     "uploads": [
-      "Jp0MqjNkL3c",
-      "t2lvizCGRnw",
-      "SePQq1nFSm4",
-      "77PXoY_0Qeg",
-      "W-BeY5NDD1E",
-      "KlvPIDHaVZA",
-      "Alkqaua0tio",
-      "Wv0f685tGVg",
-      "0A_U3ykbpDs",
-      "xRPAGHdt3kc",
-      "r7tpYCLJBK0",
-      "PZCC-3v81r4",
-      "AUmtjuVznfM",
-      "Dkkk9mRPp5w",
-      "eNfTUctQYOI",
-      "Dsl42sS_V2w",
-      "97EKruFytE0",
-      "5t_Pi5WTvRo",
-      "cUH2w9iic4c",
-      "ZJj_7C5NiNI"
+      "4H8FOkQSfJs",
+      "gG9lN3DQjdU",
+      "C35_-tl98k8",
+      "XFFjWlYGT6Q",
+      "PBZcuSrnHVc",
+      "wQXSewopUd4",
+      "n43lPF8laTU",
+      "rLK5SzSoPUQ",
+      "5Z2_mCmzjVE",
+      "QHeD-GsBoBk",
+      "iKDIxs7zQoc",
+      "-rwN_-yx7Jo",
+      "Xj2IaCHiOOw",
+      "_bTRq-hEj0E",
+      "Z4xKgFUAwu8",
+      "eLhJnFccTCU",
+      "qkm4JYSzE70",
+      "TDmgFmj1vYk",
+      "u5iG4PCQEk0",
+      "O1r0ARstcSc"
     ],
     "availabilityOnly": true,
-    "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence was gathered in this batch."
+    "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."
   }
-}
+}\n

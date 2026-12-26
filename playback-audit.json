@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T13:22:27.001Z",
+  "updatedAt": "2026-12-26T14:22:32.282Z",
   "activeUploadsAtCheck": 326,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 300,
-    "activeUploadsAttempted": 297,
-    "metadataAllowed": 296,
+    "attemptedUploads": 320,
+    "activeUploadsAttempted": 317,
+    "metadataAllowed": 316,
     "verifiedPicture": 0,
     "confirmedFailures": 3,
-    "unverified": 297,
-    "remainingUploads": 29
+    "unverified": 317,
+    "remainingUploads": 9
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -4641,31 +4641,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "k0AbD54CR6U": {
+      "title": "Journey to the Unknown: One on an Island (1968) (S01E15)",
+      "checkedAt": "2026-12-26T14:21:51.542Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/k0AbD54CR6U",
+        "watchUrl": "https://www.youtube.com/watch?v=k0AbD54CR6U"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "gNtjCke5ocU": {
+      "title": "Il Prof. Dott. Guido Tersilli primario della Clinica Villa Celeste convenzionata con le mutue (1969)",
+      "checkedAt": "2026-12-26T14:21:51.558Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/gNtjCke5ocU",
+        "watchUrl": "https://www.youtube.com/watch?v=gNtjCke5ocU"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "YudGVcyDUrk": {
+      "title": "The War Devils (1969)",
+      "checkedAt": "2026-12-26T14:21:59.083Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/YudGVcyDUrk",
+        "watchUrl": "https://www.youtube.com/watch?v=YudGVcyDUrk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "R4Wdv1imaT4": {
+      "title": "Belyy vzryv (1969)",
+      "checkedAt": "2026-12-26T14:21:59.163Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/R4Wdv1imaT4",
+        "watchUrl": "https://www.youtube.com/watch?v=R4Wdv1imaT4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "pO5lNzRarAg": {
+      "title": "Der Kommissar: Das Ungeheuer (1969) (S01E14)",
+      "checkedAt": "2026-12-26T14:21:59.965Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/pO5lNzRarAg",
+        "watchUrl": "https://www.youtube.com/watch?v=pO5lNzRarAg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "QFPDLEXINbI": {
+      "title": "The Inspector: Le Ball and Chain Gang (1968)",
+      "checkedAt": "2026-12-26T14:22:00.027Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/QFPDLEXINbI",
+        "watchUrl": "https://www.youtube.com/watch?v=QFPDLEXINbI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "G6ZLZQGydPc": {
+      "title": "The Pink Panther: We Give Pink Stamps (1965)",
+      "checkedAt": "2026-12-26T14:22:00.905Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/G6ZLZQGydPc",
+        "watchUrl": "https://www.youtube.com/watch?v=G6ZLZQGydPc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "pTclv2CtQ7o": {
+      "title": "The Inspector: Crow de Guerre (1967)",
+      "checkedAt": "2026-12-26T14:22:00.949Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/pTclv2CtQ7o",
+        "watchUrl": "https://www.youtube.com/watch?v=pTclv2CtQ7o"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "f0Amoz6kCMQ": {
+      "title": "Bonanza: A Home for Jamie (1971) (S13E13)",
+      "checkedAt": "2026-12-26T14:22:01.937Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/f0Amoz6kCMQ",
+        "watchUrl": "https://www.youtube.com/watch?v=f0Amoz6kCMQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "1gyf5ii4hWg": {
+      "title": "The Homecoming: A Christmas Story (1971)",
+      "checkedAt": "2026-12-26T14:22:01.872Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/1gyf5ii4hWg",
+        "watchUrl": "https://www.youtube.com/watch?v=1gyf5ii4hWg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Ri5V_xyi0Kw": {
+      "title": "On the Buses: A Thin Time (1971) (S05E14)",
+      "checkedAt": "2026-12-26T14:22:02.775Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Ri5V_xyi0Kw",
+        "watchUrl": "https://www.youtube.com/watch?v=Ri5V_xyi0Kw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "bs6WJ-2BVu0": {
+      "title": "Der Seewolf: Das Land der kleinen Zweige (1971) (S01E03)",
+      "checkedAt": "2026-12-26T14:22:02.831Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/bs6WJ-2BVu0",
+        "watchUrl": "https://www.youtube.com/watch?v=bs6WJ-2BVu0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "Ue3e6Sx34ZM": {
+      "title": "Tatort: Der Boss (1971) (S01E13)",
+      "checkedAt": "2026-12-26T14:22:03.711Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Ue3e6Sx34ZM",
+        "watchUrl": "https://www.youtube.com/watch?v=Ue3e6Sx34ZM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "wXVekTBalsk": {
+      "title": "Miss Leslie's Dolls (1972)",
+      "checkedAt": "2026-12-26T14:22:03.814Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/wXVekTBalsk",
+        "watchUrl": "https://www.youtube.com/watch?v=wXVekTBalsk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "DG0lOXFWgUg": {
+      "title": "Bonanza: The Bucket Dog (1972) (S14E11)",
+      "checkedAt": "2026-12-26T14:22:04.655Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/DG0lOXFWgUg",
+        "watchUrl": "https://www.youtube.com/watch?v=DG0lOXFWgUg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "rHqFGwty5CM": {
+      "title": "Schloß Hubertus (1973)",
+      "checkedAt": "2026-12-26T14:22:04.729Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/rHqFGwty5CM",
+        "watchUrl": "https://www.youtube.com/watch?v=rHqFGwty5CM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "u_UD4wxC7qc": {
+      "title": "Swept Away (1974)",
+      "checkedAt": "2026-12-26T14:22:05.537Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/u_UD4wxC7qc",
+        "watchUrl": "https://www.youtube.com/watch?v=u_UD4wxC7qc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "E6sJFbMhGW0": {
+      "title": "Monty Python & the Holy Grail Location Report (1974)",
+      "checkedAt": "2026-12-26T14:22:05.643Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/E6sJFbMhGW0",
+        "watchUrl": "https://www.youtube.com/watch?v=E6sJFbMhGW0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "u6HM5oVNRtI": {
+      "title": "The Streets of San Francisco: Mister Nobody (1974) (S03E14)",
+      "checkedAt": "2026-12-26T14:22:06.455Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/u6HM5oVNRtI",
+        "watchUrl": "https://www.youtube.com/watch?v=u6HM5oVNRtI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "vjePb2R6q4Q": {
+      "title": "Father Brown: The Secret Garden (1974) (S01E13)",
+      "checkedAt": "2026-12-26T14:22:06.554Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/vjePb2R6q4Q",
+        "watchUrl": "https://www.youtube.com/watch?v=vjePb2R6q4Q"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T13:22:27.001Z",
+    "checkedAt": "2026-12-26T14:22:32.282Z",
     "uploads": [
-      "y_iGuFeaLlI",
-      "Rdx-PhPm08U",
-      "p9n8oqUz7z8",
-      "tjq0R7oHuqE",
-      "5AhBJCYjpb8",
-      "D5dMgU0USx4",
-      "aUyb6cD0sgE",
-      "7dYGMd2V7Jg",
-      "3tX4PvL2qmY",
-      "4jufhb8t_Fg",
-      "WJGacl8G1ug",
-      "s2VKuz6Cnt8",
-      "235vjS-qR7M",
-      "EspOW88R5_4",
-      "echfw8b-9eU",
-      "xi1YS_HfNyY",
-      "02KeKrjxL8Y",
-      "ZFQVV1i7TfI",
-      "hFNo-w_3LJU",
-      "-LHl0zf09pE"
+      "k0AbD54CR6U",
+      "gNtjCke5ocU",
+      "YudGVcyDUrk",
+      "R4Wdv1imaT4",
+      "pO5lNzRarAg",
+      "QFPDLEXINbI",
+      "G6ZLZQGydPc",
+      "pTclv2CtQ7o",
+      "f0Amoz6kCMQ",
+      "1gyf5ii4hWg",
+      "Ri5V_xyi0Kw",
+      "bs6WJ-2BVu0",
+      "Ue3e6Sx34ZM",
+      "wXVekTBalsk",
+      "DG0lOXFWgUg",
+      "rHqFGwty5CM",
+      "u_UD4wxC7qc",
+      "E6sJFbMhGW0",
+      "u6HM5oVNRtI",
+      "vjePb2R6q4Q"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

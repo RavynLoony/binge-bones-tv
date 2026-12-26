@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T22:14:59.817Z",
+  "updatedAt": "2026-12-26T23:16:04.802Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -425,7 +425,7 @@
     },
     "t2lvizCGRnw": {
       "title": "Highway to Heaven: Another Song for Christmas (1984) (S01E13)",
-      "checkedAt": "2026-12-26T22:14:06.690Z",
+      "checkedAt": "2026-12-26T23:15:12.532Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -438,11 +438,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:33.586Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "SePQq1nFSm4": {
       "title": "Captain Tsubasa: Dream Goal (1985) (S05E11)",
-      "checkedAt": "2026-12-26T16:20:55.589Z",
+      "checkedAt": "2026-12-26T23:15:18.779Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -455,11 +455,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:40.498Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "77PXoY_0Qeg": {
       "title": "St. Elsewhere: Dr. Wyler, I Presume (1984) (S03E13)",
-      "checkedAt": "2026-12-26T16:20:55.509Z",
+      "checkedAt": "2026-12-26T23:15:12.523Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -472,7 +472,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:40.451Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "W-BeY5NDD1E": {
       "title": "The Life and Times of Grizzly Adams: Once Upon a Starry Night (1978) (S02E24)",
@@ -612,7 +612,7 @@
     },
     "AUmtjuVznfM": {
       "title": "The Colbys: A House Divided (1985) (S01E06)",
-      "checkedAt": "2026-12-26T16:20:56.452Z",
+      "checkedAt": "2026-12-26T23:15:18.883Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -625,11 +625,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:44.908Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Dkkk9mRPp5w": {
       "title": "Hyper Sapien: People from Another Star (1986)",
-      "checkedAt": "2026-12-26T16:20:56.702Z",
+      "checkedAt": "2026-12-26T23:15:19.704Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -642,11 +642,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.421Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
-      "checkedAt": "2026-12-26T16:20:57.476Z",
+      "checkedAt": "2026-12-26T23:15:19.778Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -659,11 +659,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.917Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Dsl42sS_V2w": {
       "title": "Inspector Chocolate (1986)",
-      "checkedAt": "2026-12-26T16:20:57.860Z",
+      "checkedAt": "2026-12-26T23:15:20.648Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -676,11 +676,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.428Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
-      "checkedAt": "2026-12-26T16:20:58.523Z",
+      "checkedAt": "2026-12-26T23:15:20.736Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -693,11 +693,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.915Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "5t_Pi5WTvRo": {
       "title": "Io e mia sorella (1987)",
-      "checkedAt": "2026-12-26T16:20:58.823Z",
+      "checkedAt": "2026-12-26T23:15:21.539Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -710,11 +710,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.420Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "cUH2w9iic4c": {
       "title": "The Tale of Genji (1987)",
-      "checkedAt": "2026-12-26T16:20:59.500Z",
+      "checkedAt": "2026-12-26T23:15:21.794Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -727,11 +727,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.953Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ZJj_7C5NiNI": {
       "title": "Robert Townsend and His Partners in Crime (1987)",
-      "checkedAt": "2026-12-26T16:20:59.787Z",
+      "checkedAt": "2026-12-26T23:15:22.392Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -744,11 +744,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:48.464Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "4H8FOkQSfJs": {
       "title": "The Jeweller's Shop (1988)",
-      "checkedAt": "2026-12-26T16:21:00.790Z",
+      "checkedAt": "2026-12-26T23:15:23.362Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -761,11 +761,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:23.134Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "gG9lN3DQjdU": {
       "title": "Sõda (1987)",
-      "checkedAt": "2026-12-26T16:21:00.454Z",
+      "checkedAt": "2026-12-26T23:15:23.063Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -778,11 +778,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:23.124Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "C35_-tl98k8": {
       "title": "Marcus Welby, M.D.: A Holiday Affair (1988)",
-      "checkedAt": "2026-12-26T16:21:01.690Z",
+      "checkedAt": "2026-12-26T23:15:24.238Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -795,11 +795,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.029Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "XFFjWlYGT6Q": {
       "title": "Newhart: I Came, I Saw, I Sat (1988) (S07E06)",
-      "checkedAt": "2026-12-26T16:21:01.455Z",
+      "checkedAt": "2026-12-26T23:15:24.117Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -812,7 +812,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:29.999Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "PBZcuSrnHVc": {
       "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
@@ -833,7 +833,7 @@
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
-      "checkedAt": "2026-12-26T17:13:27.357Z",
+      "checkedAt": "2026-12-26T23:15:25.125Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -846,7 +846,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.925Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
@@ -2277,7 +2277,7 @@
     },
     "Z4GkhlCCMGM": {
       "title": "Paycheck (2003)",
-      "checkedAt": "2026-12-26T05:18:50.119Z",
+      "checkedAt": "2026-12-26T23:15:25.134Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2288,11 +2288,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T05:18:50.119Z",
+      "metadataRefreshes": 1
     },
     "B7gRwSHLDGA": {
       "title": "Dudes in the 10th Century (2003)",
-      "checkedAt": "2026-12-26T05:18:50.948Z",
+      "checkedAt": "2026-12-26T23:15:26.045Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2303,11 +2305,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T05:18:50.948Z",
+      "metadataRefreshes": 1
     },
     "mts7nkbM8n8": {
       "title": "El Cid: The Legend (2003)",
-      "checkedAt": "2026-12-26T05:18:51.215Z",
+      "checkedAt": "2026-12-26T23:15:26.140Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2318,11 +2322,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T05:18:51.215Z",
+      "metadataRefreshes": 1
     },
     "8c9A9rKNzEo": {
       "title": "Ennaku 20 Unakku 18 (2003)",
-      "checkedAt": "2026-12-26T05:18:52.142Z",
+      "checkedAt": "2026-12-26T23:15:27.058Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2333,7 +2339,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T05:18:52.142Z",
+      "metadataRefreshes": 1
     },
     "Z7BnmjE8y70": {
       "title": "Totò Sapore: The Pizza Story (2003)",
@@ -5364,51 +5372,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T22:14:59.817Z",
+    "checkedAt": "2026-12-26T23:16:04.802Z",
     "uploads": [
-      "Jp0MqjNkL3c",
+      "77PXoY_0Qeg",
       "t2lvizCGRnw",
-      "oLUOCrrfGxU",
-      "EMuLOxhJV2c",
-      "k-hUckYd7bE",
-      "KaogS-OIbro",
-      "DtFNE7jtTG4",
-      "71yemX-zvgc",
-      "gnoHtOs-ggM",
-      "FXJDxeEpr9o",
-      "PQYjpKaryAA",
-      "-7oD6GmYibI",
-      "aiOBmyeWhn4",
-      "CKi1y03_apQ",
-      "rxb5ibh6Hi0",
-      "doNxRIZj2rs",
-      "rr5_aRm0wPw",
-      "xt53VWnZ-2U",
-      "YoEv8luV1JI",
-      "wHIbGyIOg8I"
+      "SePQq1nFSm4",
+      "AUmtjuVznfM",
+      "Dkkk9mRPp5w",
+      "eNfTUctQYOI",
+      "Dsl42sS_V2w",
+      "97EKruFytE0",
+      "5t_Pi5WTvRo",
+      "cUH2w9iic4c",
+      "ZJj_7C5NiNI",
+      "gG9lN3DQjdU",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "Z4GkhlCCMGM",
+      "mts7nkbM8n8",
+      "B7gRwSHLDGA",
+      "8c9A9rKNzEo"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "Jp0MqjNkL3c",
+      "77PXoY_0Qeg",
       "t2lvizCGRnw",
-      "oLUOCrrfGxU",
-      "EMuLOxhJV2c",
-      "k-hUckYd7bE",
-      "KaogS-OIbro",
-      "DtFNE7jtTG4",
-      "71yemX-zvgc",
-      "gnoHtOs-ggM",
-      "FXJDxeEpr9o",
-      "PQYjpKaryAA",
-      "-7oD6GmYibI",
-      "aiOBmyeWhn4",
-      "CKi1y03_apQ",
-      "rxb5ibh6Hi0",
-      "doNxRIZj2rs",
-      "rr5_aRm0wPw",
-      "xt53VWnZ-2U",
-      "YoEv8luV1JI",
-      "wHIbGyIOg8I"
+      "SePQq1nFSm4",
+      "AUmtjuVznfM",
+      "Dkkk9mRPp5w",
+      "eNfTUctQYOI",
+      "Dsl42sS_V2w",
+      "97EKruFytE0",
+      "5t_Pi5WTvRo",
+      "cUH2w9iic4c",
+      "ZJj_7C5NiNI",
+      "gG9lN3DQjdU",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "Z4GkhlCCMGM",
+      "mts7nkbM8n8",
+      "B7gRwSHLDGA",
+      "8c9A9rKNzEo"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

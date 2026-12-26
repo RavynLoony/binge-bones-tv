@@ -25,6 +25,8 @@ function readPreview(html,id){
       return {status:'blocked',reason:'Owner disabled embedding'};
     if(/this video is private|this video has been removed|this video has been deleted/i.test(reason))
       return {status:'blocked',reason:'Private or removed upload'};
+    if(/this video is no longer available because the youtube account associated with this video has been terminated/i.test(reason))
+      return {status:'blocked',reason:'Upload unavailable because its YouTube account was terminated'};
     if(preview.status==='OK' && preview.playableInEmbed===true &&
        player.videoFlags?.playableInEmbed!==false && !preview.errorScreen)
       return {status:'allowed',reason:'YouTube permits embedded playback'};

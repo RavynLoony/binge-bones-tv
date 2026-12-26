@@ -117,6 +117,21 @@ test('an HTTP error by itself is inconclusive, including a rate limit',async t=>
   t.mock.method(globalThis,'fetch',async()=>new Response('no confirmation',{status}));
   for(status of [401,403,404,429])await assert.rejects(appendPrograms(schedule,[d],start),/unverified/);
 });
+test('an exact-upload account termination blocks programming while unrelated and temporary errors remain inconclusive',async t=>{
+  const original=JSON.stringify(schedule);
+  const terminated={status:'ERROR',reason:'Video unavailable',errorScreen:{
+    playerInterstitialRenderer:{content:{interstitialViewModel:{description:{
+      content:'This video is no longer available because the YouTube account associated with this video has been terminated.'
+    }}}}}};
+  let page=embedPage(d.videoId,terminated);
+  t.mock.method(globalThis,'fetch',async()=>new Response(page));
+  await assert.rejects(appendPrograms(schedule,[d],start),/blocked - Upload unavailable because its YouTube account was terminated/);
+  page=embedPage(c.videoId,terminated);
+  await assert.rejects(appendPrograms(schedule,[d],start),/unverified - Video ID mismatch/);
+  page=embedPage(d.videoId,{status:'ERROR',reason:'Account temporarily unavailable; please try again later'});
+  await assert.rejects(appendPrograms(schedule,[d],start),/unverified/);
+  assert.equal(JSON.stringify(schedule),original);
+});
 test('unreachable YouTube retries only once and leaves the schedule alone',async t=>{
   const requests=t.mock.method(globalThis,'fetch',async()=>{throw Error('timeout')});
   await assert.rejects(appendPrograms(schedule,[d],start),/unverified/);

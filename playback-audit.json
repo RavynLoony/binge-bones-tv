@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T11:12:29.311Z",
-  "activeUploadsAtCheck": 328,
+  "updatedAt": "2026-12-26T12:25:54.429Z",
+  "activeUploadsAtCheck": 327,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
   "exclusions": {
@@ -15,13 +15,13 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 260,
-    "activeUploadsAttempted": 259,
-    "metadataAllowed": 258,
+    "attemptedUploads": 280,
+    "activeUploadsAttempted": 278,
+    "metadataAllowed": 277,
     "verifiedPicture": 0,
-    "confirmedFailures": 1,
-    "unverified": 259,
-    "remainingUploads": 69
+    "confirmedFailures": 2,
+    "unverified": 278,
+    "remainingUploads": 49
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale. Calculate active coverage using uploads in the latest programmed lineup and preserve historical audit entries for retired uploads.",
   "uploads": {
@@ -4003,34 +4003,354 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "EbfIhuC25Z4": {
+      "title": "Peter Gunn: Sepi (S03E12) (1960)",
+      "checkedAt": "2026-12-26T12:18:50.317Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/EbfIhuC25Z4",
+        "watchUrl": "https://www.youtube.com/watch?v=EbfIhuC25Z4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "XaKT-q4NYQM": {
+      "title": "La paz empieza nunca (1960)",
+      "checkedAt": "2026-12-26T12:18:50.328Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/XaKT-q4NYQM",
+        "watchUrl": "https://www.youtube.com/watch?v=XaKT-q4NYQM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "QLYmkrOmxy4": {
+      "title": "Maigret: My Friend the Inspector (S01E08) (1960)",
+      "checkedAt": "2026-12-26T12:18:54.383Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/QLYmkrOmxy4",
+        "watchUrl": "https://www.youtube.com/watch?v=QLYmkrOmxy4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "YWMUWFofMJA": {
+      "title": "Making the Wish: Disney's Newest Cruise Ship (2022)",
+      "checkedAt": "2026-12-26T12:18:54.331Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/YWMUWFofMJA",
+        "watchUrl": "https://www.youtube.com/watch?v=YWMUWFofMJA"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "hHuyaEY5Mhw": {
+      "title": "Alfred Hitchcock Presents: The Right Kind of Medicine (S07E11) (1961)",
+      "checkedAt": "2026-12-26T12:18:55.280Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/hHuyaEY5Mhw",
+        "watchUrl": "https://www.youtube.com/watch?v=hHuyaEY5Mhw"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "IUs_qvTveC4": {
+      "title": "The Children's Hour (1961)",
+      "checkedAt": "2026-12-26T12:18:55.272Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/IUs_qvTveC4",
+        "watchUrl": "https://www.youtube.com/watch?v=IUs_qvTveC4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "1KOt4Zrwb5I": {
+      "title": "The Dick Van Dyke Show: Sally Is a Girl (S01E13) (1961)",
+      "checkedAt": "2026-12-26T12:18:56.153Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/1KOt4Zrwb5I",
+        "watchUrl": "https://www.youtube.com/watch?v=1KOt4Zrwb5I"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "lxVj1K8LSmc": {
+      "title": "A Symposium on Popular Songs (1962)",
+      "checkedAt": "2026-12-26T12:18:56.211Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/lxVj1K8LSmc",
+        "watchUrl": "https://www.youtube.com/watch?v=lxVj1K8LSmc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "-Wqg3vD1KXk": {
+      "title": "The Dick Van Dyke Show: A Man's Teeth Are Not His Own (S02E13) (1962)",
+      "checkedAt": "2026-12-26T12:18:57.108Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-Wqg3vD1KXk",
+        "watchUrl": "https://www.youtube.com/watch?v=-Wqg3vD1KXk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "q3aK9tPqPyQ": {
+      "title": "The Beverly Hillbillies: Home for Christmas (S01E13) (1962)",
+      "checkedAt": "2026-12-26T12:18:57.188Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/q3aK9tPqPyQ",
+        "watchUrl": "https://www.youtube.com/watch?v=q3aK9tPqPyQ"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "7eN-czNXFbM": {
+      "title": "Hypnosis (1962)",
+      "checkedAt": "2026-12-26T12:18:57.988Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/7eN-czNXFbM",
+        "watchUrl": "https://www.youtube.com/watch?v=7eN-czNXFbM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "kulz1X1Rl3w": {
+      "title": "Sahte nikah (1962)",
+      "checkedAt": "2026-12-26T12:18:58.118Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/kulz1X1Rl3w",
+        "watchUrl": "https://www.youtube.com/watch?v=kulz1X1Rl3w"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "jyU1VZzvIMM": {
+      "title": "Wolfsland: 20 Stunden (2022) (S01E11)",
+      "checkedAt": "2026-12-26T12:24:32.079Z",
+      "status": "confirmed_failure",
+      "availability": {
+        "status": "blocked",
+        "reason": "Upload unavailable because its YouTube account was terminated",
+        "embedUrl": "https://www.youtube.com/embed/jyU1VZzvIMM",
+        "watchUrl": "https://www.youtube.com/watch?v=jyU1VZzvIMM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No visible frame test performed. YouTube explicitly reports that this upload is unavailable because its account was terminated."
+      },
+      "confirmedAt": "2026-12-26T12:25:03.776Z",
+      "confirmationEvidence": [
+        {
+          "method": "Independent YouTube embed and watch-page status checks",
+          "checkedAt": "2026-12-26T12:23:17.770Z",
+          "result": "Both report that the YouTube account associated with this video was terminated",
+          "embedHttpStatus": 200,
+          "watchHttpStatus": 200
+        },
+        {
+          "method": "Repeated exact-upload embed check and YouTube oEmbed",
+          "checkedAt": "2026-12-26T12:24:32.079Z",
+          "result": "Upload unavailable because its YouTube account was terminated",
+          "oEmbedHttpStatus": 404
+        }
+      ],
+      "retirement": {
+        "effectiveAt": "2026-12-26T13:49:10.176Z",
+        "method": "Existing station-queue.js planMaintenance source-failure path"
+      }
+    },
+    "adtIbOVphYI": {
+      "title": "Mediterranean Holiday (1962)",
+      "checkedAt": "2026-12-26T12:18:59.023Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/adtIbOVphYI",
+        "watchUrl": "https://www.youtube.com/watch?v=adtIbOVphYI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "qGIxw77_YsY": {
+      "title": "Victor/Victoria (1995)",
+      "checkedAt": "2026-12-26T12:18:59.208Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qGIxw77_YsY",
+        "watchUrl": "https://www.youtube.com/watch?v=qGIxw77_YsY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "4sFK4ieCAcY": {
+      "title": "Ten Brothers (1995)",
+      "checkedAt": "2026-12-26T12:18:59.930Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/4sFK4ieCAcY",
+        "watchUrl": "https://www.youtube.com/watch?v=4sFK4ieCAcY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "gDxBBNtj-vo": {
+      "title": "Naked City: Spectre of the Rose Street Gang (S04E14) (1962)",
+      "checkedAt": "2026-12-26T12:19:00.154Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/gDxBBNtj-vo",
+        "watchUrl": "https://www.youtube.com/watch?v=gDxBBNtj-vo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "BvlCEBFGYys": {
+      "title": "The Many Loves of Dobie Gillis: Will the Real Santa Claus Please Come Down the Chimney? (S04E13) (1962)",
+      "checkedAt": "2026-12-26T12:19:00.753Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/BvlCEBFGYys",
+        "watchUrl": "https://www.youtube.com/watch?v=BvlCEBFGYys"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "AXSOy4Ckaik": {
+      "title": "Move Over, Darling (1963)",
+      "checkedAt": "2026-12-26T12:19:01.033Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/AXSOy4Ckaik",
+        "watchUrl": "https://www.youtube.com/watch?v=AXSOy4Ckaik"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "AcyJ7F4_lQo": {
+      "title": "Sandokan the Great (1963)",
+      "checkedAt": "2026-12-26T12:19:01.598Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/AcyJ7F4_lQo",
+        "watchUrl": "https://www.youtube.com/watch?v=AcyJ7F4_lQo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T11:12:29.311Z",
+    "checkedAt": "2026-12-26T12:25:54.429Z",
     "uploads": [
-      "LRExaNVSUzc",
-      "q1XBom-gYVs",
-      "zrW-h7S0VJU",
-      "jZbaNnoZPNA",
-      "o-it0Qt5MM8",
-      "aDdhSCnJEtA",
-      "kmo6lZcdkO0",
-      "2t1YsPF9M3U",
-      "oqW3_AZRSlw",
-      "7LF3RRbVm5g",
-      "Ak2U-DBRnzQ",
-      "kb02fXJfcMQ",
-      "gEL8aHfSk-4",
-      "vyJFz33l6BU",
-      "KBtrQ0GJSV0",
-      "ONy6Tzse5yU",
-      "1sCBEzxF_K4",
-      "_nMuykkWyN4",
-      "Ykj-NjBwL7w",
-      "D17HTEhMh3s"
+      "EbfIhuC25Z4",
+      "XaKT-q4NYQM",
+      "QLYmkrOmxy4",
+      "YWMUWFofMJA",
+      "hHuyaEY5Mhw",
+      "IUs_qvTveC4",
+      "1KOt4Zrwb5I",
+      "lxVj1K8LSmc",
+      "-Wqg3vD1KXk",
+      "q3aK9tPqPyQ",
+      "7eN-czNXFbM",
+      "kulz1X1Rl3w",
+      "jyU1VZzvIMM",
+      "adtIbOVphYI",
+      "qGIxw77_YsY",
+      "4sFK4ieCAcY",
+      "gDxBBNtj-vo",
+      "BvlCEBFGYys",
+      "AXSOy4Ckaik",
+      "AcyJ7F4_lQo"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."
   },
-  "activeLineupEffectiveAt": "2026-12-26T05:46:22.176Z"
+  "activeLineupEffectiveAt": "2026-12-26T13:49:10.176Z"
 }

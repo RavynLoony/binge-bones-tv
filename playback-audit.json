@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T02:21:27.909Z",
+  "updatedAt": "2026-12-26T03:13:50.259Z",
   "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -15,12 +15,12 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 80,
-    "metadataAllowed": 80,
+    "attemptedUploads": 100,
+    "metadataAllowed": 100,
     "verifiedPicture": 0,
     "confirmedFailures": 0,
-    "unverified": 80,
-    "remainingUploads": 249
+    "unverified": 100,
+    "remainingUploads": 229
   },
   "nextRun": "Read this ledger first. Prioritize upcoming uploads within 24 hours that have no entry, then other active unattempted uploads. Recheck metadata near airtime as needed. Continue seeking visual evidence without paid browser runs at scale.",
   "uploads": {
@@ -1264,31 +1264,331 @@
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       }
+    },
+    "HBaDbWfVmAI": {
+      "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
+      "checkedAt": "2026-12-26T03:13:09.697Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/HBaDbWfVmAI",
+        "watchUrl": "https://www.youtube.com/watch?v=HBaDbWfVmAI"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "sV93_b9eFr4": {
+      "title": "Farscape: Die Me, Dichotomy (2000) (S02E22)",
+      "checkedAt": "2026-12-26T03:13:09.685Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/sV93_b9eFr4",
+        "watchUrl": "https://www.youtube.com/watch?v=sV93_b9eFr4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "NRSx64KGCPY": {
+      "title": "Yu-Gi-Oh!: Yugi vs. Pegasus: Match of the Millennium, Part 1 (2000) (S01E35)",
+      "checkedAt": "2026-12-26T03:13:14.594Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/NRSx64KGCPY",
+        "watchUrl": "https://www.youtube.com/watch?v=NRSx64KGCPY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "TU0R-YyQMz0": {
+      "title": "Bon Jovi: The Crush Tour (2000)",
+      "checkedAt": "2026-12-26T03:13:14.653Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/TU0R-YyQMz0",
+        "watchUrl": "https://www.youtube.com/watch?v=TU0R-YyQMz0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "-F-JfWqMG6g": {
+      "title": "t.A.T.u.: Ya Soshla S Uma (2000)",
+      "checkedAt": "2026-12-26T03:13:15.572Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-F-JfWqMG6g",
+        "watchUrl": "https://www.youtube.com/watch?v=-F-JfWqMG6g"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "YnuX4RpvOSs": {
+      "title": "Forensic Files: Time Will Tell (2000) (S05E15)",
+      "checkedAt": "2026-12-26T03:13:15.812Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/YnuX4RpvOSs",
+        "watchUrl": "https://www.youtube.com/watch?v=YnuX4RpvOSs"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "g3QBOnP8r_Y": {
+      "title": "Dharma & Greg: Boxing Dharma (2000) (S04E09)",
+      "checkedAt": "2026-12-26T03:13:16.646Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/g3QBOnP8r_Y",
+        "watchUrl": "https://www.youtube.com/watch?v=g3QBOnP8r_Y"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "N7cax31cxpo": {
+      "title": "Yu-Gi-Oh! Duel Monsters: Final Duel: Yuugi vs Pegasus (2000) (S01E35)",
+      "checkedAt": "2026-12-26T03:13:16.723Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/N7cax31cxpo",
+        "watchUrl": "https://www.youtube.com/watch?v=N7cax31cxpo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "7A3GJVXIdJk": {
+      "title": "Intimate Portrait: Linda Dano (2000)",
+      "checkedAt": "2026-12-26T03:13:17.719Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/7A3GJVXIdJk",
+        "watchUrl": "https://www.youtube.com/watch?v=7A3GJVXIdJk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "eprR9XbIGIY": {
+      "title": "Titus: The Last Noelle (2000) (S02E09)",
+      "checkedAt": "2026-12-26T03:13:17.573Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/eprR9XbIGIY",
+        "watchUrl": "https://www.youtube.com/watch?v=eprR9XbIGIY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "m7_VcFcgApY": {
+      "title": "The Sons of Mistletoe (2001)",
+      "checkedAt": "2026-12-26T03:13:18.702Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/m7_VcFcgApY",
+        "watchUrl": "https://www.youtube.com/watch?v=m7_VcFcgApY"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "HRryU3Tt30g": {
+      "title": "Judging Amy: Waterworld (2000) (S02E08)",
+      "checkedAt": "2026-12-26T03:13:18.679Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/HRryU3Tt30g",
+        "watchUrl": "https://www.youtube.com/watch?v=HRryU3Tt30g"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "UGIwHFyFBes": {
+      "title": "Fighting Spirit: Revival (2001) (S01E62)",
+      "checkedAt": "2026-12-26T03:13:19.639Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/UGIwHFyFBes",
+        "watchUrl": "https://www.youtube.com/watch?v=UGIwHFyFBes"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "r5oGdgr3iF8": {
+      "title": "Kaidômaru (2001)",
+      "checkedAt": "2026-12-26T03:13:19.659Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/r5oGdgr3iF8",
+        "watchUrl": "https://www.youtube.com/watch?v=r5oGdgr3iF8"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "em51rkiL8vc": {
+      "title": "Too Legit: The MC Hammer Story (2001)",
+      "checkedAt": "2026-12-26T03:13:20.563Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/em51rkiL8vc",
+        "watchUrl": "https://www.youtube.com/watch?v=em51rkiL8vc"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "FFbEMNvU_U0": {
+      "title": "Hellsing: Order 11: Transcend Force (2001) (S01E11)",
+      "checkedAt": "2026-12-26T03:13:20.609Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/FFbEMNvU_U0",
+        "watchUrl": "https://www.youtube.com/watch?v=FFbEMNvU_U0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "P1XFw2ZvZhM": {
+      "title": "Camille: The Fate of a Coquette (1926)",
+      "checkedAt": "2026-12-26T03:13:21.492Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/P1XFw2ZvZhM",
+        "watchUrl": "https://www.youtube.com/watch?v=P1XFw2ZvZhM"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "K1KkiV8yoxg": {
+      "title": "Silly Symphony: The Merry Dwarfs (1929)",
+      "checkedAt": "2026-12-26T03:13:21.655Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/K1KkiV8yoxg",
+        "watchUrl": "https://www.youtube.com/watch?v=K1KkiV8yoxg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "zcrNS3mm2xo": {
+      "title": "Big Man from the North (1931)",
+      "checkedAt": "2026-12-26T03:13:22.644Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/zcrNS3mm2xo",
+        "watchUrl": "https://www.youtube.com/watch?v=zcrNS3mm2xo"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
+    },
+    "LKzg7HnaVWk": {
+      "title": "The Booze Hangs High (1930)",
+      "checkedAt": "2026-12-26T03:13:22.465Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/LKzg7HnaVWk",
+        "watchUrl": "https://www.youtube.com/watch?v=LKzg7HnaVWk"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-26T02:21:27.909Z",
+    "checkedAt": "2026-12-26T03:13:50.259Z",
     "uploads": [
-      "aWWRDeJ9H5o",
-      "PGhkXFQF62I",
-      "rQCjse6LJVk",
-      "gozOHoiHles",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "j_Fv1JSxEUk",
-      "aAJCyyx-Puo",
-      "bzP9II7Lj3M",
-      "KXUWnGL_Kcc",
-      "QsUspOBEsw8",
-      "ioTEgEcBPXU",
-      "4FwSQbsjnUc",
-      "_F7C1gKnKfo",
-      "hq22q7yNzLM",
-      "aPm6poWNtcw",
-      "0m7RE5yxxKY",
-      "j61KjVNGEIs"
+      "HBaDbWfVmAI",
+      "sV93_b9eFr4",
+      "NRSx64KGCPY",
+      "TU0R-YyQMz0",
+      "-F-JfWqMG6g",
+      "YnuX4RpvOSs",
+      "g3QBOnP8r_Y",
+      "N7cax31cxpo",
+      "7A3GJVXIdJk",
+      "eprR9XbIGIY",
+      "m7_VcFcgApY",
+      "HRryU3Tt30g",
+      "UGIwHFyFBes",
+      "r5oGdgr3iF8",
+      "em51rkiL8vc",
+      "FFbEMNvU_U0",
+      "P1XFw2ZvZhM",
+      "K1KkiV8yoxg",
+      "zcrNS3mm2xo",
+      "LKzg7HnaVWk"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch."

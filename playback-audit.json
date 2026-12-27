@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T19:21:37.821Z",
+  "updatedAt": "2026-12-27T20:06:05.708Z",
   "activeUploadsAtCheck": 330,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -12,6 +12,10 @@
     "QYlAed4EaPc": {
       "title": "Garfield",
       "reason": "Unapproved upload; requires explicit approval before programming"
+    },
+    "QHeD-GsBoBk": {
+      "title": "The Trials of Life: Continuing the Line (1990) (S01E12)",
+      "reason": "Retired at station owner's request after video was observed restricted to a quarter-screen inset; do not restore this upload without owner approval."
     }
   },
   "coverage": {
@@ -962,10 +966,14 @@
       },
       "visual": {
         "status": "unverified",
-        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+        "reason": "Station owner reported quarter-screen inset in the actual broadcast and supplied screenshot; full-screen picture quality unacceptable. No independent changing-frame test."
       },
       "firstCheckedAt": "2026-12-26T01:11:33.186Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 5,
+      "retirement": {
+        "effectiveAt": "2026-12-27T20:06:05.708Z",
+        "method": "Owner-observed picture-quality removal using existing shared clock failure rebase"
+      }
     },
     "iKDIxs7zQoc": {
       "title": "Saviour of the Soul (1991)",

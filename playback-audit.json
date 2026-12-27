@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T10:20:51.126Z",
+  "updatedAt": "2026-12-27T11:22:30.512Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -714,7 +714,7 @@
     },
     "cUH2w9iic4c": {
       "title": "The Tale of Genji (1987)",
-      "checkedAt": "2026-12-27T10:19:53.462Z",
+      "checkedAt": "2026-12-27T11:21:33.878Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -727,11 +727,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.953Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "ZJj_7C5NiNI": {
       "title": "Robert Townsend and His Partners in Crime (1987)",
-      "checkedAt": "2026-12-27T10:19:53.440Z",
+      "checkedAt": "2026-12-27T11:21:33.868Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -744,7 +744,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:48.464Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "4H8FOkQSfJs": {
       "title": "The Jeweller's Shop (1988)",
@@ -1003,7 +1003,7 @@
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
-      "checkedAt": "2026-12-27T05:14:24.025Z",
+      "checkedAt": "2026-12-27T11:21:37.989Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1016,7 +1016,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.931Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "qkm4JYSzE70": {
       "title": "Highlander: See No Evil (1992) (S01E11)",
@@ -1105,7 +1105,7 @@
     },
     "PGhkXFQF62I": {
       "title": "The Adventures of Pete & Pete: Rangeboy (1993) (S01E04)",
-      "checkedAt": "2026-12-26T19:19:40.004Z",
+      "checkedAt": "2026-12-27T11:21:37.960Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1118,7 +1118,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:35.434Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "rQCjse6LJVk": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
@@ -5265,7 +5265,7 @@
     },
     "k0AbD54CR6U": {
       "title": "Journey to the Unknown: One on an Island (1968) (S01E15)",
-      "checkedAt": "2026-12-26T14:21:51.542Z",
+      "checkedAt": "2026-12-27T11:21:38.765Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5276,11 +5276,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:21:51.542Z",
+      "metadataRefreshes": 1
     },
     "gNtjCke5ocU": {
       "title": "Il Prof. Dott. Guido Tersilli primario della Clinica Villa Celeste convenzionata con le mutue (1969)",
-      "checkedAt": "2026-12-26T14:21:51.558Z",
+      "checkedAt": "2026-12-27T11:21:38.864Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5291,11 +5293,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:21:51.558Z",
+      "metadataRefreshes": 1
     },
     "YudGVcyDUrk": {
       "title": "The War Devils (1969)",
-      "checkedAt": "2026-12-26T14:21:59.083Z",
+      "checkedAt": "2026-12-27T11:21:39.577Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5306,11 +5310,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:21:59.083Z",
+      "metadataRefreshes": 1
     },
     "R4Wdv1imaT4": {
       "title": "Belyy vzryv (1969)",
-      "checkedAt": "2026-12-26T14:21:59.163Z",
+      "checkedAt": "2026-12-27T11:21:39.737Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5321,11 +5327,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:21:59.163Z",
+      "metadataRefreshes": 1
     },
     "pO5lNzRarAg": {
       "title": "Der Kommissar: Das Ungeheuer (1969) (S01E14)",
-      "checkedAt": "2026-12-26T14:21:59.965Z",
+      "checkedAt": "2026-12-27T11:21:40.399Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5336,11 +5344,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:21:59.965Z",
+      "metadataRefreshes": 1
     },
     "QFPDLEXINbI": {
       "title": "The Inspector: Le Ball and Chain Gang (1968)",
-      "checkedAt": "2026-12-26T14:22:00.027Z",
+      "checkedAt": "2026-12-27T11:21:40.527Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5351,11 +5361,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:00.027Z",
+      "metadataRefreshes": 1
     },
     "G6ZLZQGydPc": {
       "title": "The Pink Panther: We Give Pink Stamps (1965)",
-      "checkedAt": "2026-12-26T14:22:00.905Z",
+      "checkedAt": "2026-12-27T11:21:41.261Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5366,11 +5378,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:00.905Z",
+      "metadataRefreshes": 1
     },
     "pTclv2CtQ7o": {
       "title": "The Inspector: Crow de Guerre (1967)",
-      "checkedAt": "2026-12-26T14:22:00.949Z",
+      "checkedAt": "2026-12-27T11:21:41.347Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5381,11 +5395,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:00.949Z",
+      "metadataRefreshes": 1
     },
     "f0Amoz6kCMQ": {
       "title": "Bonanza: A Home for Jamie (1971) (S13E13)",
-      "checkedAt": "2026-12-26T14:22:01.937Z",
+      "checkedAt": "2026-12-27T11:21:42.139Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5396,11 +5412,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:01.937Z",
+      "metadataRefreshes": 1
     },
     "1gyf5ii4hWg": {
       "title": "The Homecoming: A Christmas Story (1971)",
-      "checkedAt": "2026-12-26T14:22:01.872Z",
+      "checkedAt": "2026-12-27T11:21:42.065Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5411,11 +5429,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:01.872Z",
+      "metadataRefreshes": 1
     },
     "Ri5V_xyi0Kw": {
       "title": "On the Buses: A Thin Time (1971) (S05E14)",
-      "checkedAt": "2026-12-26T14:22:02.775Z",
+      "checkedAt": "2026-12-27T11:21:42.833Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5426,11 +5446,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:02.775Z",
+      "metadataRefreshes": 1
     },
     "bs6WJ-2BVu0": {
       "title": "Der Seewolf: Das Land der kleinen Zweige (1971) (S01E03)",
-      "checkedAt": "2026-12-26T14:22:02.831Z",
+      "checkedAt": "2026-12-27T11:21:42.940Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5441,11 +5463,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:02.831Z",
+      "metadataRefreshes": 1
     },
     "Ue3e6Sx34ZM": {
       "title": "Tatort: Der Boss (1971) (S01E13)",
-      "checkedAt": "2026-12-26T14:22:03.711Z",
+      "checkedAt": "2026-12-27T11:21:43.710Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5456,11 +5480,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:03.711Z",
+      "metadataRefreshes": 1
     },
     "wXVekTBalsk": {
       "title": "Miss Leslie's Dolls (1972)",
-      "checkedAt": "2026-12-26T14:22:03.814Z",
+      "checkedAt": "2026-12-27T11:21:43.894Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5471,11 +5497,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:03.814Z",
+      "metadataRefreshes": 1
     },
     "DG0lOXFWgUg": {
       "title": "Bonanza: The Bucket Dog (1972) (S14E11)",
-      "checkedAt": "2026-12-26T14:22:04.655Z",
+      "checkedAt": "2026-12-27T11:21:44.541Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5486,11 +5514,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:04.655Z",
+      "metadataRefreshes": 1
     },
     "rHqFGwty5CM": {
       "title": "Schloß Hubertus (1973)",
-      "checkedAt": "2026-12-26T14:22:04.729Z",
+      "checkedAt": "2026-12-27T11:21:44.658Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5501,7 +5531,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:04.729Z",
+      "metadataRefreshes": 1
     },
     "u_UD4wxC7qc": {
       "title": "Swept Away (1974)",
@@ -5700,51 +5732,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T10:20:51.126Z",
+    "checkedAt": "2026-12-27T11:22:30.512Z",
     "uploads": [
       "cUH2w9iic4c",
       "ZJj_7C5NiNI",
-      "O1r0ARstcSc",
-      "Z4xKgFUAwu8",
-      "qkm4JYSzE70",
-      "D5dMgU0USx4",
-      "5AhBJCYjpb8",
-      "7dYGMd2V7Jg",
-      "3tX4PvL2qmY",
-      "4jufhb8t_Fg",
-      "WJGacl8G1ug",
-      "s2VKuz6Cnt8",
-      "235vjS-qR7M",
-      "EspOW88R5_4",
-      "echfw8b-9eU",
-      "xi1YS_HfNyY",
-      "02KeKrjxL8Y",
-      "hFNo-w_3LJU",
-      "ZFQVV1i7TfI",
-      "-LHl0zf09pE"
+      "PGhkXFQF62I",
+      "eLhJnFccTCU",
+      "k0AbD54CR6U",
+      "gNtjCke5ocU",
+      "YudGVcyDUrk",
+      "R4Wdv1imaT4",
+      "pO5lNzRarAg",
+      "QFPDLEXINbI",
+      "G6ZLZQGydPc",
+      "pTclv2CtQ7o",
+      "1gyf5ii4hWg",
+      "f0Amoz6kCMQ",
+      "bs6WJ-2BVu0",
+      "Ri5V_xyi0Kw",
+      "Ue3e6Sx34ZM",
+      "wXVekTBalsk",
+      "DG0lOXFWgUg",
+      "rHqFGwty5CM"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "cUH2w9iic4c",
       "ZJj_7C5NiNI",
-      "O1r0ARstcSc",
-      "Z4xKgFUAwu8",
-      "qkm4JYSzE70",
-      "D5dMgU0USx4",
-      "5AhBJCYjpb8",
-      "7dYGMd2V7Jg",
-      "3tX4PvL2qmY",
-      "4jufhb8t_Fg",
-      "WJGacl8G1ug",
-      "s2VKuz6Cnt8",
-      "235vjS-qR7M",
-      "EspOW88R5_4",
-      "echfw8b-9eU",
-      "xi1YS_HfNyY",
-      "02KeKrjxL8Y",
-      "hFNo-w_3LJU",
-      "ZFQVV1i7TfI",
-      "-LHl0zf09pE"
+      "PGhkXFQF62I",
+      "eLhJnFccTCU",
+      "k0AbD54CR6U",
+      "gNtjCke5ocU",
+      "YudGVcyDUrk",
+      "R4Wdv1imaT4",
+      "pO5lNzRarAg",
+      "QFPDLEXINbI",
+      "G6ZLZQGydPc",
+      "pTclv2CtQ7o",
+      "1gyf5ii4hWg",
+      "f0Amoz6kCMQ",
+      "bs6WJ-2BVu0",
+      "Ri5V_xyi0Kw",
+      "Ue3e6Sx34ZM",
+      "wXVekTBalsk",
+      "DG0lOXFWgUg",
+      "rHqFGwty5CM"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

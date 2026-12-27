@@ -3602,5 +3602,15 @@
     "date": "1982-12-26",
     "source": "https://www.imdb.com/title/tt0072519/episodes/?year=1982",
     "checkedAt": "2026-12-24T17:38:00.000Z"
+  },
+  {
+    "id": 368,
+    "title": "The Whispering Skull (1944)",
+    "videoIds": [
+      "aPRRX7-9ZDg"
+    ],
+    "date": "1944-12-29",
+    "source": "https://www.imdb.com/title/tt0037460/",
+    "checkedAt": "2026-12-27T17:05:30.000Z"
   }
 ]

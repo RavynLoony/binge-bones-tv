@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T15:16:02.642Z",
+  "updatedAt": "2026-12-27T16:21:45.088Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -833,7 +833,7 @@
     },
     "C35_-tl98k8": {
       "title": "Marcus Welby, M.D.: A Holiday Affair (1988)",
-      "checkedAt": "2026-12-27T15:14:39.216Z",
+      "checkedAt": "2026-12-27T16:21:11.262Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -846,7 +846,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.029Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "XFFjWlYGT6Q": {
       "title": "Newhart: I Came, I Saw, I Sat (1988) (S07E06)",
@@ -884,7 +884,7 @@
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
-      "checkedAt": "2026-12-27T15:14:39.254Z",
+      "checkedAt": "2026-12-27T16:21:11.275Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -897,7 +897,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.925Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
@@ -1037,7 +1037,7 @@
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
-      "checkedAt": "2026-12-27T10:19:59.244Z",
+      "checkedAt": "2026-12-27T16:21:15.914Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1050,7 +1050,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.903Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
@@ -1071,7 +1071,7 @@
     },
     "qkm4JYSzE70": {
       "title": "Highlander: See No Evil (1992) (S01E11)",
-      "checkedAt": "2026-12-27T10:19:59.912Z",
+      "checkedAt": "2026-12-27T16:21:16.738Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1084,7 +1084,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.521Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
@@ -1122,7 +1122,7 @@
     },
     "O1r0ARstcSc": {
       "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
-      "checkedAt": "2026-12-27T10:19:59.087Z",
+      "checkedAt": "2026-12-27T16:21:15.899Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1135,7 +1135,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:39.023Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
@@ -1428,7 +1428,7 @@
     },
     "aPm6poWNtcw": {
       "title": "One Love: The Bob Marley All-Star Tribute (1999)",
-      "checkedAt": "2026-12-26T20:13:07.802Z",
+      "checkedAt": "2026-12-27T16:21:16.828Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1441,11 +1441,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:46.861Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
-      "checkedAt": "2026-12-26T20:13:08.604Z",
+      "checkedAt": "2026-12-27T16:21:17.523Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1458,11 +1458,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.106Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
-      "checkedAt": "2026-12-26T20:13:08.737Z",
+      "checkedAt": "2026-12-27T16:21:17.725Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1475,11 +1475,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.946Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "HBaDbWfVmAI": {
       "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
-      "checkedAt": "2026-12-26T20:13:09.673Z",
+      "checkedAt": "2026-12-27T16:21:18.565Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1492,11 +1492,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:09.697Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "sV93_b9eFr4": {
       "title": "Farscape: Die Me, Dichotomy (2000) (S02E22)",
-      "checkedAt": "2026-12-26T20:13:09.594Z",
+      "checkedAt": "2026-12-27T16:21:18.336Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1509,11 +1509,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:09.685Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "NRSx64KGCPY": {
       "title": "Yu-Gi-Oh!: Yugi vs. Pegasus: Match of the Millennium, Part 1 (2000) (S01E35)",
-      "checkedAt": "2026-12-26T20:13:10.623Z",
+      "checkedAt": "2026-12-27T16:21:19.233Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1526,11 +1526,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:14.594Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "TU0R-YyQMz0": {
       "title": "Bon Jovi: The Crush Tour (2000)",
-      "checkedAt": "2026-12-26T20:13:10.680Z",
+      "checkedAt": "2026-12-27T16:21:19.464Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1543,11 +1543,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:14.653Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "-F-JfWqMG6g": {
       "title": "t.A.T.u.: Ya Soshla S Uma (2000)",
-      "checkedAt": "2026-12-26T20:13:11.731Z",
+      "checkedAt": "2026-12-27T16:21:20.036Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1560,11 +1560,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:15.572Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "YnuX4RpvOSs": {
       "title": "Forensic Files: Time Will Tell (2000) (S05E15)",
-      "checkedAt": "2026-12-26T20:13:11.919Z",
+      "checkedAt": "2026-12-27T16:21:20.405Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1577,11 +1577,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:15.812Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "g3QBOnP8r_Y": {
       "title": "Dharma & Greg: Boxing Dharma (2000) (S04E09)",
-      "checkedAt": "2026-12-26T20:13:12.791Z",
+      "checkedAt": "2026-12-27T16:21:20.934Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1594,11 +1594,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:16.646Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "N7cax31cxpo": {
       "title": "Yu-Gi-Oh! Duel Monsters: Final Duel: Yuugi vs Pegasus (2000) (S01E35)",
-      "checkedAt": "2026-12-26T20:13:13.044Z",
+      "checkedAt": "2026-12-27T16:21:21.239Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1611,11 +1611,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:16.723Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "7A3GJVXIdJk": {
       "title": "Intimate Portrait: Linda Dano (2000)",
-      "checkedAt": "2026-12-26T20:13:14.038Z",
+      "checkedAt": "2026-12-27T16:21:22.166Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1628,11 +1628,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:17.719Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "eprR9XbIGIY": {
       "title": "Titus: The Last Noelle (2000) (S02E09)",
-      "checkedAt": "2026-12-26T20:13:13.746Z",
+      "checkedAt": "2026-12-27T16:21:21.624Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1645,11 +1645,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:17.573Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "m7_VcFcgApY": {
       "title": "The Sons of Mistletoe (2001)",
-      "checkedAt": "2026-12-26T20:13:14.941Z",
+      "checkedAt": "2026-12-27T16:21:23.033Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1662,11 +1662,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:18.702Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "HRryU3Tt30g": {
       "title": "Judging Amy: Waterworld (2000) (S02E08)",
-      "checkedAt": "2026-12-26T20:13:14.738Z",
+      "checkedAt": "2026-12-27T16:21:22.461Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1679,7 +1679,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:18.679Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "UGIwHFyFBes": {
       "title": "Fighting Spirit: Revival (2001) (S01E62)",
@@ -5809,51 +5809,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T15:16:02.642Z",
+    "checkedAt": "2026-12-27T16:21:45.088Z",
     "uploads": [
-      "C35_-tl98k8",
       "wQXSewopUd4",
-      "gozOHoiHles",
-      "xRPAGHdt3kc",
-      "r7tpYCLJBK0",
-      "PZCC-3v81r4",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "j_Fv1JSxEUk",
-      "aAJCyyx-Puo",
-      "bzP9II7Lj3M",
-      "KXUWnGL_Kcc",
-      "QsUspOBEsw8",
-      "ioTEgEcBPXU",
-      "eo43KkOQzCQ",
-      "4FwSQbsjnUc",
-      "_F7C1gKnKfo",
-      "hq22q7yNzLM"
+      "C35_-tl98k8",
+      "O1r0ARstcSc",
+      "Z4xKgFUAwu8",
+      "qkm4JYSzE70",
+      "aPm6poWNtcw",
+      "0m7RE5yxxKY",
+      "j61KjVNGEIs",
+      "sV93_b9eFr4",
+      "HBaDbWfVmAI",
+      "NRSx64KGCPY",
+      "TU0R-YyQMz0",
+      "-F-JfWqMG6g",
+      "YnuX4RpvOSs",
+      "g3QBOnP8r_Y",
+      "N7cax31cxpo",
+      "eprR9XbIGIY",
+      "7A3GJVXIdJk",
+      "HRryU3Tt30g",
+      "m7_VcFcgApY"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "C35_-tl98k8",
       "wQXSewopUd4",
-      "gozOHoiHles",
-      "xRPAGHdt3kc",
-      "r7tpYCLJBK0",
-      "PZCC-3v81r4",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "j_Fv1JSxEUk",
-      "aAJCyyx-Puo",
-      "bzP9II7Lj3M",
-      "KXUWnGL_Kcc",
-      "QsUspOBEsw8",
-      "ioTEgEcBPXU",
-      "eo43KkOQzCQ",
-      "4FwSQbsjnUc",
-      "_F7C1gKnKfo",
-      "hq22q7yNzLM"
+      "C35_-tl98k8",
+      "O1r0ARstcSc",
+      "Z4xKgFUAwu8",
+      "qkm4JYSzE70",
+      "aPm6poWNtcw",
+      "0m7RE5yxxKY",
+      "j61KjVNGEIs",
+      "sV93_b9eFr4",
+      "HBaDbWfVmAI",
+      "NRSx64KGCPY",
+      "TU0R-YyQMz0",
+      "-F-JfWqMG6g",
+      "YnuX4RpvOSs",
+      "g3QBOnP8r_Y",
+      "N7cax31cxpo",
+      "eprR9XbIGIY",
+      "7A3GJVXIdJk",
+      "HRryU3Tt30g",
+      "m7_VcFcgApY"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. The prior live cloud Chrome probe was inconclusive. No new visible video frames were gathered in this batch. Prior visual and failure evidence is preserved."

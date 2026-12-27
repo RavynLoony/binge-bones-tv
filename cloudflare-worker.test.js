@@ -42,8 +42,11 @@ const unavailable=()=>new Response('Temporarily unavailable',{status:503});
 function snapshotCache(){
   const entries=new Map();
   return {entries,
-    async put(key,response){entries.set(key,await response.text())},
-    async match(key){return entries.has(key)?new Response(entries.get(key)):undefined}
+    async put(key,response){entries.set(key,{body:await response.text(),headers:[...response.headers]})},
+    async match(key){
+      const saved=entries.get(key);
+      return saved===undefined?undefined:typeof saved==='string'?new Response(saved):new Response(saved.body,{headers:saved.headers});
+    }
   };
 }
 
@@ -139,6 +142,31 @@ test('a fresh validated snapshot bridges a failed upstream burst across Worker i
   assert.deepEqual((await response.json()).versions,lineup().versions);
   assert.equal(next.requests.length,3);
   assert.ok(next.warnings.some(w=>w[0]==='schedule_fetch_using_recent_snapshot'));
+});
+
+test('snapshot storage preserves upstream bytes without reserializing historical programming',async()=>{
+  const cache=snapshotCache(),data=lineup();
+  for(let i=1;i<=30;i++)data.versions.push({startAt:new Date(start+i*600000).toISOString(),items:[program('CCCCCCCCCCC')]});
+  const raw=JSON.stringify(data,null,2);
+  const h=setup([new Response(raw)],{cache});
+  assert.equal((await h.live()).status,200);
+  const [saved]=cache.entries.values();
+  assert.equal(saved.body,raw);
+  const headers=new Headers(saved.headers);
+  assert.equal(Number(headers.get('X-Schedule-Fetched-At')),h.state.clock);
+  assert.equal(headers.get('Cache-Control'),'max-age=90');
+  const next=setup([unavailable(),unavailable(),unavailable()],{cache,clock:start+700000});
+  // A stale raw snapshot must fail closed even though its future queue exists.
+  assert.equal((await next.live()).status,503);
+});
+
+test('legacy validated snapshots remain usable during a rolling deployment',async()=>{
+  const cache=snapshotCache();
+  cache.entries.set('https://binge-bones-live.ravyngranholm.workers.dev/internal/published-schedule-v1',
+    JSON.stringify({fetchedAt:start+120000,schedule:lineup()}));
+  const h=setup([unavailable(),unavailable(),unavailable()],{cache,clock:start+150000});
+  assert.equal((await h.live()).status,200);
+  assert.equal(h.api.liveSlot((await h.api.loadLiveSchedule(h.env)).versions,h.state.clock)?.p.videoId,'AAAAAAAAAAA');
 });
 
 test('snapshot recovery uses the current clock and preserves an already published future boundary',async()=>{

@@ -179,13 +179,18 @@ async function readPublishedSchedule(purpose,stamp){
         await res.body?.cancel();
         throw Error('Schedule HTTP '+status);
       }
+      // Keep the upstream bytes for recovery instead of serializing the growing
+      // historical catalog again on every request. The live clock below still
+      // resolves the full validated schedule and fresh D1 source failures.
+      const snapshotResponse=globalThis.caches?.default?res.clone():null;
       const schedule=await res.json();
       if(!validPublishedSchedule(schedule))throw Error('Invalid schedule');
       // The cache is disposable and needs no new binding. Cache failures must
       // never turn an otherwise successful source read into a service error.
-      if(globalThis.caches?.default){
-        try{await caches.default.put(SCHEDULE_SNAPSHOT_KEY,new Response(JSON.stringify({fetchedAt,schedule}),
-          {headers:{'Content-Type':'application/json','Cache-Control':'max-age=90'}}))}
+      if(snapshotResponse){
+        try{await caches.default.put(SCHEDULE_SNAPSHOT_KEY,new Response(snapshotResponse.body,
+          {headers:{'Content-Type':'application/json','Cache-Control':'max-age=90',
+            'X-Schedule-Fetched-At':String(fetchedAt)}}))}
         catch(error){console.warn('schedule_snapshot_write_failed',{purpose,error:error.name})}
       }
       return schedule;
@@ -199,7 +204,11 @@ async function readPublishedSchedule(purpose,stamp){
     try{
       const cached=await caches.default.match(SCHEDULE_SNAPSHOT_KEY);
       if(cached){
-        const snapshot=await cached.json(),age=Date.now()-snapshot.fetchedAt;
+        // Accept the prior wrapped format while older edge snapshots expire.
+        const fetchedAt=cached.headers.get('X-Schedule-Fetched-At');
+        const body=await cached.json();
+        const snapshot=fetchedAt===null?body:{fetchedAt:Number(fetchedAt),schedule:body};
+        const age=Date.now()-snapshot.fetchedAt;
         if(Number.isFinite(snapshot.fetchedAt)&&age>=0&&age<SCHEDULE_SNAPSHOT_MAX_AGE&&validPublishedSchedule(snapshot.schedule)){
           console.warn('schedule_fetch_using_recent_snapshot',{purpose,ageMs:age});
           return snapshot.schedule;

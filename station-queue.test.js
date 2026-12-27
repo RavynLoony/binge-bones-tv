@@ -487,8 +487,9 @@ test('D1 labels a delayed cron sample with the program airing at the minute boun
     }
   };
   const monitor=vm.runInNewContext(source.split('export default')[0]+';monitor',{
+    Response,
     Date:class extends Date{static now(){return clock}},
-    fetch:async()=>({ok:true,json:async()=>lineup})
+    fetch:async()=>new Response(JSON.stringify(lineup))
   });
   assert.equal(await monitor({scheduledTime:clock},{DB:database}),true);
   clock+=60000;

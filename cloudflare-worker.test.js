@@ -7,7 +7,7 @@ const source=fs.readFileSync(__dirname+'/cloudflare-worker.js','utf8');
 const start=Date.parse('2026-12-26T08:42:24.176Z');
 const program=(videoId)=>({kind:'youtube',videoId,title:videoId,duration:600});
 const lineup=()=>({schema:1,versions:[{startAt:new Date(start).toISOString(),items:[program('AAAAAAAAAAA'),program('BBBBBBBBBBB')]}]});
-function setup(responses,{failures=[],clock=start+120000,cache}={}){
+function setup(responses,{failures=[],clock=start+120000,cache,onParse}={}){
   const requests=[],warnings=[],errors=[],samples=[],queries=[];
   const db={prepare(sql){
     queries.push(sql);
@@ -21,6 +21,7 @@ function setup(responses,{failures=[],clock=start+120000,cache}={}){
   }};
   const state={clock};
   const context={Response,URL,AbortSignal,caches:cache?{default:cache}:undefined,
+    JSON:{parse:(...args)=>{onParse?.();return JSON.parse(...args)},stringify:JSON.stringify},
     Date:class extends Date{static now(){return state.clock}},
     console:{warn:(...args)=>warnings.push(args),error:(...args)=>errors.push(args)},
     fetch:async(url,options)=>{
@@ -77,6 +78,46 @@ test('a later request loads updated programming instead of reusing a cached line
   const result=await (await h.live()).json();
   assert.equal(result.versions[0].items[0].videoId,'CCCCCCCCCCC');
   assert.equal(h.requests.length,2);
+});
+
+test('unchanged ETag revalidation reuses validated history with the current full-slot clock',async()=>{
+  const data=lineup(),cut=start+130000;
+  data.versions.push({startAt:new Date(cut).toISOString(),items:[program('CCCCCCCCCCC')]});
+  const h=setup([new Response(JSON.stringify(data),{headers:{ETag:'"first"'}}),new Response(null,{status:304})]);
+  assert.equal((await h.live()).status,200);h.state.clock=start+150000;
+  const result=await (await h.live()).json();
+  assert.equal(h.requests[1].options.headers['If-None-Match'],'"first"');
+  assert.deepEqual(result.versions,[data.versions[1]]);
+  assert.equal(result.serverNow,h.state.clock);
+});
+
+test('a changed validator replaces the memo before another 304 can reuse it',async()=>{
+  const changed=lineup();changed.versions[0].items[0]=program('CCCCCCCCCCC');
+  const h=setup([new Response(JSON.stringify(lineup()),{headers:{ETag:'"first"'}}),
+    new Response(JSON.stringify(changed),{headers:{ETag:'"second"'}}),new Response(null,{status:304})]);
+  await h.live();await h.live();const result=await (await h.live()).json();
+  assert.equal(h.requests[2].options.headers['If-None-Match'],'"second"');
+  assert.equal(result.versions[0].items[0].videoId,'CCCCCCCCCCC');
+});
+
+test('an unexplained 304 cannot invent a schedule without a validated local copy',async()=>{
+  const h=setup([new Response(null,{status:304}),ok()]);
+  assert.equal((await h.live()).status,200);assert.equal(h.requests.length,2);
+});
+
+test('identical fresh responses reuse parsing even when the source omits validators',async()=>{
+  let parses=0;const h=setup([ok(),ok()],{onParse:()=>parses++});
+  await h.live();h.state.clock++;
+  const result=await (await h.live()).json();
+  assert.equal(parses,1);assert.equal(h.requests.length,2);
+  assert.equal(result.serverNow,h.state.clock);
+});
+
+test('reusing parsed history still reads fresh D1 failures without changing the source memo',async()=>{
+  const failures=[],h=setup([ok(),ok()],{failures});await h.live();
+  failures.push({video_id:'AAAAAAAAAAA',confirmed_at:start+60000});
+  const result=await (await h.live()).json();
+  assert.equal(h.api.liveSlot(result.versions,h.state.clock).p.videoId,'BBBBBBBBBBB');
 });
 
 test('network and malformed JSON responses retry without inventing programming',async()=>{

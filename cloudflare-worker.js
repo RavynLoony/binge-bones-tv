@@ -163,6 +163,7 @@ const SCHEDULE_SNAPSHOT_MAX_AGE=90000;
 function validPublishedSchedule(schedule){
   return schedule?.schema===1&&Array.isArray(schedule.versions)&&schedule.versions.length>0;
 }
+let publishedScheduleMemo;
 // A transient upstream response must not strand viewers or lose a minute of
 // measured history. Try fresh reads first. A validated snapshot can bridge only
 // a brief outage, within the planner's three-minute publication window.
@@ -172,25 +173,36 @@ async function readPublishedSchedule(purpose,stamp){
     let status=0;
     try{
       const fetchedAt=Date.now();
+      const memo=publishedScheduleMemo;
+      const requestHeaders={'Cache-Control':'no-cache'};
+      if(memo?.etag)requestHeaders['If-None-Match']=memo.etag;
       const res=await fetch(SCHEDULE_URL+'?'+purpose+'='+stamp+'&attempt='+attempt,
-        {cf:{cacheTtl:0,cacheEverything:false},headers:{'Cache-Control':'no-cache'}});
+        {cf:{cacheTtl:0,cacheEverything:false},headers:requestHeaders});
       status=res.status;
-      if(!res.ok){
+      const revalidated=status===304&&memo;
+      if(!res.ok&&!revalidated){
         await res.body?.cancel();
         throw Error('Schedule HTTP '+status);
       }
-      // Keep the upstream bytes for recovery instead of serializing the growing
-      // historical catalog again on every request. The live clock below still
-      // resolves the full validated schedule and fresh D1 source failures.
-      const snapshotResponse=globalThis.caches?.default?res.clone():null;
-      const schedule=await res.json();
+      // Reuse parsing only after source revalidation or an identical fresh body.
+      // A changed response is always read and validated before replacing it.
+      const raw=revalidated?memo.raw:await res.text();
+      const unchanged=revalidated||memo&&raw===memo.raw;
+      const schedule=unchanged?memo.schedule:JSON.parse(raw);
       if(!validPublishedSchedule(schedule))throw Error('Invalid schedule');
+      if(!revalidated){
+        const etag=res.headers.get('ETag');
+        publishedScheduleMemo={etag,raw,schedule,snapshotAt:unchanged?memo.snapshotAt:0};
+      }
       // The cache is disposable and needs no new binding. Cache failures must
       // never turn an otherwise successful source read into a service error.
-      if(snapshotResponse){
-        try{await caches.default.put(SCHEDULE_SNAPSHOT_KEY,new Response(snapshotResponse.body,
+      const currentMemo=revalidated?memo:publishedScheduleMemo;
+      if(globalThis.caches?.default&&(!unchanged||fetchedAt-(memo.snapshotAt||0)>=10000)){
+        try{await caches.default.put(SCHEDULE_SNAPSHOT_KEY,new Response(raw,
           {headers:{'Content-Type':'application/json','Cache-Control':'max-age=90',
-            'X-Schedule-Fetched-At':String(fetchedAt)}}))}
+            'X-Schedule-Fetched-At':String(fetchedAt)}}));
+          if(currentMemo)currentMemo.snapshotAt=fetchedAt;
+        }
         catch(error){console.warn('schedule_snapshot_write_failed',{purpose,error:error.name})}
       }
       return schedule;

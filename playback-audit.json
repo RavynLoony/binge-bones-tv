@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T07:15:11.471Z",
+  "updatedAt": "2026-12-27T08:15:43.935Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -680,7 +680,7 @@
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
-      "checkedAt": "2026-12-27T07:13:35.047Z",
+      "checkedAt": "2026-12-27T08:14:48.938Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -693,11 +693,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.915Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "5t_Pi5WTvRo": {
       "title": "Io e mia sorella (1987)",
-      "checkedAt": "2026-12-27T07:13:35.060Z",
+      "checkedAt": "2026-12-27T08:14:48.956Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -710,7 +710,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.420Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "cUH2w9iic4c": {
       "title": "The Tale of Genji (1987)",
@@ -816,7 +816,7 @@
     },
     "PBZcuSrnHVc": {
       "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
-      "checkedAt": "2026-12-27T01:18:23.068Z",
+      "checkedAt": "2026-12-27T08:14:54.475Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -829,7 +829,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.979Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
@@ -850,7 +850,7 @@
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
-      "checkedAt": "2026-12-27T01:18:23.235Z",
+      "checkedAt": "2026-12-27T08:14:55.244Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -863,11 +863,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:31.932Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "rLK5SzSoPUQ": {
       "title": "Degrassi High: Little White Lies (1989) (S04E08)",
-      "checkedAt": "2026-12-27T01:18:24.240Z",
+      "checkedAt": "2026-12-27T08:14:55.274Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -880,11 +880,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:32.265Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "5Z2_mCmzjVE": {
       "title": "Lovushka dlya odinokogo muzhchiny (1990)",
-      "checkedAt": "2026-12-27T01:18:24.331Z",
+      "checkedAt": "2026-12-27T08:14:56.099Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -897,11 +897,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:32.858Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "QHeD-GsBoBk": {
       "title": "The Trials of Life: Continuing the Line (1990) (S01E12)",
-      "checkedAt": "2026-12-27T01:18:25.165Z",
+      "checkedAt": "2026-12-27T08:14:56.131Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -914,11 +914,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:33.186Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "iKDIxs7zQoc": {
       "title": "Saviour of the Soul (1991)",
-      "checkedAt": "2026-12-27T01:18:25.411Z",
+      "checkedAt": "2026-12-27T08:14:56.968Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -931,11 +931,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:33.795Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "-rwN_-yx7Jo": {
       "title": "Silk Stalkings: Hardcopy (1991) (S01E07)",
-      "checkedAt": "2026-12-27T01:18:26.598Z",
+      "checkedAt": "2026-12-27T08:14:57.781Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -948,11 +948,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.612Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Xj2IaCHiOOw": {
       "title": "Marcellino (1991)",
-      "checkedAt": "2026-12-27T01:18:26.132Z",
+      "checkedAt": "2026-12-27T08:14:57.043Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -965,11 +965,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.264Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "_bTRq-hEj0E": {
       "title": "The Moon Warriors (1992)",
-      "checkedAt": "2026-12-27T01:18:27.015Z",
+      "checkedAt": "2026-12-27T08:14:58.038Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -982,7 +982,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.668Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
@@ -1054,7 +1054,7 @@
     },
     "u5iG4PCQEk0": {
       "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
-      "checkedAt": "2026-12-26T19:19:38.998Z",
+      "checkedAt": "2026-12-27T08:14:54.404Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1067,7 +1067,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:38.175Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "O1r0ARstcSc": {
       "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
@@ -4500,7 +4500,7 @@
     },
     "_nMuykkWyN4": {
       "title": "7 vs. Wild: Die letzte Challenge (2021) (S01E14)",
-      "checkedAt": "2026-12-26T11:11:53.426Z",
+      "checkedAt": "2026-12-27T08:14:58.534Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4511,11 +4511,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:53.426Z",
+      "metadataRefreshes": 1
     },
     "Ykj-NjBwL7w": {
       "title": "Man with a Camera: Six Faces of Satan (1958) (S01E10)",
-      "checkedAt": "2026-12-26T11:11:54.209Z",
+      "checkedAt": "2026-12-27T08:14:58.990Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4526,11 +4528,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:54.209Z",
+      "metadataRefreshes": 1
     },
     "D17HTEhMh3s": {
       "title": "Ssora v Lukashakh (1959)",
-      "checkedAt": "2026-12-26T11:11:54.417Z",
+      "checkedAt": "2026-12-27T08:14:59.360Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4541,11 +4545,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:54.417Z",
+      "metadataRefreshes": 1
     },
     "EbfIhuC25Z4": {
       "title": "Peter Gunn: Sepi (S03E12) (1960)",
-      "checkedAt": "2026-12-26T12:18:50.317Z",
+      "checkedAt": "2026-12-27T08:14:59.893Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4556,11 +4562,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T12:18:50.317Z",
+      "metadataRefreshes": 1
     },
     "XaKT-q4NYQM": {
       "title": "La paz empieza nunca (1960)",
-      "checkedAt": "2026-12-26T12:18:50.328Z",
+      "checkedAt": "2026-12-27T08:15:00.168Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4571,11 +4579,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T12:18:50.328Z",
+      "metadataRefreshes": 1
     },
     "QLYmkrOmxy4": {
       "title": "Maigret: My Friend the Inspector (S01E08) (1960)",
-      "checkedAt": "2026-12-26T12:18:54.383Z",
+      "checkedAt": "2026-12-27T08:15:01.045Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4586,11 +4596,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T12:18:54.383Z",
+      "metadataRefreshes": 1
     },
     "YWMUWFofMJA": {
       "title": "Making the Wish: Disney's Newest Cruise Ship (2022)",
-      "checkedAt": "2026-12-26T12:18:54.331Z",
+      "checkedAt": "2026-12-27T08:15:00.894Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4601,7 +4613,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T12:18:54.331Z",
+      "metadataRefreshes": 1
     },
     "hHuyaEY5Mhw": {
       "title": "Alfred Hitchcock Presents: The Right Kind of Medicine (S07E11) (1961)",
@@ -4620,7 +4634,7 @@
     },
     "IUs_qvTveC4": {
       "title": "The Children's Hour (1961)",
-      "checkedAt": "2026-12-26T12:18:55.272Z",
+      "checkedAt": "2026-12-27T08:15:01.795Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4631,7 +4645,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T12:18:55.272Z",
+      "metadataRefreshes": 1
     },
     "1KOt4Zrwb5I": {
       "title": "The Dick Van Dyke Show: Sally Is a Girl (S01E13) (1961)",
@@ -5618,51 +5634,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T07:15:11.471Z",
+    "checkedAt": "2026-12-27T08:15:43.935Z",
     "uploads": [
-      "5t_Pi5WTvRo",
       "97EKruFytE0",
-      "A9UactPnzd4",
-      "q1XBom-gYVs",
-      "LRExaNVSUzc",
-      "zrW-h7S0VJU",
-      "jZbaNnoZPNA",
-      "o-it0Qt5MM8",
-      "aDdhSCnJEtA",
-      "kmo6lZcdkO0",
-      "2t1YsPF9M3U",
-      "oqW3_AZRSlw",
-      "Ak2U-DBRnzQ",
-      "7LF3RRbVm5g",
-      "kb02fXJfcMQ",
-      "gEL8aHfSk-4",
-      "vyJFz33l6BU",
-      "KBtrQ0GJSV0",
-      "ONy6Tzse5yU",
-      "1sCBEzxF_K4"
+      "5t_Pi5WTvRo",
+      "PBZcuSrnHVc",
+      "u5iG4PCQEk0",
+      "n43lPF8laTU",
+      "rLK5SzSoPUQ",
+      "QHeD-GsBoBk",
+      "5Z2_mCmzjVE",
+      "iKDIxs7zQoc",
+      "Xj2IaCHiOOw",
+      "-rwN_-yx7Jo",
+      "_bTRq-hEj0E",
+      "_nMuykkWyN4",
+      "Ykj-NjBwL7w",
+      "D17HTEhMh3s",
+      "EbfIhuC25Z4",
+      "XaKT-q4NYQM",
+      "YWMUWFofMJA",
+      "QLYmkrOmxy4",
+      "IUs_qvTveC4"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "5t_Pi5WTvRo",
       "97EKruFytE0",
-      "A9UactPnzd4",
-      "q1XBom-gYVs",
-      "LRExaNVSUzc",
-      "zrW-h7S0VJU",
-      "jZbaNnoZPNA",
-      "o-it0Qt5MM8",
-      "aDdhSCnJEtA",
-      "kmo6lZcdkO0",
-      "2t1YsPF9M3U",
-      "oqW3_AZRSlw",
-      "Ak2U-DBRnzQ",
-      "7LF3RRbVm5g",
-      "kb02fXJfcMQ",
-      "gEL8aHfSk-4",
-      "vyJFz33l6BU",
-      "KBtrQ0GJSV0",
-      "ONy6Tzse5yU",
-      "1sCBEzxF_K4"
+      "5t_Pi5WTvRo",
+      "PBZcuSrnHVc",
+      "u5iG4PCQEk0",
+      "n43lPF8laTU",
+      "rLK5SzSoPUQ",
+      "QHeD-GsBoBk",
+      "5Z2_mCmzjVE",
+      "iKDIxs7zQoc",
+      "Xj2IaCHiOOw",
+      "-rwN_-yx7Jo",
+      "_bTRq-hEj0E",
+      "_nMuykkWyN4",
+      "Ykj-NjBwL7w",
+      "D17HTEhMh3s",
+      "EbfIhuC25Z4",
+      "XaKT-q4NYQM",
+      "YWMUWFofMJA",
+      "QLYmkrOmxy4",
+      "IUs_qvTveC4"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

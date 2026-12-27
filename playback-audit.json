@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T00:17:38.571Z",
+  "updatedAt": "2026-12-27T01:19:07.741Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -612,7 +612,7 @@
     },
     "AUmtjuVznfM": {
       "title": "The Colbys: A House Divided (1985) (S01E06)",
-      "checkedAt": "2026-12-27T00:16:40.923Z",
+      "checkedAt": "2026-12-27T01:18:17.067Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -625,11 +625,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:44.908Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "Dkkk9mRPp5w": {
       "title": "Hyper Sapien: People from Another Star (1986)",
-      "checkedAt": "2026-12-26T23:15:19.704Z",
+      "checkedAt": "2026-12-27T01:18:17.053Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -642,7 +642,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.421Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
@@ -816,7 +816,7 @@
     },
     "PBZcuSrnHVc": {
       "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
-      "checkedAt": "2026-12-26T18:20:56.602Z",
+      "checkedAt": "2026-12-27T01:18:23.068Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -829,7 +829,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.979Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
@@ -850,7 +850,7 @@
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
-      "checkedAt": "2026-12-26T18:20:56.683Z",
+      "checkedAt": "2026-12-27T01:18:23.235Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -863,11 +863,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:31.932Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "rLK5SzSoPUQ": {
       "title": "Degrassi High: Little White Lies (1989) (S04E08)",
-      "checkedAt": "2026-12-26T18:20:57.660Z",
+      "checkedAt": "2026-12-27T01:18:24.240Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -880,11 +880,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:32.265Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "5Z2_mCmzjVE": {
       "title": "Lovushka dlya odinokogo muzhchiny (1990)",
-      "checkedAt": "2026-12-26T18:21:01.636Z",
+      "checkedAt": "2026-12-27T01:18:24.331Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -897,11 +897,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:32.858Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "QHeD-GsBoBk": {
       "title": "The Trials of Life: Continuing the Line (1990) (S01E12)",
-      "checkedAt": "2026-12-26T18:21:01.677Z",
+      "checkedAt": "2026-12-27T01:18:25.165Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -914,11 +914,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:33.186Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "iKDIxs7zQoc": {
       "title": "Saviour of the Soul (1991)",
-      "checkedAt": "2026-12-26T18:21:02.751Z",
+      "checkedAt": "2026-12-27T01:18:25.411Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -931,11 +931,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:33.795Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "-rwN_-yx7Jo": {
       "title": "Silk Stalkings: Hardcopy (1991) (S01E07)",
-      "checkedAt": "2026-12-26T18:21:03.784Z",
+      "checkedAt": "2026-12-27T01:18:26.598Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -948,11 +948,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.612Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Xj2IaCHiOOw": {
       "title": "Marcellino (1991)",
-      "checkedAt": "2026-12-26T18:21:02.793Z",
+      "checkedAt": "2026-12-27T01:18:26.132Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -965,11 +965,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.264Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "_bTRq-hEj0E": {
       "title": "The Moon Warriors (1992)",
-      "checkedAt": "2026-12-26T18:21:03.984Z",
+      "checkedAt": "2026-12-27T01:18:27.015Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -982,7 +982,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.668Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
@@ -2634,7 +2634,7 @@
     },
     "qkEpuOyaJvo": {
       "title": "Ruby Gentry (1952)",
-      "checkedAt": "2026-12-26T06:12:59.989Z",
+      "checkedAt": "2026-12-27T01:18:27.591Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2645,7 +2645,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:12:59.989Z",
+      "metadataRefreshes": 1
     },
     "eepGHKMdcLg": {
       "title": "The Worst Week of My Life: The Worst Christmas of My Life: Part 1 (2006) (S03E01)",
@@ -2666,7 +2668,7 @@
     },
     "jTScUYJeNDM": {
       "title": "Fröhliche Weihnachten (2007)",
-      "checkedAt": "2026-12-26T06:13:01.064Z",
+      "checkedAt": "2026-12-27T01:18:28.013Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2677,11 +2679,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:01.064Z",
+      "metadataRefreshes": 1
     },
     "w4cEG2Vl8iM": {
       "title": "Biography: The Monkees (2007) (S21E30)",
-      "checkedAt": "2026-12-26T06:13:01.111Z",
+      "checkedAt": "2026-12-27T01:18:28.523Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2692,11 +2696,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:01.111Z",
+      "metadataRefreshes": 1
     },
     "tqqhZ8Fsseg": {
       "title": "Masha and the Bear: Pilot (2007) (S01E00)",
-      "checkedAt": "2026-12-26T06:13:02.091Z",
+      "checkedAt": "2026-12-27T01:18:29.068Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2707,11 +2713,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:02.091Z",
+      "metadataRefreshes": 1
     },
     "lPArheJqTCI": {
       "title": "MonsterQuest: Gigantic Killer Fish (2007) (S01E08)",
-      "checkedAt": "2026-12-26T06:13:02.176Z",
+      "checkedAt": "2026-12-27T01:18:29.587Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2722,11 +2730,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:02.176Z",
+      "metadataRefreshes": 1
     },
     "8R3GDqqJWA0": {
       "title": "The Making of Dr. Horrible’s Sing-Along Blog (2008)",
-      "checkedAt": "2026-12-26T06:13:03.031Z",
+      "checkedAt": "2026-12-27T01:18:30.057Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2737,11 +2747,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:03.031Z",
+      "metadataRefreshes": 1
     },
     "MNNpjBtu1W0": {
       "title": "Il cosmo sul comò (2008)",
-      "checkedAt": "2026-12-26T06:13:03.154Z",
+      "checkedAt": "2026-12-27T01:18:30.653Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2752,11 +2764,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:03.154Z",
+      "metadataRefreshes": 1
     },
     "7x3-EAvFqog": {
       "title": "Abhiyum Naanum (2008)",
-      "checkedAt": "2026-12-26T06:13:04.025Z",
+      "checkedAt": "2026-12-27T01:18:31.047Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2767,11 +2781,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:04.025Z",
+      "metadataRefreshes": 1
     },
     "Zg6NFCE9xfs": {
       "title": "Neninthe (2008)",
-      "checkedAt": "2026-12-26T06:13:04.037Z",
+      "checkedAt": "2026-12-27T01:18:31.671Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2782,7 +2798,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T06:13:04.037Z",
+      "metadataRefreshes": 1
     },
     "CktrsNANqjs": {
       "title": "Sicak (2008)",
@@ -5408,51 +5426,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T00:17:38.571Z",
+    "checkedAt": "2026-12-27T01:19:07.741Z",
     "uploads": [
-      "SePQq1nFSm4",
       "AUmtjuVznfM",
-      "Z7BnmjE8y70",
-      "Ivq1iiJx0XU",
-      "hxtS6dxFOKQ",
-      "wGv2BF7UGkE",
-      "NMEL1C-FuUE",
-      "g-_xOD-bxSQ",
-      "BgcU8wj9E30",
-      "1ovcyF_ynJs",
-      "g8TufQ0WWrU",
-      "iPsKkHcCTA4",
-      "ZF0uFIrWZLM",
-      "TUSNzqqLFT0",
-      "zGtmOsMv_2o",
-      "elVF7oG0pQs",
-      "kIN8qlIzIQk",
-      "ufMf7XgcR80",
-      "Prd4TDBjgCc",
-      "eepGHKMdcLg"
+      "Dkkk9mRPp5w",
+      "PBZcuSrnHVc",
+      "n43lPF8laTU",
+      "rLK5SzSoPUQ",
+      "5Z2_mCmzjVE",
+      "QHeD-GsBoBk",
+      "iKDIxs7zQoc",
+      "Xj2IaCHiOOw",
+      "-rwN_-yx7Jo",
+      "_bTRq-hEj0E",
+      "qkEpuOyaJvo",
+      "jTScUYJeNDM",
+      "w4cEG2Vl8iM",
+      "tqqhZ8Fsseg",
+      "lPArheJqTCI",
+      "8R3GDqqJWA0",
+      "MNNpjBtu1W0",
+      "7x3-EAvFqog",
+      "Zg6NFCE9xfs"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "SePQq1nFSm4",
       "AUmtjuVznfM",
-      "Z7BnmjE8y70",
-      "Ivq1iiJx0XU",
-      "hxtS6dxFOKQ",
-      "wGv2BF7UGkE",
-      "NMEL1C-FuUE",
-      "g-_xOD-bxSQ",
-      "BgcU8wj9E30",
-      "1ovcyF_ynJs",
-      "g8TufQ0WWrU",
-      "iPsKkHcCTA4",
-      "ZF0uFIrWZLM",
-      "TUSNzqqLFT0",
-      "zGtmOsMv_2o",
-      "elVF7oG0pQs",
-      "kIN8qlIzIQk",
-      "ufMf7XgcR80",
-      "Prd4TDBjgCc",
-      "eepGHKMdcLg"
+      "Dkkk9mRPp5w",
+      "PBZcuSrnHVc",
+      "n43lPF8laTU",
+      "rLK5SzSoPUQ",
+      "5Z2_mCmzjVE",
+      "QHeD-GsBoBk",
+      "iKDIxs7zQoc",
+      "Xj2IaCHiOOw",
+      "-rwN_-yx7Jo",
+      "_bTRq-hEj0E",
+      "qkEpuOyaJvo",
+      "jTScUYJeNDM",
+      "w4cEG2Vl8iM",
+      "tqqhZ8Fsseg",
+      "lPArheJqTCI",
+      "8R3GDqqJWA0",
+      "MNNpjBtu1W0",
+      "7x3-EAvFqog",
+      "Zg6NFCE9xfs"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

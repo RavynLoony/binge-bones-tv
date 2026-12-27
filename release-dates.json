@@ -3632,5 +3632,15 @@
     "date": "1948-12-29",
     "source": "https://catalog.afi.com/Film/25915-THE-FAR-FRONTIER",
     "checkedAt": "2026-12-27T17:54:30.000Z"
+  },
+  {
+    "id": 371,
+    "title": "The Lone Ranger: Cannonball McKay (1949) (S01E16)",
+    "videoIds": [
+      "h0QdYygqdaU"
+    ],
+    "date": "1949-12-29",
+    "source": "https://www.classic-tv.com/watch/the-lone-ranger/s1-e16-cannonball-mckay",
+    "checkedAt": "2026-12-27T18:04:10.000Z"
   }
 ]

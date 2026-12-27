@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T06:13:10.974Z",
+  "updatedAt": "2026-12-27T07:15:11.471Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -680,7 +680,7 @@
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
-      "checkedAt": "2026-12-27T06:12:07.093Z",
+      "checkedAt": "2026-12-27T07:13:35.047Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -693,11 +693,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.915Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "5t_Pi5WTvRo": {
       "title": "Io e mia sorella (1987)",
-      "checkedAt": "2026-12-27T06:12:10.811Z",
+      "checkedAt": "2026-12-27T07:13:35.060Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -710,7 +710,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.420Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "cUH2w9iic4c": {
       "title": "The Tale of Genji (1987)",
@@ -4194,7 +4194,7 @@
     },
     "A9UactPnzd4": {
       "title": "Magoo's Private War (1957)",
-      "checkedAt": "2026-12-26T10:17:46.271Z",
+      "checkedAt": "2026-12-27T07:13:38.060Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4205,11 +4205,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:46.271Z",
+      "metadataRefreshes": 1
     },
     "LRExaNVSUzc": {
       "title": "Christine (1958)",
-      "checkedAt": "2026-12-26T11:11:43.723Z",
+      "checkedAt": "2026-12-27T07:13:38.886Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4220,11 +4222,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:43.723Z",
+      "metadataRefreshes": 1
     },
     "q1XBom-gYVs": {
       "title": "Immer wenn der Tag beginnt (1957)",
-      "checkedAt": "2026-12-26T11:11:43.713Z",
+      "checkedAt": "2026-12-27T07:13:38.273Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4235,11 +4239,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:43.713Z",
+      "metadataRefreshes": 1
     },
     "zrW-h7S0VJU": {
       "title": "A Date by Christmas Eve (2019)",
-      "checkedAt": "2026-12-26T11:11:46.717Z",
+      "checkedAt": "2026-12-27T07:13:39.089Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4250,11 +4256,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:46.717Z",
+      "metadataRefreshes": 1
     },
     "jZbaNnoZPNA": {
       "title": "Vater, Mutter und neun Kinder (1958)",
-      "checkedAt": "2026-12-26T11:11:46.848Z",
+      "checkedAt": "2026-12-27T07:13:39.677Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4265,11 +4273,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:46.848Z",
+      "metadataRefreshes": 1
     },
     "o-it0Qt5MM8": {
       "title": "Amore e guai... (1958)",
-      "checkedAt": "2026-12-26T11:11:47.669Z",
+      "checkedAt": "2026-12-27T07:13:39.948Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4280,11 +4290,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:47.669Z",
+      "metadataRefreshes": 1
     },
     "aDdhSCnJEtA": {
       "title": "77 Sunset Strip (1959) (S01E11)",
-      "checkedAt": "2026-12-26T11:11:47.764Z",
+      "checkedAt": "2026-12-27T07:13:40.578Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4295,11 +4307,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:47.764Z",
+      "metadataRefreshes": 1
     },
     "kmo6lZcdkO0": {
       "title": "Patriot Act with Hasan Minhaj: How America Is Causing Global Obesity (2019) (S05E07)",
-      "checkedAt": "2026-12-26T11:11:48.526Z",
+      "checkedAt": "2026-12-27T07:13:40.773Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4310,11 +4324,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:48.526Z",
+      "metadataRefreshes": 1
     },
     "2t1YsPF9M3U": {
       "title": "A Sina do Aventureiro (1958)",
-      "checkedAt": "2026-12-26T11:11:48.663Z",
+      "checkedAt": "2026-12-27T07:13:41.405Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4325,11 +4341,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:48.663Z",
+      "metadataRefreshes": 1
     },
     "oqW3_AZRSlw": {
       "title": "The Goes Wrong Show: The Nativity (2020) (S02E00)",
-      "checkedAt": "2026-12-26T11:11:49.532Z",
+      "checkedAt": "2026-12-27T07:13:41.569Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4340,11 +4358,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:49.532Z",
+      "metadataRefreshes": 1
     },
     "7LF3RRbVm5g": {
       "title": "IMDb Originals: In Memoriam 2020 (2020) (S03E123)",
-      "checkedAt": "2026-12-26T11:11:49.791Z",
+      "checkedAt": "2026-12-27T07:13:42.386Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4355,11 +4375,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:49.791Z",
+      "metadataRefreshes": 1
     },
     "Ak2U-DBRnzQ": {
       "title": "Loves Spell (2020)",
-      "checkedAt": "2026-12-26T11:11:50.351Z",
+      "checkedAt": "2026-12-27T07:13:42.418Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4370,11 +4392,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:50.351Z",
+      "metadataRefreshes": 1
     },
     "kb02fXJfcMQ": {
       "title": "Being Bridget Jones (2020)",
-      "checkedAt": "2026-12-26T11:11:50.694Z",
+      "checkedAt": "2026-12-27T07:13:43.281Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4385,11 +4409,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:50.694Z",
+      "metadataRefreshes": 1
     },
     "gEL8aHfSk-4": {
       "title": "Vader: A Star Wars Theory Fan Series: The Amethyst Blade (2020) (S01E02)",
-      "checkedAt": "2026-12-26T11:11:51.223Z",
+      "checkedAt": "2026-12-27T07:13:43.364Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4400,11 +4426,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:51.223Z",
+      "metadataRefreshes": 1
     },
     "vyJFz33l6BU": {
       "title": "Bình Ngô Đại Chiến (2020)",
-      "checkedAt": "2026-12-26T11:11:51.620Z",
+      "checkedAt": "2026-12-27T07:13:44.237Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4415,11 +4443,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:51.620Z",
+      "metadataRefreshes": 1
     },
     "KBtrQ0GJSV0": {
       "title": "Gilly and Keeves: Uncle Daycare (2020) (S01E02)",
-      "checkedAt": "2026-12-26T11:11:52.289Z",
+      "checkedAt": "2026-12-27T07:13:44.508Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4430,11 +4460,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:52.289Z",
+      "metadataRefreshes": 1
     },
     "ONy6Tzse5yU": {
       "title": "IMDbrief: The Future of Star Wars (2020) (S03E10)",
-      "checkedAt": "2026-12-26T11:11:52.481Z",
+      "checkedAt": "2026-12-27T07:13:45.191Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4445,11 +4477,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:52.481Z",
+      "metadataRefreshes": 1
     },
     "1sCBEzxF_K4": {
       "title": "A Smiling Woman Christmas (2021)",
-      "checkedAt": "2026-12-26T11:11:53.166Z",
+      "checkedAt": "2026-12-27T07:13:45.263Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4460,7 +4494,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T11:11:53.166Z",
+      "metadataRefreshes": 1
     },
     "_nMuykkWyN4": {
       "title": "7 vs. Wild: Die letzte Challenge (2021) (S01E14)",
@@ -5582,51 +5618,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T06:13:10.974Z",
+    "checkedAt": "2026-12-27T07:15:11.471Z",
     "uploads": [
-      "97EKruFytE0",
-      "Dsl42sS_V2w",
       "5t_Pi5WTvRo",
-      "TDmgFmj1vYk",
-      "cUH2w9iic4c",
-      "ZJj_7C5NiNI",
-      "gG9lN3DQjdU",
-      "4H8FOkQSfJs",
-      "XFFjWlYGT6Q",
-      "C35_-tl98k8",
-      "wQXSewopUd4",
-      "4Pf_6cytBEo",
-      "m8ORPpHyPCM",
-      "cB7WQkTcDwc",
-      "h6J7nBTTzrs",
-      "4EWEfQegP5w",
-      "By6ImJQjo3Q",
-      "mCOjyXiXX6M",
-      "pPDTDP1CJDA",
-      "nbaOJ9fc7zQ"
+      "97EKruFytE0",
+      "A9UactPnzd4",
+      "q1XBom-gYVs",
+      "LRExaNVSUzc",
+      "zrW-h7S0VJU",
+      "jZbaNnoZPNA",
+      "o-it0Qt5MM8",
+      "aDdhSCnJEtA",
+      "kmo6lZcdkO0",
+      "2t1YsPF9M3U",
+      "oqW3_AZRSlw",
+      "Ak2U-DBRnzQ",
+      "7LF3RRbVm5g",
+      "kb02fXJfcMQ",
+      "gEL8aHfSk-4",
+      "vyJFz33l6BU",
+      "KBtrQ0GJSV0",
+      "ONy6Tzse5yU",
+      "1sCBEzxF_K4"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "97EKruFytE0",
-      "Dsl42sS_V2w",
       "5t_Pi5WTvRo",
-      "TDmgFmj1vYk",
-      "cUH2w9iic4c",
-      "ZJj_7C5NiNI",
-      "gG9lN3DQjdU",
-      "4H8FOkQSfJs",
-      "XFFjWlYGT6Q",
-      "C35_-tl98k8",
-      "wQXSewopUd4",
-      "4Pf_6cytBEo",
-      "m8ORPpHyPCM",
-      "cB7WQkTcDwc",
-      "h6J7nBTTzrs",
-      "4EWEfQegP5w",
-      "By6ImJQjo3Q",
-      "mCOjyXiXX6M",
-      "pPDTDP1CJDA",
-      "nbaOJ9fc7zQ"
+      "97EKruFytE0",
+      "A9UactPnzd4",
+      "q1XBom-gYVs",
+      "LRExaNVSUzc",
+      "zrW-h7S0VJU",
+      "jZbaNnoZPNA",
+      "o-it0Qt5MM8",
+      "aDdhSCnJEtA",
+      "kmo6lZcdkO0",
+      "2t1YsPF9M3U",
+      "oqW3_AZRSlw",
+      "Ak2U-DBRnzQ",
+      "7LF3RRbVm5g",
+      "kb02fXJfcMQ",
+      "gEL8aHfSk-4",
+      "vyJFz33l6BU",
+      "KBtrQ0GJSV0",
+      "ONy6Tzse5yU",
+      "1sCBEzxF_K4"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

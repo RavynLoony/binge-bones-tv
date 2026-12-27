@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T02:14:30.111Z",
+  "updatedAt": "2026-12-27T03:18:49.026Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -646,7 +646,7 @@
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
-      "checkedAt": "2026-12-27T02:13:29.883Z",
+      "checkedAt": "2026-12-27T03:17:53.941Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -659,11 +659,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.917Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "Dsl42sS_V2w": {
       "title": "Inspector Chocolate (1986)",
-      "checkedAt": "2026-12-26T23:15:20.648Z",
+      "checkedAt": "2026-12-27T03:17:53.929Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -676,7 +676,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.428Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
@@ -986,7 +986,7 @@
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
-      "checkedAt": "2026-12-26T18:21:04.841Z",
+      "checkedAt": "2026-12-27T03:18:01.170Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -999,7 +999,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.903Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
@@ -3174,7 +3174,7 @@
     },
     "0uW9qG_sXXE": {
       "title": "Shaun the Sheep: You Missed a Bit (2012) (S03E04)",
-      "checkedAt": "2026-12-26T07:16:25.758Z",
+      "checkedAt": "2026-12-27T03:18:01.316Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3185,11 +3185,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:25.758Z",
+      "metadataRefreshes": 1
     },
     "kFh6c_CwdBg": {
       "title": "Half in the Bag: The Hobbit: An Unexpected Journey (2012) (S02E23)",
-      "checkedAt": "2026-12-26T08:17:19.878Z",
+      "checkedAt": "2026-12-27T03:18:02.147Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3200,11 +3202,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:19.878Z",
+      "metadataRefreshes": 1
     },
     "OFNGlXuk-9Q": {
       "title": "Ozu: Passageways (2012)",
-      "checkedAt": "2026-12-26T08:17:19.870Z",
+      "checkedAt": "2026-12-27T03:18:01.988Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3215,11 +3219,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:19.870Z",
+      "metadataRefreshes": 1
     },
     "lf1WQLy5J0A": {
       "title": "Ninjago: The Art of the Silent Fist (2014) (S03E02)",
-      "checkedAt": "2026-12-26T08:17:24.269Z",
+      "checkedAt": "2026-12-27T03:18:03.098Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3230,11 +3236,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:24.269Z",
+      "metadataRefreshes": 1
     },
     "hpVV2X2fI8k": {
       "title": "Endrendrum Punnagai (2013)",
-      "checkedAt": "2026-12-26T08:17:24.241Z",
+      "checkedAt": "2026-12-27T03:18:02.988Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3245,11 +3253,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:24.241Z",
+      "metadataRefreshes": 1
     },
     "-FCOjeHru6s": {
       "title": "The Great Train Robbery: A Copper’s Tale (2013) (S01E02)",
-      "checkedAt": "2026-12-26T08:17:25.143Z",
+      "checkedAt": "2026-12-27T03:18:03.795Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3260,11 +3270,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:25.143Z",
+      "metadataRefreshes": 1
     },
     "OwGDVMptn8k": {
       "title": "The Angry Video Game Nerd: Wish List: Part 2 (2013) (S07E11)",
-      "checkedAt": "2026-12-26T08:17:25.161Z",
+      "checkedAt": "2026-12-27T03:18:04.006Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3275,11 +3287,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:25.161Z",
+      "metadataRefreshes": 1
     },
     "GNolxn9CjBQ": {
       "title": "Die goldene Gans (2013)",
-      "checkedAt": "2026-12-26T08:17:26.153Z",
+      "checkedAt": "2026-12-27T03:18:04.867Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3290,11 +3304,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:26.153Z",
+      "metadataRefreshes": 1
     },
     "cP6VqB4klpQ": {
       "title": "Epic Rap Battles of History: Donald Trump vs. Ebenezer Scrooge (2013) (S03E06)",
-      "checkedAt": "2026-12-26T08:17:26.115Z",
+      "checkedAt": "2026-12-27T03:18:04.687Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3305,11 +3321,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:26.115Z",
+      "metadataRefreshes": 1
     },
     "nXuqqy2ZWdE": {
       "title": "Cyril and Methodius: The Apostles of the Slavs (2013)",
-      "checkedAt": "2026-12-26T08:17:27.058Z",
+      "checkedAt": "2026-12-27T03:18:05.751Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3320,11 +3338,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:27.058Z",
+      "metadataRefreshes": 1
     },
     "DRAlK2TaTLk": {
       "title": "BoJack Horseman Christmas Special: Sabrina's Christmas Wish (2014)",
-      "checkedAt": "2026-12-26T08:17:27.231Z",
+      "checkedAt": "2026-12-27T03:18:05.773Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3335,11 +3355,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:27.231Z",
+      "metadataRefreshes": 1
     },
     "FV8pas46V64": {
       "title": "Byomkesh Phire Elo (2014)",
-      "checkedAt": "2026-12-26T08:17:28.066Z",
+      "checkedAt": "2026-12-27T03:18:06.671Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3350,11 +3372,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:28.066Z",
+      "metadataRefreshes": 1
     },
     "sBmlLKzMA_s": {
       "title": "Dji. Death Sails (2014)",
-      "checkedAt": "2026-12-26T08:17:28.087Z",
+      "checkedAt": "2026-12-27T03:18:06.683Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3365,11 +3389,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:28.087Z",
+      "metadataRefreshes": 1
     },
     "fr5A3UTD2h4": {
       "title": "How the 'Dook Stole Christmas (2014)",
-      "checkedAt": "2026-12-26T08:17:28.986Z",
+      "checkedAt": "2026-12-27T03:18:07.539Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3380,11 +3406,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:28.986Z",
+      "metadataRefreshes": 1
     },
     "m3Qhrs_Uh1c": {
       "title": "The Angry Video Game Nerd: Porky’s (2014) (S08E13)",
-      "checkedAt": "2026-12-26T08:17:29.003Z",
+      "checkedAt": "2026-12-27T03:18:07.571Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3395,11 +3423,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:29.003Z",
+      "metadataRefreshes": 1
     },
     "qJqgvLPTol0": {
       "title": "Not Going Out: Lucy (2014) (S07E09)",
-      "checkedAt": "2026-12-26T08:17:29.985Z",
+      "checkedAt": "2026-12-27T03:18:08.367Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3410,11 +3440,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:29.985Z",
+      "metadataRefreshes": 1
     },
     "qk7DT43hwFw": {
       "title": "Nicki Minaj: The Pinkprint Movie (2014)",
-      "checkedAt": "2026-12-26T08:17:30.080Z",
+      "checkedAt": "2026-12-27T03:18:08.615Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3425,7 +3457,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:30.080Z",
+      "metadataRefreshes": 1
     },
     "Rt6ETe753is": {
       "title": "Shaun the Sheep: Fruit and Nuts (2014) (S04E30)",
@@ -5462,51 +5496,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T02:14:30.111Z",
+    "checkedAt": "2026-12-27T03:18:49.026Z",
     "uploads": [
+      "Dsl42sS_V2w",
       "eNfTUctQYOI",
-      "Dkkk9mRPp5w",
-      "Bct0SrG0dKE",
-      "CktrsNANqjs",
-      "nmjO1p9Oxrk",
-      "3UaH6Jq7qKg",
-      "-UCOfo2n3y8",
-      "ZMKHbUnu7VI",
-      "-D5zgiD99d0",
-      "I7rOwj4BJS0",
-      "yVbKH_RnvCo",
-      "n_edsw_uKQE",
-      "nS3um-L-3WM",
-      "lQlIhraqL7o",
-      "SZyoW8rUcN4",
-      "IBw8Jz7IwUY",
-      "xQtXsp4tIbw",
-      "0T4YDHw0-VQ",
-      "ZB8LdjHuwEo",
-      "Rq7sUPikhdw"
+      "Z4xKgFUAwu8",
+      "0uW9qG_sXXE",
+      "OFNGlXuk-9Q",
+      "kFh6c_CwdBg",
+      "hpVV2X2fI8k",
+      "lf1WQLy5J0A",
+      "-FCOjeHru6s",
+      "OwGDVMptn8k",
+      "GNolxn9CjBQ",
+      "cP6VqB4klpQ",
+      "nXuqqy2ZWdE",
+      "DRAlK2TaTLk",
+      "FV8pas46V64",
+      "sBmlLKzMA_s",
+      "fr5A3UTD2h4",
+      "m3Qhrs_Uh1c",
+      "qJqgvLPTol0",
+      "qk7DT43hwFw"
     ],
     "newUploads": [],
     "refreshedUploads": [
+      "Dsl42sS_V2w",
       "eNfTUctQYOI",
-      "Dkkk9mRPp5w",
-      "Bct0SrG0dKE",
-      "CktrsNANqjs",
-      "nmjO1p9Oxrk",
-      "3UaH6Jq7qKg",
-      "-UCOfo2n3y8",
-      "ZMKHbUnu7VI",
-      "-D5zgiD99d0",
-      "I7rOwj4BJS0",
-      "yVbKH_RnvCo",
-      "n_edsw_uKQE",
-      "nS3um-L-3WM",
-      "lQlIhraqL7o",
-      "SZyoW8rUcN4",
-      "IBw8Jz7IwUY",
-      "xQtXsp4tIbw",
-      "0T4YDHw0-VQ",
-      "ZB8LdjHuwEo",
-      "Rq7sUPikhdw"
+      "Z4xKgFUAwu8",
+      "0uW9qG_sXXE",
+      "OFNGlXuk-9Q",
+      "kFh6c_CwdBg",
+      "hpVV2X2fI8k",
+      "lf1WQLy5J0A",
+      "-FCOjeHru6s",
+      "OwGDVMptn8k",
+      "GNolxn9CjBQ",
+      "cP6VqB4klpQ",
+      "nXuqqy2ZWdE",
+      "DRAlK2TaTLk",
+      "FV8pas46V64",
+      "sBmlLKzMA_s",
+      "fr5A3UTD2h4",
+      "m3Qhrs_Uh1c",
+      "qJqgvLPTol0",
+      "qk7DT43hwFw"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

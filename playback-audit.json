@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T22:20:22.320Z",
-  "activeUploadsAtCheck": 329,
+  "updatedAt": "2026-12-27T23:30:24.773Z",
+  "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
   "exclusions": {
@@ -19,12 +19,12 @@
     }
   },
   "coverage": {
-    "attemptedUploads": 335,
-    "activeUploadsAttempted": 329,
-    "metadataAllowed": 311,
+    "attemptedUploads": 339,
+    "activeUploadsAttempted": 333,
+    "metadataAllowed": 315,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
-    "unverified": 331,
+    "unverified": 335,
     "remainingUploads": 0
   },
   "nextRun": "Read this ledger and current GitHub schedule first. Initial metadata coverage is complete, but picture playback is unverified. Continue hourly batches up to 20: prioritize new untested uploads, then current/next-24-hour uploads with stale metadata, then remaining active uploads by oldest checkedAt, including inconclusive checks. Preserve retired-upload evidence and never restore excluded or retired programming. Refresh availability before near-term airing where needed. Continue seeking changing visible-frame evidence without paid browser runs at scale. Recalculate coverage from the latest programmed lineup.",
@@ -1016,7 +1016,7 @@
     },
     "-rwN_-yx7Jo": {
       "title": "Silk Stalkings: Hardcopy (1991) (S01E07)",
-      "checkedAt": "2026-12-27T22:19:01.528Z",
+      "checkedAt": "2026-12-27T23:22:46.415Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1029,7 +1029,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.612Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T14:17:59.754Z",
         "status": "allowed",
@@ -1046,7 +1046,7 @@
     },
     "Xj2IaCHiOOw": {
       "title": "Marcellino (1991)",
-      "checkedAt": "2026-12-27T22:19:01.521Z",
+      "checkedAt": "2026-12-27T23:22:46.408Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1059,7 +1059,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.264Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T20:15:43.514Z",
         "status": "allowed",
@@ -1108,7 +1108,7 @@
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
-      "checkedAt": "2026-12-27T16:21:15.914Z",
+      "checkedAt": "2026-12-27T23:22:50.513Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1121,7 +1121,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.903Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
@@ -1142,7 +1142,7 @@
     },
     "qkm4JYSzE70": {
       "title": "Highlander: See No Evil (1992) (S01E11)",
-      "checkedAt": "2026-12-27T16:21:16.738Z",
+      "checkedAt": "2026-12-27T23:22:51.096Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1155,7 +1155,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.521Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
@@ -1200,7 +1200,7 @@
     },
     "O1r0ARstcSc": {
       "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
-      "checkedAt": "2026-12-27T16:21:15.899Z",
+      "checkedAt": "2026-12-27T23:22:50.183Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1213,7 +1213,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:39.023Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
@@ -3299,7 +3299,7 @@
     },
     "SZyoW8rUcN4": {
       "title": "Beyblade: Metal Fusion: The Wicked Peacock: Befall (2010) (S02E38)",
-      "checkedAt": "2026-12-27T02:13:39.419Z",
+      "checkedAt": "2026-12-27T23:22:51.693Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3312,11 +3312,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:22.815Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "IBw8Jz7IwUY": {
       "title": "Drunk History: Drunk History Christmas (2011) (S02E03)",
-      "checkedAt": "2026-12-27T02:13:39.776Z",
+      "checkedAt": "2026-12-27T23:22:52.163Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3329,11 +3329,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:23.598Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "xQtXsp4tIbw": {
       "title": "Karen O & Trent Reznor & Atticus Ross: Immigrant Song (2011)",
-      "checkedAt": "2026-12-27T02:13:40.156Z",
+      "checkedAt": "2026-12-27T23:22:52.841Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3346,11 +3346,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:23.765Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "0T4YDHw0-VQ": {
       "title": "The Bleak Old Shop of Stuff: Christmas Special (2011) (S01E00)",
-      "checkedAt": "2026-12-27T02:13:40.546Z",
+      "checkedAt": "2026-12-27T23:22:53.297Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3363,11 +3363,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:24.493Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ZB8LdjHuwEo": {
       "title": "Pawn Stars: $=MC2 (2011) (S05E07)",
-      "checkedAt": "2026-12-27T02:13:40.929Z",
+      "checkedAt": "2026-12-27T23:22:54.081Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3380,11 +3380,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:24.799Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Rq7sUPikhdw": {
       "title": "Pawn Stars: Pony Up (2011) (S05E08)",
-      "checkedAt": "2026-12-27T02:13:41.529Z",
+      "checkedAt": "2026-12-27T23:22:54.268Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3397,11 +3397,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:25.631Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "0uW9qG_sXXE": {
       "title": "Shaun the Sheep: You Missed a Bit (2012) (S03E04)",
-      "checkedAt": "2026-12-27T03:18:01.316Z",
+      "checkedAt": "2026-12-27T23:22:55.248Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3414,11 +3414,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:25.758Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "kFh6c_CwdBg": {
       "title": "Half in the Bag: The Hobbit: An Unexpected Journey (2012) (S02E23)",
-      "checkedAt": "2026-12-27T03:18:02.147Z",
+      "checkedAt": "2026-12-27T23:22:56.401Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3431,11 +3431,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:19.878Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "OFNGlXuk-9Q": {
       "title": "Ozu: Passageways (2012)",
-      "checkedAt": "2026-12-27T03:18:01.988Z",
+      "checkedAt": "2026-12-27T23:22:55.347Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3448,11 +3448,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:19.870Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "lf1WQLy5J0A": {
       "title": "Ninjago: The Art of the Silent Fist (2014) (S03E02)",
-      "checkedAt": "2026-12-27T03:18:03.098Z",
+      "checkedAt": "2026-12-27T23:22:57.614Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3465,11 +3465,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:24.269Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "hpVV2X2fI8k": {
       "title": "Endrendrum Punnagai (2013)",
-      "checkedAt": "2026-12-27T03:18:02.988Z",
+      "checkedAt": "2026-12-27T23:22:56.533Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3482,11 +3482,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:24.241Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "-FCOjeHru6s": {
       "title": "The Great Train Robbery: A Copper’s Tale (2013) (S01E02)",
-      "checkedAt": "2026-12-27T03:18:03.795Z",
+      "checkedAt": "2026-12-27T23:22:57.985Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3499,11 +3499,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:25.143Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "OwGDVMptn8k": {
       "title": "The Angry Video Game Nerd: Wish List: Part 2 (2013) (S07E11)",
-      "checkedAt": "2026-12-27T03:18:04.006Z",
+      "checkedAt": "2026-12-27T23:22:58.661Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3516,11 +3516,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:25.161Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "GNolxn9CjBQ": {
       "title": "Die goldene Gans (2013)",
-      "checkedAt": "2026-12-27T03:18:04.867Z",
+      "checkedAt": "2026-12-27T23:22:59.703Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3533,11 +3533,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:26.153Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "cP6VqB4klpQ": {
       "title": "Epic Rap Battles of History: Donald Trump vs. Ebenezer Scrooge (2013) (S03E06)",
-      "checkedAt": "2026-12-27T03:18:04.687Z",
+      "checkedAt": "2026-12-27T23:22:59.219Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3550,7 +3550,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:26.115Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "nXuqqy2ZWdE": {
       "title": "Cyril and Methodius: The Apostles of the Slavs (2013)",
@@ -6091,63 +6091,176 @@
       },
       "firstCheckedAt": "2026-12-27T19:19:56.585Z",
       "metadataRefreshes": 0
+    },
+    "V9YI4oNxcQE": {
+      "title": "Bonanza (1959) S1E15: The Last Hunt",
+      "checkedAt": "2026-12-27T23:23:16.548Z",
+      "firstCheckedAt": "2026-12-27T23:23:16.548Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/V9YI4oNxcQE",
+        "watchUrl": "https://www.youtube.com/watch?v=V9YI4oNxcQE"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
+      },
+      "metadataRefreshes": 0,
+      "intake": {
+        "status": "programmed",
+        "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
+        "requestCommit": "42f15409140f130a473a3ee64c050431ab1b51e8",
+        "workflowRun": 52181766395,
+        "runnerResult": "Initial GitHub-runner check was inconclusive: No matching watch-page video metadata. Fresh local checks and prepareProgramming passed without weakening validation.",
+        "releaseCheckedAt": "2026-12-27T23:26:27.335Z",
+        "workId": 373
+      }
+    },
+    "NLbe1aniYV0": {
+      "title": "One Step Beyond (1959) S2E15: The Hand",
+      "checkedAt": "2026-12-27T23:23:19.961Z",
+      "firstCheckedAt": "2026-12-27T23:23:19.961Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/NLbe1aniYV0",
+        "watchUrl": "https://www.youtube.com/watch?v=NLbe1aniYV0"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
+      },
+      "metadataRefreshes": 0,
+      "intake": {
+        "status": "programmed",
+        "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
+        "requestCommit": "12b7f0c818e16d46e190713a8749eb65f017c41a",
+        "workflowRun": 52182068406,
+        "runnerResult": "Initial GitHub-runner check was inconclusive: No matching watch-page video metadata. Fresh local checks and prepareProgramming passed without weakening validation.",
+        "releaseCheckedAt": "2026-12-27T23:26:27.335Z",
+        "workId": 374
+      }
+    },
+    "sRogwoV6Gzg": {
+      "title": "The Rifleman (1959) S2E14: The Surveyors",
+      "checkedAt": "2026-12-27T23:23:20.948Z",
+      "firstCheckedAt": "2026-12-27T23:23:20.948Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/sRogwoV6Gzg",
+        "watchUrl": "https://www.youtube.com/watch?v=sRogwoV6Gzg"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
+      },
+      "metadataRefreshes": 0,
+      "intake": {
+        "status": "programmed",
+        "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
+        "requestCommit": "0377e9c7c6937e594c6b3d56b4667ed33eb09f4e",
+        "workflowRun": 52186332221,
+        "runnerResult": "Initial GitHub-runner check was inconclusive: No matching watch-page video metadata. Fresh local checks and prepareProgramming passed without weakening validation.",
+        "releaseCheckedAt": "2026-12-27T23:26:27.335Z",
+        "workId": 375
+      }
+    },
+    "F1a5nGy6XM4": {
+      "title": "The Life and Legend of Wyatt Earp (1959) S5E18: Wells Fargo Calling Marshal Earp",
+      "checkedAt": "2026-12-27T23:23:22.026Z",
+      "firstCheckedAt": "2026-12-27T23:23:22.026Z",
+      "status": "unverified",
+      "availability": {
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/F1a5nGy6XM4",
+        "watchUrl": "https://www.youtube.com/watch?v=F1a5nGy6XM4"
+      },
+      "visual": {
+        "status": "unverified",
+        "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
+      },
+      "metadataRefreshes": 0,
+      "intake": {
+        "status": "programmed",
+        "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
+        "requestCommit": "89cffd8293642f26ff43b9c4dc13eece12f5fd49",
+        "workflowRun": 52186541387,
+        "runnerResult": "Initial GitHub-runner check was inconclusive: No matching watch-page video metadata. Fresh local checks and prepareProgramming passed without weakening validation.",
+        "releaseCheckedAt": "2026-12-27T23:26:27.335Z",
+        "workId": 376
+      }
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T22:20:22.320Z",
+    "checkedAt": "2026-12-27T23:30:24.773Z",
     "uploads": [
-      "-rwN_-yx7Jo",
       "Xj2IaCHiOOw",
-      "KXUWnGL_Kcc",
-      "QsUspOBEsw8",
-      "MNNpjBtu1W0",
-      "7x3-EAvFqog",
-      "Zg6NFCE9xfs",
-      "Dkkk9mRPp5w",
-      "Bct0SrG0dKE",
-      "CktrsNANqjs",
-      "nmjO1p9Oxrk",
-      "3UaH6Jq7qKg",
-      "-UCOfo2n3y8",
-      "ZMKHbUnu7VI",
-      "-D5zgiD99d0",
-      "I7rOwj4BJS0",
-      "yVbKH_RnvCo",
-      "n_edsw_uKQE",
-      "nS3um-L-3WM",
-      "lQlIhraqL7o"
+      "-rwN_-yx7Jo",
+      "O1r0ARstcSc",
+      "Z4xKgFUAwu8",
+      "qkm4JYSzE70",
+      "SZyoW8rUcN4",
+      "IBw8Jz7IwUY",
+      "xQtXsp4tIbw",
+      "0T4YDHw0-VQ",
+      "ZB8LdjHuwEo",
+      "Rq7sUPikhdw",
+      "0uW9qG_sXXE",
+      "OFNGlXuk-9Q",
+      "hpVV2X2fI8k",
+      "kFh6c_CwdBg",
+      "lf1WQLy5J0A",
+      "-FCOjeHru6s",
+      "OwGDVMptn8k",
+      "cP6VqB4klpQ",
+      "GNolxn9CjBQ"
     ],
-    "newUploads": [],
+    "newUploads": [
+      "V9YI4oNxcQE",
+      "NLbe1aniYV0",
+      "sRogwoV6Gzg",
+      "F1a5nGy6XM4"
+    ],
     "refreshedUploads": [
-      "-rwN_-yx7Jo",
       "Xj2IaCHiOOw",
-      "KXUWnGL_Kcc",
-      "QsUspOBEsw8",
-      "MNNpjBtu1W0",
-      "7x3-EAvFqog",
-      "Zg6NFCE9xfs",
-      "Dkkk9mRPp5w",
-      "Bct0SrG0dKE",
-      "CktrsNANqjs",
-      "nmjO1p9Oxrk",
-      "3UaH6Jq7qKg",
-      "-UCOfo2n3y8",
-      "ZMKHbUnu7VI",
-      "-D5zgiD99d0",
-      "I7rOwj4BJS0",
-      "yVbKH_RnvCo",
-      "n_edsw_uKQE",
-      "nS3um-L-3WM",
-      "lQlIhraqL7o"
-    ],
-    "recoveredUploads": [
       "-rwN_-yx7Jo",
-      "Xj2IaCHiOOw"
+      "O1r0ARstcSc",
+      "Z4xKgFUAwu8",
+      "qkm4JYSzE70",
+      "SZyoW8rUcN4",
+      "IBw8Jz7IwUY",
+      "xQtXsp4tIbw",
+      "0T4YDHw0-VQ",
+      "ZB8LdjHuwEo",
+      "Rq7sUPikhdw",
+      "0uW9qG_sXXE",
+      "OFNGlXuk-9Q",
+      "hpVV2X2fI8k",
+      "kFh6c_CwdBg",
+      "lf1WQLy5J0A",
+      "-FCOjeHru6s",
+      "OwGDVMptn8k",
+      "cP6VqB4klpQ",
+      "GNolxn9CjBQ"
     ],
+    "intakeUploads": [
+      "V9YI4oNxcQE",
+      "NLbe1aniYV0",
+      "sRogwoV6Gzg",
+      "F1a5nGy6XM4"
+    ],
+    "activeAuditCount": 20,
+    "intakeCount": 4,
     "availabilityOnly": true,
-    "availabilityNote": "All 20 checks returned allowed metadata. The current Marcellino and next Silk Stalkings uploads recovered from the prior inconclusive batch. Older inconclusive uploads not checked in this batch remain unverified. Prior bot-verification diagnostics are retained as historical evidence.",
-    "visualLimitation": "No new changing visible frames were gathered. The local Chromium runtime and Playwright browser executable are absent. Prior visual evidence, owner-requested retirements and confirmed failures are preserved."
+    "availabilityNote": "20 active uploads and four approved intake uploads passed local embedding and matching non-DRM video metadata checks. The station helper revalidated the four additions before publishing both queue and catalog together. Previously inconclusive uploads not retested remain unverified.",
+    "visualLimitation": "No new changing visible frames were gathered. Local browser executables are absent. Prior visual evidence, owner-requested retirements, pending intake evidence and confirmed failures are preserved."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
-  "activeLineupEffectiveAt": "2026-12-27T20:06:05.708Z"
+  "activeLineupEffectiveAt": "2026-12-28T00:14:48.708Z"
 }

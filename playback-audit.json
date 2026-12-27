@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T05:15:13.555Z",
+  "updatedAt": "2026-12-27T06:13:10.974Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -663,7 +663,7 @@
     },
     "Dsl42sS_V2w": {
       "title": "Inspector Chocolate (1986)",
-      "checkedAt": "2026-12-27T05:14:16.347Z",
+      "checkedAt": "2026-12-27T06:12:07.104Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -676,11 +676,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.428Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
-      "checkedAt": "2026-12-26T23:15:20.736Z",
+      "checkedAt": "2026-12-27T06:12:07.093Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -693,11 +693,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.915Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "5t_Pi5WTvRo": {
       "title": "Io e mia sorella (1987)",
-      "checkedAt": "2026-12-26T23:15:21.539Z",
+      "checkedAt": "2026-12-27T06:12:10.811Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -710,11 +710,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.420Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "cUH2w9iic4c": {
       "title": "The Tale of Genji (1987)",
-      "checkedAt": "2026-12-26T23:15:21.794Z",
+      "checkedAt": "2026-12-27T06:12:11.561Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -727,11 +727,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.953Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "ZJj_7C5NiNI": {
       "title": "Robert Townsend and His Partners in Crime (1987)",
-      "checkedAt": "2026-12-26T23:15:22.392Z",
+      "checkedAt": "2026-12-27T06:12:11.589Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -744,11 +744,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:48.464Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "4H8FOkQSfJs": {
       "title": "The Jeweller's Shop (1988)",
-      "checkedAt": "2026-12-26T23:15:23.362Z",
+      "checkedAt": "2026-12-27T06:12:12.411Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -761,11 +761,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:23.134Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "gG9lN3DQjdU": {
       "title": "Sõda (1987)",
-      "checkedAt": "2026-12-26T23:15:23.063Z",
+      "checkedAt": "2026-12-27T06:12:12.347Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -778,11 +778,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:23.124Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "C35_-tl98k8": {
       "title": "Marcus Welby, M.D.: A Holiday Affair (1988)",
-      "checkedAt": "2026-12-26T23:15:24.238Z",
+      "checkedAt": "2026-12-27T06:12:13.298Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -795,11 +795,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.029Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "XFFjWlYGT6Q": {
       "title": "Newhart: I Came, I Saw, I Sat (1988) (S07E06)",
-      "checkedAt": "2026-12-26T23:15:24.117Z",
+      "checkedAt": "2026-12-27T06:12:13.164Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -812,7 +812,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:29.999Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "PBZcuSrnHVc": {
       "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
@@ -833,7 +833,7 @@
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
-      "checkedAt": "2026-12-26T23:15:25.125Z",
+      "checkedAt": "2026-12-27T06:12:13.998Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -846,7 +846,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.925Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
@@ -1037,7 +1037,7 @@
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
-      "checkedAt": "2026-12-26T19:19:38.234Z",
+      "checkedAt": "2026-12-27T06:12:10.803Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1050,7 +1050,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:37.957Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "u5iG4PCQEk0": {
       "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
@@ -4041,7 +4041,7 @@
     },
     "4Pf_6cytBEo": {
       "title": "Highway Patrol: Phony Insurance (1955)",
-      "checkedAt": "2026-12-26T10:17:42.448Z",
+      "checkedAt": "2026-12-27T06:12:14.121Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4052,11 +4052,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:42.448Z",
+      "metadataRefreshes": 1
     },
     "m8ORPpHyPCM": {
       "title": "The Adventures of Robin Hood: The Youngest Outlaw (1955)",
-      "checkedAt": "2026-12-26T10:17:42.631Z",
+      "checkedAt": "2026-12-27T06:12:14.869Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4067,11 +4069,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:42.631Z",
+      "metadataRefreshes": 1
     },
     "cB7WQkTcDwc": {
       "title": "Der Kongress tanzt (1955)",
-      "checkedAt": "2026-12-26T10:17:43.382Z",
+      "checkedAt": "2026-12-27T06:12:14.924Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4082,11 +4086,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:43.382Z",
+      "metadataRefreshes": 1
     },
     "h6J7nBTTzrs": {
       "title": "Death Valley Days: The Hangman Waits (S04E08) (1955)",
-      "checkedAt": "2026-12-26T10:17:43.591Z",
+      "checkedAt": "2026-12-27T06:12:15.742Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4097,11 +4103,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:43.591Z",
+      "metadataRefreshes": 1
     },
     "4EWEfQegP5w": {
       "title": "The Girl Can't Help It (1956)",
-      "checkedAt": "2026-12-26T10:17:44.239Z",
+      "checkedAt": "2026-12-27T06:12:15.806Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4112,11 +4120,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:44.239Z",
+      "metadataRefreshes": 1
     },
     "By6ImJQjo3Q": {
       "title": "The Adventures of Ozzie and Harriet: The Busy Christmas (S05E12) (1956)",
-      "checkedAt": "2026-12-26T10:17:44.463Z",
+      "checkedAt": "2026-12-27T06:12:16.484Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4127,11 +4137,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:44.463Z",
+      "metadataRefreshes": 1
     },
     "pPDTDP1CJDA": {
       "title": "Windom's Way (1957)",
-      "checkedAt": "2026-12-26T10:17:45.369Z",
+      "checkedAt": "2026-12-27T06:12:17.351Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4142,11 +4154,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:45.369Z",
+      "metadataRefreshes": 1
     },
     "mCOjyXiXX6M": {
       "title": "Father Knows Best: The Angel's Sweater (S03E15) (1956)",
-      "checkedAt": "2026-12-26T10:17:45.197Z",
+      "checkedAt": "2026-12-27T06:12:16.693Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4157,11 +4171,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:45.197Z",
+      "metadataRefreshes": 1
     },
     "nbaOJ9fc7zQ": {
       "title": "Wien, du Stadt meiner Träume (1957)",
-      "checkedAt": "2026-12-26T10:17:46.237Z",
+      "checkedAt": "2026-12-27T06:12:17.600Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4172,7 +4188,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:46.237Z",
+      "metadataRefreshes": 1
     },
     "A9UactPnzd4": {
       "title": "Magoo's Private War (1957)",
@@ -5564,51 +5582,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T05:15:13.555Z",
+    "checkedAt": "2026-12-27T06:13:10.974Z",
     "uploads": [
-      "eNfTUctQYOI",
+      "97EKruFytE0",
       "Dsl42sS_V2w",
-      "eLhJnFccTCU",
-      "KPD7KVzQaHI",
-      "1yLMxCICq60",
-      "Kc2kFk5M9x4",
-      "FaakDBgfJ7I",
-      "nfbEzfudb9w",
-      "GWYHcmRNwPE",
-      "fW7cG0apZwU",
-      "zum_y4kJO0Q",
-      "6BJokXg8eLE",
-      "L9hwGZFPSmw",
-      "_lUiJsnGXh8",
-      "TO_lLb8pI84",
-      "GZ-Gw-i60Bc",
-      "iKFZLrWPP4k",
-      "l_lblj8Cq0o",
-      "YQH6OimMN6g",
-      "PPMwCsDpd0o"
+      "5t_Pi5WTvRo",
+      "TDmgFmj1vYk",
+      "cUH2w9iic4c",
+      "ZJj_7C5NiNI",
+      "gG9lN3DQjdU",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "4Pf_6cytBEo",
+      "m8ORPpHyPCM",
+      "cB7WQkTcDwc",
+      "h6J7nBTTzrs",
+      "4EWEfQegP5w",
+      "By6ImJQjo3Q",
+      "mCOjyXiXX6M",
+      "pPDTDP1CJDA",
+      "nbaOJ9fc7zQ"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "eNfTUctQYOI",
+      "97EKruFytE0",
       "Dsl42sS_V2w",
-      "eLhJnFccTCU",
-      "KPD7KVzQaHI",
-      "1yLMxCICq60",
-      "Kc2kFk5M9x4",
-      "FaakDBgfJ7I",
-      "nfbEzfudb9w",
-      "GWYHcmRNwPE",
-      "fW7cG0apZwU",
-      "zum_y4kJO0Q",
-      "6BJokXg8eLE",
-      "L9hwGZFPSmw",
-      "_lUiJsnGXh8",
-      "TO_lLb8pI84",
-      "GZ-Gw-i60Bc",
-      "iKFZLrWPP4k",
-      "l_lblj8Cq0o",
-      "YQH6OimMN6g",
-      "PPMwCsDpd0o"
+      "5t_Pi5WTvRo",
+      "TDmgFmj1vYk",
+      "cUH2w9iic4c",
+      "ZJj_7C5NiNI",
+      "gG9lN3DQjdU",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "4Pf_6cytBEo",
+      "m8ORPpHyPCM",
+      "cB7WQkTcDwc",
+      "h6J7nBTTzrs",
+      "4EWEfQegP5w",
+      "By6ImJQjo3Q",
+      "mCOjyXiXX6M",
+      "pPDTDP1CJDA",
+      "nbaOJ9fc7zQ"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T11:22:30.512Z",
+  "updatedAt": "2026-12-27T12:23:58.716Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -731,7 +731,7 @@
     },
     "ZJj_7C5NiNI": {
       "title": "Robert Townsend and His Partners in Crime (1987)",
-      "checkedAt": "2026-12-27T11:21:33.868Z",
+      "checkedAt": "2026-12-27T12:16:03.762Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -744,11 +744,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:48.464Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "4H8FOkQSfJs": {
       "title": "The Jeweller's Shop (1988)",
-      "checkedAt": "2026-12-27T06:12:12.411Z",
+      "checkedAt": "2026-12-27T12:16:08.493Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -761,11 +761,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:23.134Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "gG9lN3DQjdU": {
       "title": "Sõda (1987)",
-      "checkedAt": "2026-12-27T06:12:12.347Z",
+      "checkedAt": "2026-12-27T12:16:03.752Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -778,11 +778,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:23.124Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "C35_-tl98k8": {
       "title": "Marcus Welby, M.D.: A Holiday Affair (1988)",
-      "checkedAt": "2026-12-27T06:12:13.298Z",
+      "checkedAt": "2026-12-27T12:16:09.354Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -795,11 +795,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.029Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "XFFjWlYGT6Q": {
       "title": "Newhart: I Came, I Saw, I Sat (1988) (S07E06)",
-      "checkedAt": "2026-12-27T06:12:13.164Z",
+      "checkedAt": "2026-12-27T12:16:08.676Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -812,7 +812,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:29.999Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "PBZcuSrnHVc": {
       "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
@@ -833,7 +833,7 @@
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
-      "checkedAt": "2026-12-27T06:12:13.998Z",
+      "checkedAt": "2026-12-27T12:16:09.463Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -846,7 +846,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.925Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
@@ -1037,7 +1037,7 @@
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
-      "checkedAt": "2026-12-27T06:12:10.803Z",
+      "checkedAt": "2026-12-27T12:16:07.736Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1050,7 +1050,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:37.957Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "u5iG4PCQEk0": {
       "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
@@ -1088,7 +1088,7 @@
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
-      "checkedAt": "2026-12-26T19:19:40.262Z",
+      "checkedAt": "2026-12-27T12:16:07.676Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1101,7 +1101,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:35.479Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "PGhkXFQF62I": {
       "title": "The Adventures of Pete & Pete: Rangeboy (1993) (S01E04)",
@@ -5537,7 +5537,7 @@
     },
     "u_UD4wxC7qc": {
       "title": "Swept Away (1974)",
-      "checkedAt": "2026-12-26T14:22:05.537Z",
+      "checkedAt": "2026-12-27T12:16:10.209Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5548,11 +5548,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:05.537Z",
+      "metadataRefreshes": 1
     },
     "E6sJFbMhGW0": {
       "title": "Monty Python & the Holy Grail Location Report (1974)",
-      "checkedAt": "2026-12-26T14:22:05.643Z",
+      "checkedAt": "2026-12-27T12:16:10.334Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5563,11 +5565,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:05.643Z",
+      "metadataRefreshes": 1
     },
     "u6HM5oVNRtI": {
       "title": "The Streets of San Francisco: Mister Nobody (1974) (S03E14)",
-      "checkedAt": "2026-12-26T14:22:06.455Z",
+      "checkedAt": "2026-12-27T12:16:11.222Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5578,11 +5582,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:06.455Z",
+      "metadataRefreshes": 1
     },
     "vjePb2R6q4Q": {
       "title": "Father Brown: The Secret Garden (1974) (S01E13)",
-      "checkedAt": "2026-12-26T14:22:06.554Z",
+      "checkedAt": "2026-12-27T12:16:11.244Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5593,11 +5599,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T14:22:06.554Z",
+      "metadataRefreshes": 1
     },
     "dmaCQrUtFVU": {
       "title": "The Good Life: Mr. Fix-It (1975) (S02E03)",
-      "checkedAt": "2026-12-26T15:17:08.973Z",
+      "checkedAt": "2026-12-27T12:16:11.962Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5608,11 +5616,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:08.973Z",
+      "metadataRefreshes": 1
     },
     "8n1hHG54zu4": {
       "title": "The Wishing Tree (1976)",
-      "checkedAt": "2026-12-26T15:17:08.985Z",
+      "checkedAt": "2026-12-27T12:16:12.005Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5623,11 +5633,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:08.985Z",
+      "metadataRefreshes": 1
     },
     "X6ne2PooaOM": {
       "title": "Heavenly Swallows (1976)",
-      "checkedAt": "2026-12-26T15:17:14.599Z",
+      "checkedAt": "2026-12-27T12:16:12.686Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5638,11 +5650,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:14.599Z",
+      "metadataRefreshes": 1
     },
     "9SqN8z_SqYk": {
       "title": "Menya eto ne kasaetsya (1976)",
-      "checkedAt": "2026-12-26T15:17:14.668Z",
+      "checkedAt": "2026-12-27T12:16:12.915Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5653,11 +5667,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:14.668Z",
+      "metadataRefreshes": 1
     },
     "cka30m-VpYM": {
       "title": "Wilma (1977)",
-      "checkedAt": "2026-12-26T15:17:15.502Z",
+      "checkedAt": "2026-12-27T12:16:13.476Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5668,11 +5684,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:15.502Z",
+      "metadataRefreshes": 1
     },
     "-M9x0C9Kqrk": {
       "title": "Ota ala nar (1977)",
-      "checkedAt": "2026-12-26T15:17:15.689Z",
+      "checkedAt": "2026-12-27T12:16:13.925Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5683,11 +5701,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:15.689Z",
+      "metadataRefreshes": 1
     },
     "_ucBpt5J9Vs": {
       "title": "Tobi (1978)",
-      "checkedAt": "2026-12-26T15:17:16.615Z",
+      "checkedAt": "2026-12-27T12:16:14.704Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5698,11 +5718,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:16.615Z",
+      "metadataRefreshes": 1
     },
     "ERCNVgZ8Ukc": {
       "title": "George & Mildred: The Dorothy Letters (1977) (S02E06)",
-      "checkedAt": "2026-12-26T15:17:16.504Z",
+      "checkedAt": "2026-12-27T12:16:14.251Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5713,7 +5735,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T15:17:16.504Z",
+      "metadataRefreshes": 1
     },
     "Rzaxs_QD5TU": {
       "title": "The Carpenters: A Christmas Portrait (1978)",
@@ -5732,51 +5756,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T11:22:30.512Z",
+    "checkedAt": "2026-12-27T12:23:58.716Z",
     "uploads": [
-      "cUH2w9iic4c",
       "ZJj_7C5NiNI",
-      "PGhkXFQF62I",
-      "eLhJnFccTCU",
-      "k0AbD54CR6U",
-      "gNtjCke5ocU",
-      "YudGVcyDUrk",
-      "R4Wdv1imaT4",
-      "pO5lNzRarAg",
-      "QFPDLEXINbI",
-      "G6ZLZQGydPc",
-      "pTclv2CtQ7o",
-      "1gyf5ii4hWg",
-      "f0Amoz6kCMQ",
-      "bs6WJ-2BVu0",
-      "Ri5V_xyi0Kw",
-      "Ue3e6Sx34ZM",
-      "wXVekTBalsk",
-      "DG0lOXFWgUg",
-      "rHqFGwty5CM"
+      "gG9lN3DQjdU",
+      "aWWRDeJ9H5o",
+      "TDmgFmj1vYk",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "u_UD4wxC7qc",
+      "E6sJFbMhGW0",
+      "u6HM5oVNRtI",
+      "vjePb2R6q4Q",
+      "dmaCQrUtFVU",
+      "8n1hHG54zu4",
+      "X6ne2PooaOM",
+      "9SqN8z_SqYk",
+      "cka30m-VpYM",
+      "-M9x0C9Kqrk",
+      "ERCNVgZ8Ukc",
+      "_ucBpt5J9Vs"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "cUH2w9iic4c",
       "ZJj_7C5NiNI",
-      "PGhkXFQF62I",
-      "eLhJnFccTCU",
-      "k0AbD54CR6U",
-      "gNtjCke5ocU",
-      "YudGVcyDUrk",
-      "R4Wdv1imaT4",
-      "pO5lNzRarAg",
-      "QFPDLEXINbI",
-      "G6ZLZQGydPc",
-      "pTclv2CtQ7o",
-      "1gyf5ii4hWg",
-      "f0Amoz6kCMQ",
-      "bs6WJ-2BVu0",
-      "Ri5V_xyi0Kw",
-      "Ue3e6Sx34ZM",
-      "wXVekTBalsk",
-      "DG0lOXFWgUg",
-      "rHqFGwty5CM"
+      "gG9lN3DQjdU",
+      "aWWRDeJ9H5o",
+      "TDmgFmj1vYk",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "u_UD4wxC7qc",
+      "E6sJFbMhGW0",
+      "u6HM5oVNRtI",
+      "vjePb2R6q4Q",
+      "dmaCQrUtFVU",
+      "8n1hHG54zu4",
+      "X6ne2PooaOM",
+      "9SqN8z_SqYk",
+      "cka30m-VpYM",
+      "-M9x0C9Kqrk",
+      "ERCNVgZ8Ukc",
+      "_ucBpt5J9Vs"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

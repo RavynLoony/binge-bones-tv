@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T21:19:43.987Z",
+  "updatedAt": "2026-12-27T22:20:22.320Z",
   "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 335,
     "activeUploadsAttempted": 329,
-    "metadataAllowed": 309,
+    "metadataAllowed": 311,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 331,
@@ -640,7 +640,7 @@
     },
     "Dkkk9mRPp5w": {
       "title": "Hyper Sapien: People from Another Star (1986)",
-      "checkedAt": "2026-12-27T02:13:29.897Z",
+      "checkedAt": "2026-12-27T22:19:08.497Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -653,7 +653,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.421Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
@@ -1016,11 +1016,11 @@
     },
     "-rwN_-yx7Jo": {
       "title": "Silk Stalkings: Hardcopy (1991) (S01E07)",
-      "checkedAt": "2026-12-27T21:17:50.959Z",
+      "checkedAt": "2026-12-27T22:19:01.528Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "No matching watch-page video metadata",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/-rwN_-yx7Jo",
         "watchUrl": "https://www.youtube.com/watch?v=-rwN_-yx7Jo"
       },
@@ -1029,22 +1029,28 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.612Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T14:17:59.754Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/-rwN_-yx7Jo",
         "watchUrl": "https://www.youtube.com/watch?v=-rwN_-yx7Jo"
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-27T22:19:01.528Z",
+        "previousCheckedAt": "2026-12-27T21:17:50.959Z",
+        "previousReason": "No matching watch-page video metadata",
+        "reason": "A fresh embed preview and matching watch-page metadata now confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "Xj2IaCHiOOw": {
       "title": "Marcellino (1991)",
-      "checkedAt": "2026-12-27T21:17:46.232Z",
+      "checkedAt": "2026-12-27T22:19:01.521Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "No matching watch-page video metadata",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/Xj2IaCHiOOw",
         "watchUrl": "https://www.youtube.com/watch?v=Xj2IaCHiOOw"
       },
@@ -1053,7 +1059,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.264Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T20:15:43.514Z",
         "status": "allowed",
@@ -1068,6 +1074,12 @@
         "reason": "Sign in to confirm you’re not a bot",
         "matchingVideoDetails": false,
         "conclusion": "Testing blocked by YouTube bot verification; not a confirmed unavailable upload."
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-27T22:19:01.521Z",
+        "previousCheckedAt": "2026-12-27T21:17:46.232Z",
+        "previousReason": "No matching watch-page video metadata",
+        "reason": "A fresh embed preview and matching watch-page metadata now confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "_bTRq-hEj0E": {
@@ -1448,7 +1460,7 @@
     },
     "KXUWnGL_Kcc": {
       "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
-      "checkedAt": "2026-12-27T15:14:48.196Z",
+      "checkedAt": "2026-12-27T22:19:06.179Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1461,11 +1473,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.623Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "QsUspOBEsw8": {
       "title": "Auguri professore (1997)",
-      "checkedAt": "2026-12-27T15:14:48.785Z",
+      "checkedAt": "2026-12-27T22:19:06.300Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1478,7 +1490,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.289Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
@@ -2968,7 +2980,7 @@
     },
     "MNNpjBtu1W0": {
       "title": "Il cosmo sul comò (2008)",
-      "checkedAt": "2026-12-27T01:18:30.653Z",
+      "checkedAt": "2026-12-27T22:19:07.244Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2981,11 +2993,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:03.154Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "7x3-EAvFqog": {
       "title": "Abhiyum Naanum (2008)",
-      "checkedAt": "2026-12-27T01:18:31.047Z",
+      "checkedAt": "2026-12-27T22:19:07.383Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2998,11 +3010,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:04.025Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Zg6NFCE9xfs": {
       "title": "Neninthe (2008)",
-      "checkedAt": "2026-12-27T01:18:31.671Z",
+      "checkedAt": "2026-12-27T22:19:08.381Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3015,11 +3027,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:04.037Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "CktrsNANqjs": {
       "title": "Sicak (2008)",
-      "checkedAt": "2026-12-27T02:13:34.043Z",
+      "checkedAt": "2026-12-27T22:19:09.620Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3032,11 +3044,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:13.569Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Bct0SrG0dKE": {
       "title": "Sanctuary: Instinct (2008) (S01E11)",
-      "checkedAt": "2026-12-27T02:13:33.970Z",
+      "checkedAt": "2026-12-27T22:19:09.521Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3049,11 +3061,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:13.558Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "nmjO1p9Oxrk": {
       "title": "Demi Lovato: La La Land (2008)",
-      "checkedAt": "2026-12-27T02:13:34.837Z",
+      "checkedAt": "2026-12-27T22:19:10.731Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3066,11 +3078,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:18.076Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "3UaH6Jq7qKg": {
       "title": "Prophet Joseph: Episode #1.26 (2008) (S01E26)",
-      "checkedAt": "2026-12-27T02:13:35.015Z",
+      "checkedAt": "2026-12-27T22:19:10.907Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3083,11 +3095,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:18.239Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "-UCOfo2n3y8": {
       "title": "Professor Layton and the Eternal Diva (2009)",
-      "checkedAt": "2026-12-27T02:13:35.804Z",
+      "checkedAt": "2026-12-27T22:19:11.948Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3100,11 +3112,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:19.016Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ZMKHbUnu7VI": {
       "title": "Naruto: The Cross Roads - Za kurosu rôzu (2009)",
-      "checkedAt": "2026-12-27T02:13:35.817Z",
+      "checkedAt": "2026-12-27T22:19:12.071Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3117,11 +3129,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:19.165Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "-D5zgiD99d0": {
       "title": "Wakfu: Le Royaume Sadida (2009) (S01E19)",
-      "checkedAt": "2026-12-27T02:13:36.708Z",
+      "checkedAt": "2026-12-27T22:19:12.881Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3134,11 +3146,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:20.007Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "I7rOwj4BJS0": {
       "title": "Power Rangers RPM: End Game (2009) (S01E30)",
-      "checkedAt": "2026-12-27T02:13:36.975Z",
+      "checkedAt": "2026-12-27T22:19:13.073Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3151,11 +3163,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:20.271Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "yVbKH_RnvCo": {
       "title": "Power Rangers RPM: If Venjix Won (2009) (S01E29)",
-      "checkedAt": "2026-12-27T02:13:37.754Z",
+      "checkedAt": "2026-12-27T22:19:14.019Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3168,11 +3180,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:20.875Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "n_edsw_uKQE": {
       "title": "Leverage: The San Lorenzo Job (2010) (S03E16)",
-      "checkedAt": "2026-12-27T02:13:38.013Z",
+      "checkedAt": "2026-12-27T22:19:14.267Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3185,11 +3197,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:21.202Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "nS3um-L-3WM": {
       "title": "Leverage: The Big Bang Job (2010) (S03E15)",
-      "checkedAt": "2026-12-27T02:13:38.553Z",
+      "checkedAt": "2026-12-27T22:19:15.081Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3202,11 +3214,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:21.854Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "lQlIhraqL7o": {
       "title": "The Lonely Island Feat. Akon: I Just Had Sex (2010)",
-      "checkedAt": "2026-12-27T02:13:38.860Z",
+      "checkedAt": "2026-12-27T22:19:15.278Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3219,7 +3231,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:22.097Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "jzw6-gOni9I": {
       "title": "Okhotniki za karavanami (2010)",
@@ -6082,62 +6094,58 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T21:19:43.987Z",
+    "checkedAt": "2026-12-27T22:20:22.320Z",
     "uploads": [
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "u5iG4PCQEk0",
       "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "gozOHoiHles",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "j_Fv1JSxEUk",
-      "aAJCyyx-Puo",
-      "bzP9II7Lj3M",
-      "AUmtjuVznfM",
-      "qkEpuOyaJvo",
-      "jTScUYJeNDM",
-      "w4cEG2Vl8iM",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0"
+      "Xj2IaCHiOOw",
+      "KXUWnGL_Kcc",
+      "QsUspOBEsw8",
+      "MNNpjBtu1W0",
+      "7x3-EAvFqog",
+      "Zg6NFCE9xfs",
+      "Dkkk9mRPp5w",
+      "Bct0SrG0dKE",
+      "CktrsNANqjs",
+      "nmjO1p9Oxrk",
+      "3UaH6Jq7qKg",
+      "-UCOfo2n3y8",
+      "ZMKHbUnu7VI",
+      "-D5zgiD99d0",
+      "I7rOwj4BJS0",
+      "yVbKH_RnvCo",
+      "n_edsw_uKQE",
+      "nS3um-L-3WM",
+      "lQlIhraqL7o"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "u5iG4PCQEk0",
       "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "gozOHoiHles",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "j_Fv1JSxEUk",
-      "aAJCyyx-Puo",
-      "bzP9II7Lj3M",
-      "AUmtjuVznfM",
-      "qkEpuOyaJvo",
-      "jTScUYJeNDM",
-      "w4cEG2Vl8iM",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0"
+      "Xj2IaCHiOOw",
+      "KXUWnGL_Kcc",
+      "QsUspOBEsw8",
+      "MNNpjBtu1W0",
+      "7x3-EAvFqog",
+      "Zg6NFCE9xfs",
+      "Dkkk9mRPp5w",
+      "Bct0SrG0dKE",
+      "CktrsNANqjs",
+      "nmjO1p9Oxrk",
+      "3UaH6Jq7qKg",
+      "-UCOfo2n3y8",
+      "ZMKHbUnu7VI",
+      "-D5zgiD99d0",
+      "I7rOwj4BJS0",
+      "yVbKH_RnvCo",
+      "n_edsw_uKQE",
+      "nS3um-L-3WM",
+      "lQlIhraqL7o"
+    ],
+    "recoveredUploads": [
+      "-rwN_-yx7Jo",
+      "Xj2IaCHiOOw"
     ],
     "availabilityOnly": true,
-    "availabilityLimitation": {
-      "unverifiedUploads": 20,
-      "reason": "All 20 uploads returned no matching watch-page video metadata after a positive embed preview. Direct diagnostics for the current and next uploads returned LOGIN_REQUIRED with bot verification. These are inconclusive checks, not confirmed source failures.",
-      "diagnosedUploads": [
-        "iKDIxs7zQoc",
-        "Xj2IaCHiOOw"
-      ],
-      "priorPositiveEvidencePreserved": true
-    },
+    "availabilityNote": "All 20 checks returned allowed metadata. The current Marcellino and next Silk Stalkings uploads recovered from the prior inconclusive batch. Older inconclusive uploads not checked in this batch remain unverified. Prior bot-verification diagnostics are retained as historical evidence.",
     "visualLimitation": "No new changing visible frames were gathered. The local Chromium runtime and Playwright browser executable are absent. Prior visual evidence, owner-requested retirements and confirmed failures are preserved."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",

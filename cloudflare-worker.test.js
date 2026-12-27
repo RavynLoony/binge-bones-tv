@@ -105,6 +105,15 @@ test('an unexplained 304 cannot invent a schedule without a validated local copy
   assert.equal((await h.live()).status,200);assert.equal(h.requests.length,2);
 });
 
+test('a memo without a validator cannot accept an unsolicited 304',async()=>{
+  const changed=lineup();changed.versions[0].items[0]=program('CCCCCCCCCCC');
+  const h=setup([ok(),new Response(null,{status:304}),ok(changed)]);
+  await h.live();const result=await (await h.live()).json();
+  assert.equal(h.requests.length,3);
+  assert.equal(h.requests[1].options.headers['If-None-Match'],undefined);
+  assert.equal(result.versions[0].items[0].videoId,'CCCCCCCCCCC');
+});
+
 test('identical fresh responses reuse parsing even when the source omits validators',async()=>{
   let parses=0;const h=setup([ok(),ok()],{onParse:()=>parses++});
   await h.live();h.state.clock++;

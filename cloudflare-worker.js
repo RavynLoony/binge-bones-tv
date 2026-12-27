@@ -179,7 +179,7 @@ async function readPublishedSchedule(purpose,stamp){
       const res=await fetch(SCHEDULE_URL+'?'+purpose+'='+stamp+'&attempt='+attempt,
         {cf:{cacheTtl:0,cacheEverything:false},headers:requestHeaders});
       status=res.status;
-      const revalidated=status===304&&memo;
+      const revalidated=status===304&&!!memo?.etag;
       if(!res.ok&&!revalidated){
         await res.body?.cancel();
         throw Error('Schedule HTTP '+status);

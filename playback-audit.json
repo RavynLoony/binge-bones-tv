@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T04:14:42.436Z",
+  "updatedAt": "2026-12-27T05:15:13.555Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -646,7 +646,7 @@
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
-      "checkedAt": "2026-12-27T04:13:44.735Z",
+      "checkedAt": "2026-12-27T05:14:16.363Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -659,11 +659,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.917Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "Dsl42sS_V2w": {
       "title": "Inspector Chocolate (1986)",
-      "checkedAt": "2026-12-27T04:13:44.723Z",
+      "checkedAt": "2026-12-27T05:14:16.347Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -676,7 +676,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.428Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
@@ -1003,7 +1003,7 @@
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
-      "checkedAt": "2026-12-26T19:19:38.205Z",
+      "checkedAt": "2026-12-27T05:14:24.025Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1016,7 +1016,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.931Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "qkm4JYSzE70": {
       "title": "Highlander: See No Evil (1992) (S01E11)",
@@ -3752,7 +3752,7 @@
     },
     "KPD7KVzQaHI": {
       "title": "Irresponsible (2016)",
-      "checkedAt": "2026-12-26T09:13:13.354Z",
+      "checkedAt": "2026-12-27T05:14:24.037Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3763,11 +3763,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:13.354Z",
+      "metadataRefreshes": 1
     },
     "1yLMxCICq60": {
       "title": "The Keys of Christmas (2016)",
-      "checkedAt": "2026-12-26T09:13:13.879Z",
+      "checkedAt": "2026-12-27T05:14:24.828Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3778,11 +3780,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:13.879Z",
+      "metadataRefreshes": 1
     },
     "Kc2kFk5M9x4": {
       "title": "Half in the Bag: Rogue One (2016) (S06E21)",
-      "checkedAt": "2026-12-26T09:13:14.416Z",
+      "checkedAt": "2026-12-27T05:14:24.987Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3793,11 +3797,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:14.416Z",
+      "metadataRefreshes": 1
     },
     "FaakDBgfJ7I": {
       "title": "Yona of the Dawn OVA: The Yellow Dragon Zeno's Past, Part 2: A Red Star Rises (2016) (S01E03)",
-      "checkedAt": "2026-12-26T09:13:14.888Z",
+      "checkedAt": "2026-12-27T05:14:25.671Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3808,11 +3814,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:14.888Z",
+      "metadataRefreshes": 1
     },
     "nfbEzfudb9w": {
       "title": "Would I Lie to You?: At Christmas (2016) (S10E10)",
-      "checkedAt": "2026-12-26T09:13:15.363Z",
+      "checkedAt": "2026-12-27T05:14:25.928Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3823,11 +3831,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:15.363Z",
+      "metadataRefreshes": 1
     },
     "GWYHcmRNwPE": {
       "title": "The Film Prayer (2016)",
-      "checkedAt": "2026-12-26T09:13:15.843Z",
+      "checkedAt": "2026-12-27T05:14:26.530Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3838,11 +3848,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:15.843Z",
+      "metadataRefreshes": 1
     },
     "fW7cG0apZwU": {
       "title": "Drain Alcatraz (2017)",
-      "checkedAt": "2026-12-26T09:13:16.300Z",
+      "checkedAt": "2026-12-27T05:14:26.789Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3853,11 +3865,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:16.300Z",
+      "metadataRefreshes": 1
     },
     "zum_y4kJO0Q": {
       "title": "Minecraft: Story Mode: Above and Beyond (2017) (S02E05)",
-      "checkedAt": "2026-12-26T10:17:33.848Z",
+      "checkedAt": "2026-12-27T05:14:27.384Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3868,11 +3882,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:33.848Z",
+      "metadataRefreshes": 1
     },
     "6BJokXg8eLE": {
       "title": "The Nostalgia Critic: Home Alone 2: Lost in New York (2017) (S10E50)",
-      "checkedAt": "2026-12-26T10:17:33.859Z",
+      "checkedAt": "2026-12-27T05:14:27.627Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3883,11 +3899,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:33.859Z",
+      "metadataRefreshes": 1
     },
     "L9hwGZFPSmw": {
       "title": "Half in the Bag: Star Wars: The Last Jedi (2017) (S07E16)",
-      "checkedAt": "2026-12-26T10:17:38.935Z",
+      "checkedAt": "2026-12-27T05:14:28.203Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3898,11 +3916,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:38.935Z",
+      "metadataRefreshes": 1
     },
     "_lUiJsnGXh8": {
       "title": "Honest Trailers: Jumanji (2017) (S06E46)",
-      "checkedAt": "2026-12-26T10:17:38.956Z",
+      "checkedAt": "2026-12-27T05:14:28.455Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3913,11 +3933,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:38.956Z",
+      "metadataRefreshes": 1
     },
     "TO_lLb8pI84": {
       "title": "The Abbott and Costello Show: Jail (1952)",
-      "checkedAt": "2026-12-26T10:17:39.798Z",
+      "checkedAt": "2026-12-27T05:14:29.116Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3928,11 +3950,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:39.798Z",
+      "metadataRefreshes": 1
     },
     "GZ-Gw-i60Bc": {
       "title": "Quelque chose a changé (2017)",
-      "checkedAt": "2026-12-26T10:17:39.819Z",
+      "checkedAt": "2026-12-27T05:14:29.291Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3943,11 +3967,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:39.819Z",
+      "metadataRefreshes": 1
     },
     "l_lblj8Cq0o": {
       "title": "G-Eazy feat. A$AP Rocky, Cardi B, French Montana, Juicy J, Belly: No Limit (2017)",
-      "checkedAt": "2026-12-26T10:17:40.694Z",
+      "checkedAt": "2026-12-27T05:14:30.132Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3958,11 +3984,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:40.694Z",
+      "metadataRefreshes": 1
     },
     "iKFZLrWPP4k": {
       "title": "The Adventures of Ozzie and Harriet: Boys' Christmas Money (1952)",
-      "checkedAt": "2026-12-26T10:17:40.707Z",
+      "checkedAt": "2026-12-27T05:14:30.257Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3973,11 +4001,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:40.707Z",
+      "metadataRefreshes": 1
     },
     "PPMwCsDpd0o": {
       "title": "Little Audrey: Case of the Cockeyed Canary (1952)",
-      "checkedAt": "2026-12-26T10:17:41.598Z",
+      "checkedAt": "2026-12-27T05:14:31.032Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3988,11 +4018,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:41.598Z",
+      "metadataRefreshes": 1
     },
     "YQH6OimMN6g": {
       "title": "Father Knows Best: The Christmas Story (1958)",
-      "checkedAt": "2026-12-26T10:17:41.676Z",
+      "checkedAt": "2026-12-27T05:14:31.055Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4003,7 +4035,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T10:17:41.676Z",
+      "metadataRefreshes": 1
     },
     "4Pf_6cytBEo": {
       "title": "Highway Patrol: Phony Insurance (1955)",
@@ -5530,51 +5564,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T04:14:42.436Z",
+    "checkedAt": "2026-12-27T05:15:13.555Z",
     "uploads": [
       "eNfTUctQYOI",
       "Dsl42sS_V2w",
-      "qkm4JYSzE70",
-      "Rt6ETe753is",
-      "bN0Y3GuR-9A",
-      "Bknt00olZ0Q",
-      "a9THmo2xBkk",
-      "6-A4zT8wp8E",
-      "mwzH7eSOwAc",
-      "NFEtS2XaVaE",
-      "Ys1CgqrhT7k",
-      "_iWp3TUDZA0",
-      "rtJVRleZHJk",
-      "LYKwaoQNQxU",
-      "ddB_E46XG7k",
-      "ln96dfTnbeQ",
-      "ug0XQ06a10Y",
-      "yAyNEj3mc_U",
-      "GWL6CfFNfEg",
-      "mNtuYgrI6Gk"
+      "eLhJnFccTCU",
+      "KPD7KVzQaHI",
+      "1yLMxCICq60",
+      "Kc2kFk5M9x4",
+      "FaakDBgfJ7I",
+      "nfbEzfudb9w",
+      "GWYHcmRNwPE",
+      "fW7cG0apZwU",
+      "zum_y4kJO0Q",
+      "6BJokXg8eLE",
+      "L9hwGZFPSmw",
+      "_lUiJsnGXh8",
+      "TO_lLb8pI84",
+      "GZ-Gw-i60Bc",
+      "iKFZLrWPP4k",
+      "l_lblj8Cq0o",
+      "YQH6OimMN6g",
+      "PPMwCsDpd0o"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "eNfTUctQYOI",
       "Dsl42sS_V2w",
-      "qkm4JYSzE70",
-      "Rt6ETe753is",
-      "bN0Y3GuR-9A",
-      "Bknt00olZ0Q",
-      "a9THmo2xBkk",
-      "6-A4zT8wp8E",
-      "mwzH7eSOwAc",
-      "NFEtS2XaVaE",
-      "Ys1CgqrhT7k",
-      "_iWp3TUDZA0",
-      "rtJVRleZHJk",
-      "LYKwaoQNQxU",
-      "ddB_E46XG7k",
-      "ln96dfTnbeQ",
-      "ug0XQ06a10Y",
-      "yAyNEj3mc_U",
-      "GWL6CfFNfEg",
-      "mNtuYgrI6Gk"
+      "eLhJnFccTCU",
+      "KPD7KVzQaHI",
+      "1yLMxCICq60",
+      "Kc2kFk5M9x4",
+      "FaakDBgfJ7I",
+      "nfbEzfudb9w",
+      "GWYHcmRNwPE",
+      "fW7cG0apZwU",
+      "zum_y4kJO0Q",
+      "6BJokXg8eLE",
+      "L9hwGZFPSmw",
+      "_lUiJsnGXh8",
+      "TO_lLb8pI84",
+      "GZ-Gw-i60Bc",
+      "iKFZLrWPP4k",
+      "l_lblj8Cq0o",
+      "YQH6OimMN6g",
+      "PPMwCsDpd0o"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

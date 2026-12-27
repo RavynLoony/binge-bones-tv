@@ -3619,9 +3619,9 @@
     "videoIds": [
       "qkN5tJuBbOE"
     ],
-    "date": "1946-12-31",
-    "source": "https://catalog.afi.com/Film/24771-DUEL-IN-THE-SUN",
-    "checkedAt": "2026-12-27T17:37:30.000Z"
+    "date": null,
+    "source": null,
+    "checkedAt": "2026-12-27T18:20:51.795Z"
   },
   {
     "id": 370,
@@ -3631,7 +3631,7 @@
     ],
     "date": "1948-12-29",
     "source": "https://catalog.afi.com/Film/25915-THE-FAR-FRONTIER",
-    "checkedAt": "2026-12-27T17:54:30.000Z"
+    "checkedAt": "2026-12-27T18:20:51.795Z"
   },
   {
     "id": 371,
@@ -3640,7 +3640,7 @@
       "h0QdYygqdaU"
     ],
     "date": "1949-12-29",
-    "source": "https://www.classic-tv.com/watch/the-lone-ranger/s1-e16-cannonball-mckay",
-    "checkedAt": "2026-12-27T18:04:10.000Z"
+    "source": "https://ctva.biz/US/Western/LoneRanger_pt1_(1949-52)_ClaytonMoore.htm",
+    "checkedAt": "2026-12-27T18:20:51.795Z"
   }
 ]

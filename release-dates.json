@@ -3622,5 +3622,15 @@
     "date": "1946-12-31",
     "source": "https://catalog.afi.com/Film/24771-DUEL-IN-THE-SUN",
     "checkedAt": "2026-12-27T17:37:30.000Z"
+  },
+  {
+    "id": 370,
+    "title": "The Far Frontier (1948)",
+    "videoIds": [
+      "89-KvC7iJBc"
+    ],
+    "date": "1948-12-29",
+    "source": "https://catalog.afi.com/Film/25915-THE-FAR-FRONTIER",
+    "checkedAt": "2026-12-27T17:54:30.000Z"
   }
 ]

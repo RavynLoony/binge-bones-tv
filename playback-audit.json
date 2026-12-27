@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T03:18:49.026Z",
+  "updatedAt": "2026-12-27T04:14:42.436Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -646,7 +646,7 @@
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
-      "checkedAt": "2026-12-27T03:17:53.941Z",
+      "checkedAt": "2026-12-27T04:13:44.735Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -659,11 +659,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.917Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "Dsl42sS_V2w": {
       "title": "Inspector Chocolate (1986)",
-      "checkedAt": "2026-12-27T03:17:53.929Z",
+      "checkedAt": "2026-12-27T04:13:44.723Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -676,7 +676,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.428Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
@@ -1020,7 +1020,7 @@
     },
     "qkm4JYSzE70": {
       "title": "Highlander: See No Evil (1992) (S01E11)",
-      "checkedAt": "2026-12-26T18:21:04.943Z",
+      "checkedAt": "2026-12-27T04:13:49.199Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1033,7 +1033,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.521Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
@@ -3463,7 +3463,7 @@
     },
     "Rt6ETe753is": {
       "title": "Shaun the Sheep: Fruit and Nuts (2014) (S04E30)",
-      "checkedAt": "2026-12-26T08:17:30.921Z",
+      "checkedAt": "2026-12-27T04:13:49.343Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3474,11 +3474,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:30.921Z",
+      "metadataRefreshes": 1
     },
     "bN0Y3GuR-9A": {
       "title": "Torpedo Alley (1952)",
-      "checkedAt": "2026-12-26T08:17:31.112Z",
+      "checkedAt": "2026-12-27T04:13:50.064Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3489,11 +3491,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:31.112Z",
+      "metadataRefreshes": 1
     },
     "Bknt00olZ0Q": {
       "title": "The Late Late Show with Craig Ferguson: Final Show (2014) (S11E73)",
-      "checkedAt": "2026-12-26T08:17:31.988Z",
+      "checkedAt": "2026-12-27T04:13:50.540Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3504,11 +3508,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:31.988Z",
+      "metadataRefreshes": 1
     },
     "a9THmo2xBkk": {
       "title": "Haggada Kone: End of the Rope (2014)",
-      "checkedAt": "2026-12-26T08:17:32.126Z",
+      "checkedAt": "2026-12-27T04:13:51.037Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3519,11 +3525,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T08:17:32.126Z",
+      "metadataRefreshes": 1
     },
     "6-A4zT8wp8E": {
       "title": "The Unfixable Thought Machine: Health Reminder 3 (2014)",
-      "checkedAt": "2026-12-26T09:13:04.606Z",
+      "checkedAt": "2026-12-27T04:13:51.523Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3534,11 +3542,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:04.606Z",
+      "metadataRefreshes": 1
     },
     "mwzH7eSOwAc": {
       "title": "Death Battle: Kirby VS Majin Buu (2014) (S02E15)",
-      "checkedAt": "2026-12-26T09:13:04.615Z",
+      "checkedAt": "2026-12-27T04:13:51.966Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3549,11 +3559,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:04.615Z",
+      "metadataRefreshes": 1
     },
     "NFEtS2XaVaE": {
       "title": "The Next Step: What Are You Waiting For? (2014) (S02E31)",
-      "checkedAt": "2026-12-26T09:13:08.219Z",
+      "checkedAt": "2026-12-27T04:13:52.403Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3564,11 +3576,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:08.219Z",
+      "metadataRefreshes": 1
     },
     "Ys1CgqrhT7k": {
       "title": "Chivalry of a Failed Knight: Another One: Uncrowned Sword King II (2015) (S01E12)",
-      "checkedAt": "2026-12-26T09:13:08.497Z",
+      "checkedAt": "2026-12-27T04:13:52.848Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3579,11 +3593,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:08.497Z",
+      "metadataRefreshes": 1
     },
     "_iWp3TUDZA0": {
       "title": "Mariah Carey's Merriest Christmas (2015)",
-      "checkedAt": "2026-12-26T09:13:09.227Z",
+      "checkedAt": "2026-12-27T04:13:53.363Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3594,11 +3610,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:09.227Z",
+      "metadataRefreshes": 1
     },
     "rtJVRleZHJk": {
       "title": "Bad Game Cover Art: Scrapyard Dog (2015) (S01E19)",
-      "checkedAt": "2026-12-26T09:13:09.454Z",
+      "checkedAt": "2026-12-27T04:13:54.063Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3609,11 +3627,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:09.454Z",
+      "metadataRefreshes": 1
     },
     "LYKwaoQNQxU": {
       "title": "Eiga Youkai wocchi: Enma daiou to 5-tsu no monogataridanyan! (2015)",
-      "checkedAt": "2026-12-26T09:13:10.113Z",
+      "checkedAt": "2026-12-27T04:13:54.303Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3624,11 +3644,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:10.113Z",
+      "metadataRefreshes": 1
     },
     "ln96dfTnbeQ": {
       "title": "Taskara (2015)",
-      "checkedAt": "2026-12-26T09:13:10.508Z",
+      "checkedAt": "2026-12-27T04:13:55.076Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3639,11 +3661,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:10.508Z",
+      "metadataRefreshes": 1
     },
     "ddB_E46XG7k": {
       "title": "Thunderbirds Are Go: Comet Chasers (2016) (S01E21)",
-      "checkedAt": "2026-12-26T09:13:11.026Z",
+      "checkedAt": "2026-12-27T04:13:55.344Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3654,11 +3678,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:11.026Z",
+      "metadataRefreshes": 1
     },
     "yAyNEj3mc_U": {
       "title": "Hunting Hitler: Friends in High Places (2015) (S01E07)",
-      "checkedAt": "2026-12-26T09:13:11.490Z",
+      "checkedAt": "2026-12-27T04:13:56.229Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3669,11 +3695,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:11.490Z",
+      "metadataRefreshes": 1
     },
     "ug0XQ06a10Y": {
       "title": "Imagine: John Lennon 75th Birthday Concert (2015)",
-      "checkedAt": "2026-12-26T09:13:11.937Z",
+      "checkedAt": "2026-12-27T04:13:56.274Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3684,11 +3712,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:11.937Z",
+      "metadataRefreshes": 1
     },
     "mNtuYgrI6Gk": {
       "title": "Double Mommy (2016)",
-      "checkedAt": "2026-12-26T09:13:12.386Z",
+      "checkedAt": "2026-12-27T04:13:57.337Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3699,11 +3729,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:12.386Z",
+      "metadataRefreshes": 1
     },
     "GWL6CfFNfEg": {
       "title": "Risky Drinking (2016)",
-      "checkedAt": "2026-12-26T09:13:13.002Z",
+      "checkedAt": "2026-12-27T04:13:57.551Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3714,7 +3746,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T09:13:13.002Z",
+      "metadataRefreshes": 1
     },
     "KPD7KVzQaHI": {
       "title": "Irresponsible (2016)",
@@ -5496,51 +5530,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T03:18:49.026Z",
+    "checkedAt": "2026-12-27T04:14:42.436Z",
     "uploads": [
-      "Dsl42sS_V2w",
       "eNfTUctQYOI",
-      "Z4xKgFUAwu8",
-      "0uW9qG_sXXE",
-      "OFNGlXuk-9Q",
-      "kFh6c_CwdBg",
-      "hpVV2X2fI8k",
-      "lf1WQLy5J0A",
-      "-FCOjeHru6s",
-      "OwGDVMptn8k",
-      "GNolxn9CjBQ",
-      "cP6VqB4klpQ",
-      "nXuqqy2ZWdE",
-      "DRAlK2TaTLk",
-      "FV8pas46V64",
-      "sBmlLKzMA_s",
-      "fr5A3UTD2h4",
-      "m3Qhrs_Uh1c",
-      "qJqgvLPTol0",
-      "qk7DT43hwFw"
+      "Dsl42sS_V2w",
+      "qkm4JYSzE70",
+      "Rt6ETe753is",
+      "bN0Y3GuR-9A",
+      "Bknt00olZ0Q",
+      "a9THmo2xBkk",
+      "6-A4zT8wp8E",
+      "mwzH7eSOwAc",
+      "NFEtS2XaVaE",
+      "Ys1CgqrhT7k",
+      "_iWp3TUDZA0",
+      "rtJVRleZHJk",
+      "LYKwaoQNQxU",
+      "ddB_E46XG7k",
+      "ln96dfTnbeQ",
+      "ug0XQ06a10Y",
+      "yAyNEj3mc_U",
+      "GWL6CfFNfEg",
+      "mNtuYgrI6Gk"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "Dsl42sS_V2w",
       "eNfTUctQYOI",
-      "Z4xKgFUAwu8",
-      "0uW9qG_sXXE",
-      "OFNGlXuk-9Q",
-      "kFh6c_CwdBg",
-      "hpVV2X2fI8k",
-      "lf1WQLy5J0A",
-      "-FCOjeHru6s",
-      "OwGDVMptn8k",
-      "GNolxn9CjBQ",
-      "cP6VqB4klpQ",
-      "nXuqqy2ZWdE",
-      "DRAlK2TaTLk",
-      "FV8pas46V64",
-      "sBmlLKzMA_s",
-      "fr5A3UTD2h4",
-      "m3Qhrs_Uh1c",
-      "qJqgvLPTol0",
-      "qk7DT43hwFw"
+      "Dsl42sS_V2w",
+      "qkm4JYSzE70",
+      "Rt6ETe753is",
+      "bN0Y3GuR-9A",
+      "Bknt00olZ0Q",
+      "a9THmo2xBkk",
+      "6-A4zT8wp8E",
+      "mwzH7eSOwAc",
+      "NFEtS2XaVaE",
+      "Ys1CgqrhT7k",
+      "_iWp3TUDZA0",
+      "rtJVRleZHJk",
+      "LYKwaoQNQxU",
+      "ddB_E46XG7k",
+      "ln96dfTnbeQ",
+      "ug0XQ06a10Y",
+      "yAyNEj3mc_U",
+      "GWL6CfFNfEg",
+      "mNtuYgrI6Gk"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T20:16:57.307Z",
+  "updatedAt": "2026-12-27T21:19:43.987Z",
   "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 335,
     "activeUploadsAttempted": 329,
-    "metadataAllowed": 329,
+    "metadataAllowed": 309,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 331,
@@ -616,11 +616,11 @@
     },
     "AUmtjuVznfM": {
       "title": "The Colbys: A House Divided (1985) (S01E06)",
-      "checkedAt": "2026-12-27T01:18:17.067Z",
+      "checkedAt": "2026-12-27T21:17:56.463Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/AUmtjuVznfM",
         "watchUrl": "https://www.youtube.com/watch?v=AUmtjuVznfM"
       },
@@ -629,7 +629,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:44.908Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T01:18:17.067Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/AUmtjuVznfM",
+        "watchUrl": "https://www.youtube.com/watch?v=AUmtjuVznfM"
+      }
     },
     "Dkkk9mRPp5w": {
       "title": "Hyper Sapien: People from Another Star (1986)",
@@ -977,11 +984,11 @@
     },
     "iKDIxs7zQoc": {
       "title": "Saviour of the Soul (1991)",
-      "checkedAt": "2026-12-27T20:15:43.508Z",
+      "checkedAt": "2026-12-27T21:17:46.211Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/iKDIxs7zQoc",
         "watchUrl": "https://www.youtube.com/watch?v=iKDIxs7zQoc"
       },
@@ -990,15 +997,30 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:33.795Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T20:15:43.508Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/iKDIxs7zQoc",
+        "watchUrl": "https://www.youtube.com/watch?v=iKDIxs7zQoc"
+      },
+      "lastAvailabilityDiagnostic": {
+        "checkedAt": "2026-12-27T21:19:43.987Z",
+        "http": 200,
+        "playabilityStatus": "LOGIN_REQUIRED",
+        "reason": "Sign in to confirm you’re not a bot",
+        "matchingVideoDetails": false,
+        "conclusion": "Testing blocked by YouTube bot verification; not a confirmed unavailable upload."
+      }
     },
     "-rwN_-yx7Jo": {
       "title": "Silk Stalkings: Hardcopy (1991) (S01E07)",
-      "checkedAt": "2026-12-27T14:17:59.754Z",
+      "checkedAt": "2026-12-27T21:17:50.959Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/-rwN_-yx7Jo",
         "watchUrl": "https://www.youtube.com/watch?v=-rwN_-yx7Jo"
       },
@@ -1007,15 +1029,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.612Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T14:17:59.754Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/-rwN_-yx7Jo",
+        "watchUrl": "https://www.youtube.com/watch?v=-rwN_-yx7Jo"
+      }
     },
     "Xj2IaCHiOOw": {
       "title": "Marcellino (1991)",
-      "checkedAt": "2026-12-27T20:15:43.514Z",
+      "checkedAt": "2026-12-27T21:17:46.232Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/Xj2IaCHiOOw",
         "watchUrl": "https://www.youtube.com/watch?v=Xj2IaCHiOOw"
       },
@@ -1024,15 +1053,30 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.264Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T20:15:43.514Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Xj2IaCHiOOw",
+        "watchUrl": "https://www.youtube.com/watch?v=Xj2IaCHiOOw"
+      },
+      "lastAvailabilityDiagnostic": {
+        "checkedAt": "2026-12-27T21:19:43.987Z",
+        "http": 200,
+        "playabilityStatus": "LOGIN_REQUIRED",
+        "reason": "Sign in to confirm you’re not a bot",
+        "matchingVideoDetails": false,
+        "conclusion": "Testing blocked by YouTube bot verification; not a confirmed unavailable upload."
+      }
     },
     "_bTRq-hEj0E": {
       "title": "The Moon Warriors (1992)",
-      "checkedAt": "2026-12-27T14:18:00.159Z",
+      "checkedAt": "2026-12-27T21:17:51.818Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/_bTRq-hEj0E",
         "watchUrl": "https://www.youtube.com/watch?v=_bTRq-hEj0E"
       },
@@ -1041,7 +1085,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.668Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T14:18:00.159Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/_bTRq-hEj0E",
+        "watchUrl": "https://www.youtube.com/watch?v=_bTRq-hEj0E"
+      }
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
@@ -1113,11 +1164,11 @@
     },
     "u5iG4PCQEk0": {
       "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
-      "checkedAt": "2026-12-27T14:17:56.429Z",
+      "checkedAt": "2026-12-27T21:17:50.838Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/u5iG4PCQEk0",
         "watchUrl": "https://www.youtube.com/watch?v=u5iG4PCQEk0"
       },
@@ -1126,7 +1177,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:38.175Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T14:17:56.429Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/u5iG4PCQEk0",
+        "watchUrl": "https://www.youtube.com/watch?v=u5iG4PCQEk0"
+      }
     },
     "O1r0ARstcSc": {
       "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
@@ -1198,11 +1256,11 @@
     },
     "gozOHoiHles": {
       "title": "One Christmas (1994)",
-      "checkedAt": "2026-12-27T15:14:43.776Z",
+      "checkedAt": "2026-12-27T21:17:52.226Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/gozOHoiHles",
         "watchUrl": "https://www.youtube.com/watch?v=gozOHoiHles"
       },
@@ -1211,15 +1269,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.710Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:43.776Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/gozOHoiHles",
+        "watchUrl": "https://www.youtube.com/watch?v=gozOHoiHles"
+      }
     },
     "KgYcDtUx4DI": {
       "title": "Magic Island (1995)",
-      "checkedAt": "2026-12-27T15:14:45.408Z",
+      "checkedAt": "2026-12-27T21:17:52.844Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/KgYcDtUx4DI",
         "watchUrl": "https://www.youtube.com/watch?v=KgYcDtUx4DI"
       },
@@ -1228,15 +1293,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:40.498Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:45.408Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/KgYcDtUx4DI",
+        "watchUrl": "https://www.youtube.com/watch?v=KgYcDtUx4DI"
+      }
     },
     "nE2ld66WpTA": {
       "title": "NewsRadio: The Cane (1995) (S02E09)",
-      "checkedAt": "2026-12-27T15:14:45.766Z",
+      "checkedAt": "2026-12-27T21:17:53.250Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/nE2ld66WpTA",
         "watchUrl": "https://www.youtube.com/watch?v=nE2ld66WpTA"
       },
@@ -1245,15 +1317,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:40.613Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:45.766Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/nE2ld66WpTA",
+        "watchUrl": "https://www.youtube.com/watch?v=nE2ld66WpTA"
+      }
     },
     "qCNa123eAK0": {
       "title": "NewsRadio: Xmas Story (1995) (S02E10)",
-      "checkedAt": "2026-12-27T15:14:46.191Z",
+      "checkedAt": "2026-12-27T21:17:53.808Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/qCNa123eAK0",
         "watchUrl": "https://www.youtube.com/watch?v=qCNa123eAK0"
       },
@@ -1262,15 +1341,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:41.436Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:46.191Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qCNa123eAK0",
+        "watchUrl": "https://www.youtube.com/watch?v=qCNa123eAK0"
+      }
     },
     "sf9Jze81Exo": {
       "title": "Facciamo paradiso (1995)",
-      "checkedAt": "2026-12-27T15:14:46.609Z",
+      "checkedAt": "2026-12-27T21:17:54.340Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/sf9Jze81Exo",
         "watchUrl": "https://www.youtube.com/watch?v=sf9Jze81Exo"
       },
@@ -1279,15 +1365,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:41.576Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:46.609Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/sf9Jze81Exo",
+        "watchUrl": "https://www.youtube.com/watch?v=sf9Jze81Exo"
+      }
     },
     "j_Fv1JSxEUk": {
       "title": "The Thin Blue Line: Road Rage (1996) (S02E06)",
-      "checkedAt": "2026-12-27T15:14:46.982Z",
+      "checkedAt": "2026-12-27T21:17:54.849Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/j_Fv1JSxEUk",
         "watchUrl": "https://www.youtube.com/watch?v=j_Fv1JSxEUk"
       },
@@ -1296,15 +1389,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:42.297Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:46.982Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/j_Fv1JSxEUk",
+        "watchUrl": "https://www.youtube.com/watch?v=j_Fv1JSxEUk"
+      }
     },
     "aAJCyyx-Puo": {
       "title": "Forensic Files: Raw Terror (1996) (S01E13)",
-      "checkedAt": "2026-12-27T15:14:47.366Z",
+      "checkedAt": "2026-12-27T21:17:55.387Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/aAJCyyx-Puo",
         "watchUrl": "https://www.youtube.com/watch?v=aAJCyyx-Puo"
       },
@@ -1313,15 +1413,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:42.494Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:47.366Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/aAJCyyx-Puo",
+        "watchUrl": "https://www.youtube.com/watch?v=aAJCyyx-Puo"
+      }
     },
     "bzP9II7Lj3M": {
       "title": "Kommissar Rex: Warum starb Romeo (1996) (S03E09)",
-      "checkedAt": "2026-12-27T15:14:47.919Z",
+      "checkedAt": "2026-12-27T21:17:55.976Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/bzP9II7Lj3M",
         "watchUrl": "https://www.youtube.com/watch?v=bzP9II7Lj3M"
       },
@@ -1330,7 +1437,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.297Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:47.919Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/bzP9II7Lj3M",
+        "watchUrl": "https://www.youtube.com/watch?v=bzP9II7Lj3M"
+      }
     },
     "KXUWnGL_Kcc": {
       "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
@@ -2693,11 +2807,11 @@
     },
     "qkEpuOyaJvo": {
       "title": "Ruby Gentry (1952)",
-      "checkedAt": "2026-12-27T01:18:27.591Z",
+      "checkedAt": "2026-12-27T21:17:57.221Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/qkEpuOyaJvo",
         "watchUrl": "https://www.youtube.com/watch?v=qkEpuOyaJvo"
       },
@@ -2706,7 +2820,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:59.989Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T01:18:27.591Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qkEpuOyaJvo",
+        "watchUrl": "https://www.youtube.com/watch?v=qkEpuOyaJvo"
+      }
     },
     "eepGHKMdcLg": {
       "title": "The Worst Week of My Life: The Worst Christmas of My Life: Part 1 (2006) (S03E01)",
@@ -2727,11 +2848,11 @@
     },
     "jTScUYJeNDM": {
       "title": "Fröhliche Weihnachten (2007)",
-      "checkedAt": "2026-12-27T01:18:28.013Z",
+      "checkedAt": "2026-12-27T21:17:57.467Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/jTScUYJeNDM",
         "watchUrl": "https://www.youtube.com/watch?v=jTScUYJeNDM"
       },
@@ -2740,15 +2861,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:01.064Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T01:18:28.013Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/jTScUYJeNDM",
+        "watchUrl": "https://www.youtube.com/watch?v=jTScUYJeNDM"
+      }
     },
     "w4cEG2Vl8iM": {
       "title": "Biography: The Monkees (2007) (S21E30)",
-      "checkedAt": "2026-12-27T01:18:28.523Z",
+      "checkedAt": "2026-12-27T21:17:58.325Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/w4cEG2Vl8iM",
         "watchUrl": "https://www.youtube.com/watch?v=w4cEG2Vl8iM"
       },
@@ -2757,15 +2885,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:01.111Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T01:18:28.523Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/w4cEG2Vl8iM",
+        "watchUrl": "https://www.youtube.com/watch?v=w4cEG2Vl8iM"
+      }
     },
     "tqqhZ8Fsseg": {
       "title": "Masha and the Bear: Pilot (2007) (S01E00)",
-      "checkedAt": "2026-12-27T01:18:29.068Z",
+      "checkedAt": "2026-12-27T21:17:58.803Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/tqqhZ8Fsseg",
         "watchUrl": "https://www.youtube.com/watch?v=tqqhZ8Fsseg"
       },
@@ -2774,15 +2909,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:02.091Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T01:18:29.068Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/tqqhZ8Fsseg",
+        "watchUrl": "https://www.youtube.com/watch?v=tqqhZ8Fsseg"
+      }
     },
     "lPArheJqTCI": {
       "title": "MonsterQuest: Gigantic Killer Fish (2007) (S01E08)",
-      "checkedAt": "2026-12-27T01:18:29.587Z",
+      "checkedAt": "2026-12-27T21:17:59.402Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/lPArheJqTCI",
         "watchUrl": "https://www.youtube.com/watch?v=lPArheJqTCI"
       },
@@ -2791,15 +2933,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:02.176Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T01:18:29.587Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/lPArheJqTCI",
+        "watchUrl": "https://www.youtube.com/watch?v=lPArheJqTCI"
+      }
     },
     "8R3GDqqJWA0": {
       "title": "The Making of Dr. Horrible’s Sing-Along Blog (2008)",
-      "checkedAt": "2026-12-27T01:18:30.057Z",
+      "checkedAt": "2026-12-27T21:17:59.916Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/8R3GDqqJWA0",
         "watchUrl": "https://www.youtube.com/watch?v=8R3GDqqJWA0"
       },
@@ -2808,7 +2957,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:13:03.031Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T01:18:30.057Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/8R3GDqqJWA0",
+        "watchUrl": "https://www.youtube.com/watch?v=8R3GDqqJWA0"
+      }
     },
     "MNNpjBtu1W0": {
       "title": "Il cosmo sul comò (2008)",
@@ -5926,54 +6082,63 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T20:16:57.307Z",
+    "checkedAt": "2026-12-27T21:19:43.987Z",
     "uploads": [
       "iKDIxs7zQoc",
       "Xj2IaCHiOOw",
-      "Ivq1iiJx0XU",
-      "Z7BnmjE8y70",
-      "wGv2BF7UGkE",
-      "hxtS6dxFOKQ",
-      "g-_xOD-bxSQ",
-      "NMEL1C-FuUE",
-      "BgcU8wj9E30",
-      "1ovcyF_ynJs",
-      "g8TufQ0WWrU",
-      "iPsKkHcCTA4",
-      "ZF0uFIrWZLM",
-      "TUSNzqqLFT0",
-      "zGtmOsMv_2o",
-      "elVF7oG0pQs",
-      "ufMf7XgcR80",
-      "kIN8qlIzIQk",
-      "Prd4TDBjgCc",
-      "eepGHKMdcLg"
+      "u5iG4PCQEk0",
+      "-rwN_-yx7Jo",
+      "_bTRq-hEj0E",
+      "gozOHoiHles",
+      "KgYcDtUx4DI",
+      "nE2ld66WpTA",
+      "qCNa123eAK0",
+      "sf9Jze81Exo",
+      "j_Fv1JSxEUk",
+      "aAJCyyx-Puo",
+      "bzP9II7Lj3M",
+      "AUmtjuVznfM",
+      "qkEpuOyaJvo",
+      "jTScUYJeNDM",
+      "w4cEG2Vl8iM",
+      "tqqhZ8Fsseg",
+      "lPArheJqTCI",
+      "8R3GDqqJWA0"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "iKDIxs7zQoc",
       "Xj2IaCHiOOw",
-      "Ivq1iiJx0XU",
-      "Z7BnmjE8y70",
-      "wGv2BF7UGkE",
-      "hxtS6dxFOKQ",
-      "g-_xOD-bxSQ",
-      "NMEL1C-FuUE",
-      "BgcU8wj9E30",
-      "1ovcyF_ynJs",
-      "g8TufQ0WWrU",
-      "iPsKkHcCTA4",
-      "ZF0uFIrWZLM",
-      "TUSNzqqLFT0",
-      "zGtmOsMv_2o",
-      "elVF7oG0pQs",
-      "ufMf7XgcR80",
-      "kIN8qlIzIQk",
-      "Prd4TDBjgCc",
-      "eepGHKMdcLg"
+      "u5iG4PCQEk0",
+      "-rwN_-yx7Jo",
+      "_bTRq-hEj0E",
+      "gozOHoiHles",
+      "KgYcDtUx4DI",
+      "nE2ld66WpTA",
+      "qCNa123eAK0",
+      "sf9Jze81Exo",
+      "j_Fv1JSxEUk",
+      "aAJCyyx-Puo",
+      "bzP9II7Lj3M",
+      "AUmtjuVznfM",
+      "qkEpuOyaJvo",
+      "jTScUYJeNDM",
+      "w4cEG2Vl8iM",
+      "tqqhZ8Fsseg",
+      "lPArheJqTCI",
+      "8R3GDqqJWA0"
     ],
     "availabilityOnly": true,
-    "visualLimitation": "Availability metadata only. The Chromium runtime and Playwright browser executable are absent. Prior cloud-browser testing was inconclusive. No new changing visible frames were gathered. Prior visual evidence, owner-requested retirements and confirmed failures are preserved."
+    "availabilityLimitation": {
+      "unverifiedUploads": 20,
+      "reason": "All 20 uploads returned no matching watch-page video metadata after a positive embed preview. Direct diagnostics for the current and next uploads returned LOGIN_REQUIRED with bot verification. These are inconclusive checks, not confirmed source failures.",
+      "diagnosedUploads": [
+        "iKDIxs7zQoc",
+        "Xj2IaCHiOOw"
+      ],
+      "priorPositiveEvidencePreserved": true
+    },
+    "visualLimitation": "No new changing visible frames were gathered. The local Chromium runtime and Playwright browser executable are absent. Prior visual evidence, owner-requested retirements and confirmed failures are preserved."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-27T20:06:05.708Z"

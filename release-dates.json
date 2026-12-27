@@ -3652,5 +3652,45 @@
     "date": "1958-12-29",
     "source": "https://oregonnews.uoregon.edu/lccn/sn85042472/1958-12-29/ed-1/seq-17/ocr/",
     "checkedAt": "2026-12-27T19:21:37.821Z"
+  },
+  {
+    "id": 373,
+    "title": "Bonanza (1959) S1E15: The Last Hunt",
+    "videoIds": [
+      "V9YI4oNxcQE"
+    ],
+    "date": "1959-12-19",
+    "source": "https://www.tvmaze.com/episodes/285937/bonanza-1x15-the-last-hunt",
+    "checkedAt": "2026-12-27T23:26:27.335Z"
+  },
+  {
+    "id": 374,
+    "title": "One Step Beyond (1959) S2E15: The Hand",
+    "videoIds": [
+      "NLbe1aniYV0"
+    ],
+    "date": "1959-12-29",
+    "source": "https://www.tvmaze.com/episodes/842616/one-step-beyond-2x15-the-hand",
+    "checkedAt": "2026-12-27T23:26:27.335Z"
+  },
+  {
+    "id": 375,
+    "title": "The Rifleman (1959) S2E14: The Surveyors",
+    "videoIds": [
+      "sRogwoV6Gzg"
+    ],
+    "date": "1959-12-29",
+    "source": "https://www.tvmaze.com/episodes/250345/the-rifleman-2x14-surveyors",
+    "checkedAt": "2026-12-27T23:26:27.335Z"
+  },
+  {
+    "id": 376,
+    "title": "The Life and Legend of Wyatt Earp (1959) S5E18: Wells Fargo Calling Marshal Earp",
+    "videoIds": [
+      "F1a5nGy6XM4"
+    ],
+    "date": "1959-12-29",
+    "source": "https://tv.apple.com/us/episode/wells-fargo-calling-marshal-earp/umc.cmc.22xuum2g4aybeas1fc97pmbrx?showId=umc.cmc.6vgfxeara1vzakzu57su9dxik",
+    "checkedAt": "2026-12-27T23:26:27.335Z"
   }
 ]

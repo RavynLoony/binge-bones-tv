@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T20:06:05.708Z",
-  "activeUploadsAtCheck": 330,
+  "updatedAt": "2026-12-27T20:16:57.307Z",
+  "activeUploadsAtCheck": 329,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
   "exclusions": {
@@ -20,8 +20,8 @@
   },
   "coverage": {
     "attemptedUploads": 335,
-    "activeUploadsAttempted": 330,
-    "metadataAllowed": 330,
+    "activeUploadsAttempted": 329,
+    "metadataAllowed": 329,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 331,
@@ -977,7 +977,7 @@
     },
     "iKDIxs7zQoc": {
       "title": "Saviour of the Soul (1991)",
-      "checkedAt": "2026-12-27T14:17:58.998Z",
+      "checkedAt": "2026-12-27T20:15:43.508Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -990,7 +990,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:33.795Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "-rwN_-yx7Jo": {
       "title": "Silk Stalkings: Hardcopy (1991) (S01E07)",
@@ -1011,7 +1011,7 @@
     },
     "Xj2IaCHiOOw": {
       "title": "Marcellino (1991)",
-      "checkedAt": "2026-12-27T14:17:59.234Z",
+      "checkedAt": "2026-12-27T20:15:43.514Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1024,7 +1024,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:34.264Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "_bTRq-hEj0E": {
       "title": "The Moon Warriors (1992)",
@@ -2404,7 +2404,7 @@
     },
     "Z7BnmjE8y70": {
       "title": "Totò Sapore: The Pizza Story (2003)",
-      "checkedAt": "2026-12-27T00:16:45.769Z",
+      "checkedAt": "2026-12-27T20:15:47.016Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2417,11 +2417,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:52.325Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Ivq1iiJx0XU": {
       "title": "Satyam (2003)",
-      "checkedAt": "2026-12-27T00:16:45.782Z",
+      "checkedAt": "2026-12-27T20:15:47.150Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2434,11 +2434,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:53.174Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "hxtS6dxFOKQ": {
       "title": "Le lion (2003)",
-      "checkedAt": "2026-12-27T00:16:46.710Z",
+      "checkedAt": "2026-12-27T20:15:48.086Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2451,11 +2451,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:53.462Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "wGv2BF7UGkE": {
       "title": "Miracles: The Letter (2003) (S01E12)",
-      "checkedAt": "2026-12-27T00:16:46.938Z",
+      "checkedAt": "2026-12-27T20:15:48.119Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2468,11 +2468,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:54.191Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "g-_xOD-bxSQ": {
       "title": "Agatha Christie's Marple: The Murder at the Vicarage (2004) (S01E02)",
-      "checkedAt": "2026-12-27T00:16:47.719Z",
+      "checkedAt": "2026-12-27T20:15:49.116Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2485,11 +2485,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:54.460Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "NMEL1C-FuUE": {
       "title": "The Venture Bros.: A Very Venture Christmas (2004) (S01E14)",
-      "checkedAt": "2026-12-27T00:16:47.902Z",
+      "checkedAt": "2026-12-27T20:15:49.232Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2502,11 +2502,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:55.236Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "BgcU8wj9E30": {
       "title": "Totally Spies!: Super Nerd Much? (2004) (S03E10)",
-      "checkedAt": "2026-12-27T00:16:48.977Z",
+      "checkedAt": "2026-12-27T20:15:50.109Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2519,11 +2519,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:55.494Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "g8TufQ0WWrU": {
       "title": "His and Her Christmas (2005)",
-      "checkedAt": "2026-12-27T00:16:49.997Z",
+      "checkedAt": "2026-12-27T20:15:51.125Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2536,11 +2536,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:52.739Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "1ovcyF_ynJs": {
       "title": "The Master and Margarita (2005)",
-      "checkedAt": "2026-12-27T00:16:49.051Z",
+      "checkedAt": "2026-12-27T20:15:50.189Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2553,11 +2553,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:52.729Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "iPsKkHcCTA4": {
       "title": "The Deader the Better (2005)",
-      "checkedAt": "2026-12-27T00:16:50.295Z",
+      "checkedAt": "2026-12-27T20:15:51.228Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2570,11 +2570,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:56.076Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ZF0uFIrWZLM": {
       "title": "Il mio amico Babbo Natale (2005)",
-      "checkedAt": "2026-12-27T00:16:50.939Z",
+      "checkedAt": "2026-12-27T20:15:52.114Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2587,11 +2587,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:56.113Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "TUSNzqqLFT0": {
       "title": "The Story of Fairytale of New York (2005)",
-      "checkedAt": "2026-12-27T00:16:51.355Z",
+      "checkedAt": "2026-12-27T20:15:52.209Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2604,11 +2604,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:56.985Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "zGtmOsMv_2o": {
       "title": "Zwei Weihnachtshunde (2005)",
-      "checkedAt": "2026-12-27T00:16:52.038Z",
+      "checkedAt": "2026-12-27T20:15:53.099Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2621,11 +2621,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:57.052Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "elVF7oG0pQs": {
       "title": "Kanye West: Heard 'Em Say, Version 1 (2005)",
-      "checkedAt": "2026-12-27T00:16:52.420Z",
+      "checkedAt": "2026-12-27T20:15:53.276Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2638,11 +2638,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:57.947Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "kIN8qlIzIQk": {
       "title": "Altered (2006)",
-      "checkedAt": "2026-12-27T00:16:52.957Z",
+      "checkedAt": "2026-12-27T20:15:54.140Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2655,11 +2655,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:58.018Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ufMf7XgcR80": {
       "title": "Ramsay's Kitchen Nightmares: Momma Cherri's Soul Food Shack Revisited (2006) (S04E06)",
-      "checkedAt": "2026-12-27T00:16:53.642Z",
+      "checkedAt": "2026-12-27T20:15:54.265Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2672,11 +2672,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:58.993Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Prd4TDBjgCc": {
       "title": "Reflections of Lady in the Water (2006)",
-      "checkedAt": "2026-12-27T00:16:54.144Z",
+      "checkedAt": "2026-12-27T20:15:55.244Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2689,7 +2689,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:59.030Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "qkEpuOyaJvo": {
       "title": "Ruby Gentry (1952)",
@@ -2710,7 +2710,7 @@
     },
     "eepGHKMdcLg": {
       "title": "The Worst Week of My Life: The Worst Christmas of My Life: Part 1 (2006) (S03E01)",
-      "checkedAt": "2026-12-27T00:16:54.669Z",
+      "checkedAt": "2026-12-27T20:15:55.313Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2723,7 +2723,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T06:12:59.961Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "jTScUYJeNDM": {
       "title": "Fröhliche Weihnachten (2007)",
@@ -5926,56 +5926,55 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T19:21:37.821Z",
+    "checkedAt": "2026-12-27T20:16:57.307Z",
     "uploads": [
-      "10OhW307yUs",
-      "QHeD-GsBoBk",
-      "5Z2_mCmzjVE",
-      "rQCjse6LJVk",
-      "-7oD6GmYibI",
-      "aiOBmyeWhn4",
-      "CKi1y03_apQ",
-      "doNxRIZj2rs",
-      "rxb5ibh6Hi0",
-      "rr5_aRm0wPw",
-      "xt53VWnZ-2U",
-      "YoEv8luV1JI",
-      "wHIbGyIOg8I",
-      "77PXoY_0Qeg",
-      "t2lvizCGRnw",
-      "Z4GkhlCCMGM",
-      "B7gRwSHLDGA",
-      "mts7nkbM8n8",
-      "8c9A9rKNzEo",
-      "SePQq1nFSm4"
+      "iKDIxs7zQoc",
+      "Xj2IaCHiOOw",
+      "Ivq1iiJx0XU",
+      "Z7BnmjE8y70",
+      "wGv2BF7UGkE",
+      "hxtS6dxFOKQ",
+      "g-_xOD-bxSQ",
+      "NMEL1C-FuUE",
+      "BgcU8wj9E30",
+      "1ovcyF_ynJs",
+      "g8TufQ0WWrU",
+      "iPsKkHcCTA4",
+      "ZF0uFIrWZLM",
+      "TUSNzqqLFT0",
+      "zGtmOsMv_2o",
+      "elVF7oG0pQs",
+      "ufMf7XgcR80",
+      "kIN8qlIzIQk",
+      "Prd4TDBjgCc",
+      "eepGHKMdcLg"
     ],
-    "newUploads": [
-      "10OhW307yUs"
-    ],
+    "newUploads": [],
     "refreshedUploads": [
-      "QHeD-GsBoBk",
-      "5Z2_mCmzjVE",
-      "rQCjse6LJVk",
-      "-7oD6GmYibI",
-      "aiOBmyeWhn4",
-      "CKi1y03_apQ",
-      "doNxRIZj2rs",
-      "rxb5ibh6Hi0",
-      "rr5_aRm0wPw",
-      "xt53VWnZ-2U",
-      "YoEv8luV1JI",
-      "wHIbGyIOg8I",
-      "77PXoY_0Qeg",
-      "t2lvizCGRnw",
-      "Z4GkhlCCMGM",
-      "B7gRwSHLDGA",
-      "mts7nkbM8n8",
-      "8c9A9rKNzEo",
-      "SePQq1nFSm4"
+      "iKDIxs7zQoc",
+      "Xj2IaCHiOOw",
+      "Ivq1iiJx0XU",
+      "Z7BnmjE8y70",
+      "wGv2BF7UGkE",
+      "hxtS6dxFOKQ",
+      "g-_xOD-bxSQ",
+      "NMEL1C-FuUE",
+      "BgcU8wj9E30",
+      "1ovcyF_ynJs",
+      "g8TufQ0WWrU",
+      "iPsKkHcCTA4",
+      "ZF0uFIrWZLM",
+      "TUSNzqqLFT0",
+      "zGtmOsMv_2o",
+      "elVF7oG0pQs",
+      "ufMf7XgcR80",
+      "kIN8qlIzIQk",
+      "Prd4TDBjgCc",
+      "eepGHKMdcLg"
     ],
     "availabilityOnly": true,
-    "visualLimitation": "Availability metadata only. The local Chromium launcher cannot start because /usr/lib/chromium/chromium is absent; Playwright also has no browser executable. The prior live cloud Chrome probe was inconclusive. No new changing visible frames were gathered. Prior visual and confirmed failure evidence is preserved."
+    "visualLimitation": "Availability metadata only. The Chromium runtime and Playwright browser executable are absent. Prior cloud-browser testing was inconclusive. No new changing visible frames were gathered. Prior visual evidence, owner-requested retirements and confirmed failures are preserved."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
-  "activeLineupEffectiveAt": "2026-12-27T20:01:33.176Z"
+  "activeLineupEffectiveAt": "2026-12-27T20:06:05.708Z"
 }

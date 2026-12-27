@@ -3612,5 +3612,15 @@
     "date": "1944-12-29",
     "source": "https://www.moviefone.com/movie/the-whispering-skull/1079999/main/",
     "checkedAt": "2026-12-27T17:20:49.818Z"
+  },
+  {
+    "id": 369,
+    "title": "Duel in the Sun (1946)",
+    "videoIds": [
+      "qkN5tJuBbOE"
+    ],
+    "date": "1946-12-31",
+    "source": "https://catalog.afi.com/Film/24771-DUEL-IN-THE-SUN",
+    "checkedAt": "2026-12-27T17:37:30.000Z"
   }
 ]

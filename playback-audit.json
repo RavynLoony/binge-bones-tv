@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T01:19:07.741Z",
+  "updatedAt": "2026-12-27T02:14:30.111Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -629,7 +629,7 @@
     },
     "Dkkk9mRPp5w": {
       "title": "Hyper Sapien: People from Another Star (1986)",
-      "checkedAt": "2026-12-27T01:18:17.053Z",
+      "checkedAt": "2026-12-27T02:13:29.897Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -642,11 +642,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.421Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
-      "checkedAt": "2026-12-26T23:15:19.778Z",
+      "checkedAt": "2026-12-27T02:13:29.883Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -659,7 +659,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.917Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Dsl42sS_V2w": {
       "title": "Inspector Chocolate (1986)",
@@ -2804,7 +2804,7 @@
     },
     "CktrsNANqjs": {
       "title": "Sicak (2008)",
-      "checkedAt": "2026-12-26T07:16:13.569Z",
+      "checkedAt": "2026-12-27T02:13:34.043Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2815,11 +2815,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:13.569Z",
+      "metadataRefreshes": 1
     },
     "Bct0SrG0dKE": {
       "title": "Sanctuary: Instinct (2008) (S01E11)",
-      "checkedAt": "2026-12-26T07:16:13.558Z",
+      "checkedAt": "2026-12-27T02:13:33.970Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2830,11 +2832,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:13.558Z",
+      "metadataRefreshes": 1
     },
     "nmjO1p9Oxrk": {
       "title": "Demi Lovato: La La Land (2008)",
-      "checkedAt": "2026-12-26T07:16:18.076Z",
+      "checkedAt": "2026-12-27T02:13:34.837Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2845,11 +2849,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:18.076Z",
+      "metadataRefreshes": 1
     },
     "3UaH6Jq7qKg": {
       "title": "Prophet Joseph: Episode #1.26 (2008) (S01E26)",
-      "checkedAt": "2026-12-26T07:16:18.239Z",
+      "checkedAt": "2026-12-27T02:13:35.015Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2860,11 +2866,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:18.239Z",
+      "metadataRefreshes": 1
     },
     "-UCOfo2n3y8": {
       "title": "Professor Layton and the Eternal Diva (2009)",
-      "checkedAt": "2026-12-26T07:16:19.016Z",
+      "checkedAt": "2026-12-27T02:13:35.804Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2875,11 +2883,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:19.016Z",
+      "metadataRefreshes": 1
     },
     "ZMKHbUnu7VI": {
       "title": "Naruto: The Cross Roads - Za kurosu rôzu (2009)",
-      "checkedAt": "2026-12-26T07:16:19.165Z",
+      "checkedAt": "2026-12-27T02:13:35.817Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2890,11 +2900,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:19.165Z",
+      "metadataRefreshes": 1
     },
     "-D5zgiD99d0": {
       "title": "Wakfu: Le Royaume Sadida (2009) (S01E19)",
-      "checkedAt": "2026-12-26T07:16:20.007Z",
+      "checkedAt": "2026-12-27T02:13:36.708Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2905,11 +2917,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:20.007Z",
+      "metadataRefreshes": 1
     },
     "I7rOwj4BJS0": {
       "title": "Power Rangers RPM: End Game (2009) (S01E30)",
-      "checkedAt": "2026-12-26T07:16:20.271Z",
+      "checkedAt": "2026-12-27T02:13:36.975Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2920,11 +2934,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:20.271Z",
+      "metadataRefreshes": 1
     },
     "yVbKH_RnvCo": {
       "title": "Power Rangers RPM: If Venjix Won (2009) (S01E29)",
-      "checkedAt": "2026-12-26T07:16:20.875Z",
+      "checkedAt": "2026-12-27T02:13:37.754Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2935,11 +2951,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:20.875Z",
+      "metadataRefreshes": 1
     },
     "n_edsw_uKQE": {
       "title": "Leverage: The San Lorenzo Job (2010) (S03E16)",
-      "checkedAt": "2026-12-26T07:16:21.202Z",
+      "checkedAt": "2026-12-27T02:13:38.013Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2950,11 +2968,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:21.202Z",
+      "metadataRefreshes": 1
     },
     "nS3um-L-3WM": {
       "title": "Leverage: The Big Bang Job (2010) (S03E15)",
-      "checkedAt": "2026-12-26T07:16:21.854Z",
+      "checkedAt": "2026-12-27T02:13:38.553Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2965,11 +2985,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:21.854Z",
+      "metadataRefreshes": 1
     },
     "lQlIhraqL7o": {
       "title": "The Lonely Island Feat. Akon: I Just Had Sex (2010)",
-      "checkedAt": "2026-12-26T07:16:22.097Z",
+      "checkedAt": "2026-12-27T02:13:38.860Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2980,7 +3002,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:22.097Z",
+      "metadataRefreshes": 1
     },
     "jzw6-gOni9I": {
       "title": "Okhotniki za karavanami (2010)",
@@ -3048,7 +3072,7 @@
     },
     "SZyoW8rUcN4": {
       "title": "Beyblade: Metal Fusion: The Wicked Peacock: Befall (2010) (S02E38)",
-      "checkedAt": "2026-12-26T07:16:22.815Z",
+      "checkedAt": "2026-12-27T02:13:39.419Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3059,11 +3083,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:22.815Z",
+      "metadataRefreshes": 1
     },
     "IBw8Jz7IwUY": {
       "title": "Drunk History: Drunk History Christmas (2011) (S02E03)",
-      "checkedAt": "2026-12-26T07:16:23.598Z",
+      "checkedAt": "2026-12-27T02:13:39.776Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3074,11 +3100,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:23.598Z",
+      "metadataRefreshes": 1
     },
     "xQtXsp4tIbw": {
       "title": "Karen O & Trent Reznor & Atticus Ross: Immigrant Song (2011)",
-      "checkedAt": "2026-12-26T07:16:23.765Z",
+      "checkedAt": "2026-12-27T02:13:40.156Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3089,11 +3117,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:23.765Z",
+      "metadataRefreshes": 1
     },
     "0T4YDHw0-VQ": {
       "title": "The Bleak Old Shop of Stuff: Christmas Special (2011) (S01E00)",
-      "checkedAt": "2026-12-26T07:16:24.493Z",
+      "checkedAt": "2026-12-27T02:13:40.546Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3104,11 +3134,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:24.493Z",
+      "metadataRefreshes": 1
     },
     "ZB8LdjHuwEo": {
       "title": "Pawn Stars: $=MC2 (2011) (S05E07)",
-      "checkedAt": "2026-12-26T07:16:24.799Z",
+      "checkedAt": "2026-12-27T02:13:40.929Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3119,11 +3151,13 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:24.799Z",
+      "metadataRefreshes": 1
     },
     "Rq7sUPikhdw": {
       "title": "Pawn Stars: Pony Up (2011) (S05E08)",
-      "checkedAt": "2026-12-26T07:16:25.631Z",
+      "checkedAt": "2026-12-27T02:13:41.529Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3134,7 +3168,9 @@
       "visual": {
         "status": "unverified",
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
-      }
+      },
+      "firstCheckedAt": "2026-12-26T07:16:25.631Z",
+      "metadataRefreshes": 1
     },
     "0uW9qG_sXXE": {
       "title": "Shaun the Sheep: You Missed a Bit (2012) (S03E04)",
@@ -5426,51 +5462,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T01:19:07.741Z",
+    "checkedAt": "2026-12-27T02:14:30.111Z",
     "uploads": [
-      "AUmtjuVznfM",
+      "eNfTUctQYOI",
       "Dkkk9mRPp5w",
-      "PBZcuSrnHVc",
-      "n43lPF8laTU",
-      "rLK5SzSoPUQ",
-      "5Z2_mCmzjVE",
-      "QHeD-GsBoBk",
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "qkEpuOyaJvo",
-      "jTScUYJeNDM",
-      "w4cEG2Vl8iM",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0",
-      "MNNpjBtu1W0",
-      "7x3-EAvFqog",
-      "Zg6NFCE9xfs"
+      "Bct0SrG0dKE",
+      "CktrsNANqjs",
+      "nmjO1p9Oxrk",
+      "3UaH6Jq7qKg",
+      "-UCOfo2n3y8",
+      "ZMKHbUnu7VI",
+      "-D5zgiD99d0",
+      "I7rOwj4BJS0",
+      "yVbKH_RnvCo",
+      "n_edsw_uKQE",
+      "nS3um-L-3WM",
+      "lQlIhraqL7o",
+      "SZyoW8rUcN4",
+      "IBw8Jz7IwUY",
+      "xQtXsp4tIbw",
+      "0T4YDHw0-VQ",
+      "ZB8LdjHuwEo",
+      "Rq7sUPikhdw"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "AUmtjuVznfM",
+      "eNfTUctQYOI",
       "Dkkk9mRPp5w",
-      "PBZcuSrnHVc",
-      "n43lPF8laTU",
-      "rLK5SzSoPUQ",
-      "5Z2_mCmzjVE",
-      "QHeD-GsBoBk",
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "qkEpuOyaJvo",
-      "jTScUYJeNDM",
-      "w4cEG2Vl8iM",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0",
-      "MNNpjBtu1W0",
-      "7x3-EAvFqog",
-      "Zg6NFCE9xfs"
+      "Bct0SrG0dKE",
+      "CktrsNANqjs",
+      "nmjO1p9Oxrk",
+      "3UaH6Jq7qKg",
+      "-UCOfo2n3y8",
+      "ZMKHbUnu7VI",
+      "-D5zgiD99d0",
+      "I7rOwj4BJS0",
+      "yVbKH_RnvCo",
+      "n_edsw_uKQE",
+      "nS3um-L-3WM",
+      "lQlIhraqL7o",
+      "SZyoW8rUcN4",
+      "IBw8Jz7IwUY",
+      "xQtXsp4tIbw",
+      "0T4YDHw0-VQ",
+      "ZB8LdjHuwEo",
+      "Rq7sUPikhdw"
     ],
     "availabilityOnly": true,
     "visualLimitation": "Local Chromium executable remains absent. No visible frame evidence gathered in this batch. Prior visual evidence is preserved."

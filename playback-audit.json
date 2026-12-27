@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T14:21:06.572Z",
+  "updatedAt": "2026-12-27T15:16:02.642Z",
   "activeUploadsAtCheck": 325,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -390,7 +390,7 @@
     },
     "eo43KkOQzCQ": {
       "title": "Arch of Triumph (1984)",
-      "checkedAt": "2026-12-26T20:13:03.560Z",
+      "checkedAt": "2026-12-27T15:14:49.629Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -404,7 +404,7 @@
       },
       "nextScheduledAt": "2026-12-26T19:11:37.176Z",
       "firstCheckedAt": "2026-12-25T23:22:07.785Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "Jp0MqjNkL3c": {
       "title": "Tutti dentro (1984)",
@@ -561,7 +561,7 @@
     },
     "xRPAGHdt3kc": {
       "title": "Pink Suds (1979)",
-      "checkedAt": "2026-12-26T18:20:59.689Z",
+      "checkedAt": "2026-12-27T15:14:43.838Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -574,11 +574,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:43.343Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "r7tpYCLJBK0": {
       "title": "Vega$: Classic Connection (1979) (S02E10)",
-      "checkedAt": "2026-12-26T18:21:00.622Z",
+      "checkedAt": "2026-12-27T15:14:44.599Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -591,11 +591,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:44.219Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "PZCC-3v81r4": {
       "title": "Lady Oscar: The Rose of Versailles: Fersen kitaguni he saru (1979) (S01E11)",
-      "checkedAt": "2026-12-26T18:21:00.712Z",
+      "checkedAt": "2026-12-27T15:14:44.843Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -608,7 +608,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:44.320Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "AUmtjuVznfM": {
       "title": "The Colbys: A House Divided (1985) (S01E06)",
@@ -833,7 +833,7 @@
     },
     "C35_-tl98k8": {
       "title": "Marcus Welby, M.D.: A Holiday Affair (1988)",
-      "checkedAt": "2026-12-27T12:16:09.354Z",
+      "checkedAt": "2026-12-27T15:14:39.216Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -846,7 +846,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.029Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "XFFjWlYGT6Q": {
       "title": "Newhart: I Came, I Saw, I Sat (1988) (S07E06)",
@@ -884,7 +884,7 @@
     },
     "wQXSewopUd4": {
       "title": "Hunden som log (1989)",
-      "checkedAt": "2026-12-27T12:16:09.463Z",
+      "checkedAt": "2026-12-27T15:14:39.254Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -897,7 +897,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:30.925Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
@@ -1190,7 +1190,7 @@
     },
     "gozOHoiHles": {
       "title": "One Christmas (1994)",
-      "checkedAt": "2026-12-26T19:19:41.224Z",
+      "checkedAt": "2026-12-27T15:14:43.776Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1203,11 +1203,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.710Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "KgYcDtUx4DI": {
       "title": "Magic Island (1995)",
-      "checkedAt": "2026-12-26T19:19:42.068Z",
+      "checkedAt": "2026-12-27T15:14:45.408Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1220,11 +1220,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:40.498Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "nE2ld66WpTA": {
       "title": "NewsRadio: The Cane (1995) (S02E09)",
-      "checkedAt": "2026-12-26T19:19:42.202Z",
+      "checkedAt": "2026-12-27T15:14:45.766Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1237,11 +1237,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:40.613Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "qCNa123eAK0": {
       "title": "NewsRadio: Xmas Story (1995) (S02E10)",
-      "checkedAt": "2026-12-26T19:19:43.147Z",
+      "checkedAt": "2026-12-27T15:14:46.191Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1254,11 +1254,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:41.436Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "sf9Jze81Exo": {
       "title": "Facciamo paradiso (1995)",
-      "checkedAt": "2026-12-26T19:19:43.199Z",
+      "checkedAt": "2026-12-27T15:14:46.609Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1271,11 +1271,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:41.576Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "j_Fv1JSxEUk": {
       "title": "The Thin Blue Line: Road Rage (1996) (S02E06)",
-      "checkedAt": "2026-12-26T19:19:44.079Z",
+      "checkedAt": "2026-12-27T15:14:46.982Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1288,11 +1288,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:42.297Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "aAJCyyx-Puo": {
       "title": "Forensic Files: Raw Terror (1996) (S01E13)",
-      "checkedAt": "2026-12-26T19:19:44.237Z",
+      "checkedAt": "2026-12-27T15:14:47.366Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1305,11 +1305,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:42.494Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "bzP9II7Lj3M": {
       "title": "Kommissar Rex: Warum starb Romeo (1996) (S03E09)",
-      "checkedAt": "2026-12-26T19:19:45.183Z",
+      "checkedAt": "2026-12-27T15:14:47.919Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1322,11 +1322,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.297Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "KXUWnGL_Kcc": {
       "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
-      "checkedAt": "2026-12-26T19:19:45.208Z",
+      "checkedAt": "2026-12-27T15:14:48.196Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1339,11 +1339,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.623Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "QsUspOBEsw8": {
       "title": "Auguri professore (1997)",
-      "checkedAt": "2026-12-26T19:19:46.174Z",
+      "checkedAt": "2026-12-27T15:14:48.785Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1356,11 +1356,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.289Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
-      "checkedAt": "2026-12-26T19:19:46.256Z",
+      "checkedAt": "2026-12-27T15:14:49.129Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1373,11 +1373,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.757Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "4FwSQbsjnUc": {
       "title": "Who Is Running? (1997)",
-      "checkedAt": "2026-12-26T20:13:06.770Z",
+      "checkedAt": "2026-12-27T15:14:49.922Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1390,11 +1390,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:45.188Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "_F7C1gKnKfo": {
       "title": "Beast Wars II: Lio Convoy's Close Call! (1998)",
-      "checkedAt": "2026-12-26T20:13:06.873Z",
+      "checkedAt": "2026-12-27T15:14:50.389Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1407,11 +1407,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:45.908Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "hq22q7yNzLM": {
       "title": "Miracle on the 17th Green (1999)",
-      "checkedAt": "2026-12-26T20:13:07.763Z",
+      "checkedAt": "2026-12-27T15:14:50.817Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1424,7 +1424,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:46.158Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "aPm6poWNtcw": {
       "title": "One Love: The Bob Marley All-Star Tribute (1999)",
@@ -5809,57 +5809,54 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T14:21:06.572Z",
+    "checkedAt": "2026-12-27T15:16:02.642Z",
     "uploads": [
-      "XFFjWlYGT6Q",
-      "4H8FOkQSfJs",
-      "PBZcuSrnHVc",
-      "u5iG4PCQEk0",
-      "n43lPF8laTU",
-      "rLK5SzSoPUQ",
-      "5Z2_mCmzjVE",
-      "QHeD-GsBoBk",
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "GLWxJ8d1wu8",
-      "1sCI8nhlLlg",
-      "W-BeY5NDD1E",
-      "KnB1D34hALU",
-      "KlvPIDHaVZA",
-      "Alkqaua0tio",
-      "Wv0f685tGVg",
-      "0A_U3ykbpDs"
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "gozOHoiHles",
+      "xRPAGHdt3kc",
+      "r7tpYCLJBK0",
+      "PZCC-3v81r4",
+      "KgYcDtUx4DI",
+      "nE2ld66WpTA",
+      "qCNa123eAK0",
+      "sf9Jze81Exo",
+      "j_Fv1JSxEUk",
+      "aAJCyyx-Puo",
+      "bzP9II7Lj3M",
+      "KXUWnGL_Kcc",
+      "QsUspOBEsw8",
+      "ioTEgEcBPXU",
+      "eo43KkOQzCQ",
+      "4FwSQbsjnUc",
+      "_F7C1gKnKfo",
+      "hq22q7yNzLM"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "XFFjWlYGT6Q",
-      "4H8FOkQSfJs",
-      "PBZcuSrnHVc",
-      "u5iG4PCQEk0",
-      "n43lPF8laTU",
-      "rLK5SzSoPUQ",
-      "5Z2_mCmzjVE",
-      "QHeD-GsBoBk",
-      "iKDIxs7zQoc",
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "_bTRq-hEj0E",
-      "GLWxJ8d1wu8",
-      "1sCI8nhlLlg",
-      "W-BeY5NDD1E",
-      "KnB1D34hALU",
-      "KlvPIDHaVZA",
-      "Alkqaua0tio",
-      "Wv0f685tGVg",
-      "0A_U3ykbpDs"
+      "C35_-tl98k8",
+      "wQXSewopUd4",
+      "gozOHoiHles",
+      "xRPAGHdt3kc",
+      "r7tpYCLJBK0",
+      "PZCC-3v81r4",
+      "KgYcDtUx4DI",
+      "nE2ld66WpTA",
+      "qCNa123eAK0",
+      "sf9Jze81Exo",
+      "j_Fv1JSxEUk",
+      "aAJCyyx-Puo",
+      "bzP9II7Lj3M",
+      "KXUWnGL_Kcc",
+      "QsUspOBEsw8",
+      "ioTEgEcBPXU",
+      "eo43KkOQzCQ",
+      "4FwSQbsjnUc",
+      "_F7C1gKnKfo",
+      "hq22q7yNzLM"
     ],
-    "availabilityOnly": false,
-    "visualAttemptedUploads": [
-      "4H8FOkQSfJs"
-    ],
-    "visualLimitation": "Local Chromium executable is absent. One live cloud Chrome test stalled at startup/reconnection and provided no video-frame evidence. Remaining uploads received availability refreshes only. All prior visual and failure evidence is preserved."
+    "availabilityOnly": true,
+    "visualLimitation": "Local Chromium executable remains absent. The prior live cloud Chrome probe was inconclusive. No new visible video frames were gathered in this batch. Prior visual and failure evidence is preserved."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-26T16:00:08.176Z"

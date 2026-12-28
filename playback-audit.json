@@ -1370,7 +1370,19 @@
             "visible": "Still loading. Reconnect live; no visible program frame"
           }
         ],
-        "reason": "The live iframe did not produce changing visible picture during the bounded test. This establishes a testing/startup limitation in cloud Chrome, not an unavailable source or a confirmed audio-only black-video stream. Television was returned to its original off state at 10:23:16Z. Xbox was not tested."
+        "reason": "The live iframe did not produce changing visible picture during the bounded test. This establishes a testing/startup limitation in cloud Chrome, not an unavailable source or a confirmed audio-only black-video stream. Television was returned to its original off state at 10:23:16Z. Xbox was not tested.",
+        "reportedDiagnostics": {
+          "observedAt": "2026-12-28T10:26:08.426Z",
+          "source": "Worker /playback-errors backed by D1",
+          "bucket": 1798453200000,
+          "video_id": "O1r0ARstcSc",
+          "reason": "timeout",
+          "phase": "startup",
+          "device": "other",
+          "hits": 2,
+          "bucketAt": "2026-12-28T10:20:00.000Z",
+          "attribution": "Two startup timeouts appeared after this controlled cloud-Chrome test; none for this upload were present at the initial check. Correlation does not establish a globally unavailable source."
+        }
       },
       "firstCheckedAt": "2026-12-26T01:11:39.023Z",
       "metadataRefreshes": 9,

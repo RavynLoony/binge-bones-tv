@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T00:23:43.831Z",
+  "updatedAt": "2026-12-28T01:19:57.458Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 296,
+    "metadataAllowed": 298,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -657,7 +657,7 @@
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
-      "checkedAt": "2026-12-27T05:14:16.363Z",
+      "checkedAt": "2026-12-28T01:15:52.605Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -670,7 +670,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.917Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "Dsl42sS_V2w": {
       "title": "Inspector Chocolate (1986)",
@@ -1084,20 +1084,28 @@
     },
     "_bTRq-hEj0E": {
       "title": "The Moon Warriors (1992)",
-      "checkedAt": "2026-12-28T00:20:48.358Z",
+      "checkedAt": "2026-12-28T01:15:41.159Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "No matching watch-page video metadata",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/_bTRq-hEj0E",
         "watchUrl": "https://www.youtube.com/watch?v=_bTRq-hEj0E"
       },
       "visual": {
         "status": "unverified",
-        "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+        "checkedAt": "2026-12-28T01:17:36.000Z",
+        "method": "Cloud Chrome standalone YouTube embed",
+        "sourceUrl": "https://www.youtube.com/embed/_bTRq-hEj0E",
+        "errorCode": 153,
+        "error": "Video player configuration error Error 153",
+        "reason": "The standalone embed displayed a player configuration/referrer error before video playback. No changing visible frames were verified. This testing limitation does not confirm an unavailable upload.",
+        "changingFramesVerified": false,
+        "stationPlaybackStarted": false,
+        "note": "The station page remained powered off with zero viewers displayed. No live-channel picture or Xbox verification is claimed."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.668Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T14:18:00.159Z",
         "status": "allowed",
@@ -1113,15 +1121,30 @@
         "reason": "Sign in to confirm you’re not a bot",
         "botVerification": true,
         "conclusion": "Testing blocked by YouTube bot verification; not a confirmed unavailable upload."
-      }
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-28T01:15:41.159Z",
+        "previousCheckedAt": "2026-12-28T00:20:48.358Z",
+        "previousReason": "No matching watch-page video metadata",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "visualHistory": [
+        {
+          "recordedAt": "2026-12-28T01:19:57.458Z",
+          "evidence": {
+            "status": "unverified",
+            "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
+          }
+        }
+      ]
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
-      "checkedAt": "2026-12-28T00:20:48.364Z",
+      "checkedAt": "2026-12-28T01:15:41.166Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "No matching watch-page video metadata",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/Z4xKgFUAwu8",
         "watchUrl": "https://www.youtube.com/watch?v=Z4xKgFUAwu8"
       },
@@ -1130,7 +1153,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.903Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T23:22:50.513Z",
         "status": "allowed",
@@ -1146,6 +1169,12 @@
         "reason": "Sign in to confirm you’re not a bot",
         "botVerification": true,
         "conclusion": "Testing blocked by YouTube bot verification; not a confirmed unavailable upload."
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-28T01:15:41.166Z",
+        "previousCheckedAt": "2026-12-28T00:20:48.364Z",
+        "previousReason": "No matching watch-page video metadata",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "eLhJnFccTCU": {
@@ -1571,7 +1600,7 @@
     },
     "4FwSQbsjnUc": {
       "title": "Who Is Running? (1997)",
-      "checkedAt": "2026-12-27T15:14:49.922Z",
+      "checkedAt": "2026-12-28T01:15:45.942Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1584,7 +1613,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:45.188Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "_F7C1gKnKfo": {
       "title": "Beast Wars II: Lio Convoy's Close Call! (1998)",
@@ -3926,7 +3955,7 @@
     },
     "mwzH7eSOwAc": {
       "title": "Death Battle: Kirby VS Majin Buu (2014) (S02E15)",
-      "checkedAt": "2026-12-27T04:13:51.966Z",
+      "checkedAt": "2026-12-28T01:15:46.064Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3939,11 +3968,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:04.615Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "NFEtS2XaVaE": {
       "title": "The Next Step: What Are You Waiting For? (2014) (S02E31)",
-      "checkedAt": "2026-12-27T04:13:52.403Z",
+      "checkedAt": "2026-12-28T01:15:47.026Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3956,11 +3985,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:08.219Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Ys1CgqrhT7k": {
       "title": "Chivalry of a Failed Knight: Another One: Uncrowned Sword King II (2015) (S01E12)",
-      "checkedAt": "2026-12-27T04:13:52.848Z",
+      "checkedAt": "2026-12-28T01:15:47.128Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3973,11 +4002,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:08.497Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "_iWp3TUDZA0": {
       "title": "Mariah Carey's Merriest Christmas (2015)",
-      "checkedAt": "2026-12-27T04:13:53.363Z",
+      "checkedAt": "2026-12-28T01:15:47.926Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3990,11 +4019,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:09.227Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "rtJVRleZHJk": {
       "title": "Bad Game Cover Art: Scrapyard Dog (2015) (S01E19)",
-      "checkedAt": "2026-12-27T04:13:54.063Z",
+      "checkedAt": "2026-12-28T01:15:48.212Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4007,11 +4036,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:09.454Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "LYKwaoQNQxU": {
       "title": "Eiga Youkai wocchi: Enma daiou to 5-tsu no monogataridanyan! (2015)",
-      "checkedAt": "2026-12-27T04:13:54.303Z",
+      "checkedAt": "2026-12-28T01:15:49.013Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4024,11 +4053,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:10.113Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ln96dfTnbeQ": {
       "title": "Taskara (2015)",
-      "checkedAt": "2026-12-27T04:13:55.076Z",
+      "checkedAt": "2026-12-28T01:15:49.264Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4041,11 +4070,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:10.508Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ddB_E46XG7k": {
       "title": "Thunderbirds Are Go: Comet Chasers (2016) (S01E21)",
-      "checkedAt": "2026-12-27T04:13:55.344Z",
+      "checkedAt": "2026-12-28T01:15:49.982Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4058,11 +4087,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:11.026Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "yAyNEj3mc_U": {
       "title": "Hunting Hitler: Friends in High Places (2015) (S01E07)",
-      "checkedAt": "2026-12-27T04:13:56.229Z",
+      "checkedAt": "2026-12-28T01:15:50.440Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4075,11 +4104,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:11.490Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ug0XQ06a10Y": {
       "title": "Imagine: John Lennon 75th Birthday Concert (2015)",
-      "checkedAt": "2026-12-27T04:13:56.274Z",
+      "checkedAt": "2026-12-28T01:15:51.012Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4092,11 +4121,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:11.937Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "mNtuYgrI6Gk": {
       "title": "Double Mommy (2016)",
-      "checkedAt": "2026-12-27T04:13:57.337Z",
+      "checkedAt": "2026-12-28T01:15:51.505Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4109,11 +4138,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:12.386Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "GWL6CfFNfEg": {
       "title": "Risky Drinking (2016)",
-      "checkedAt": "2026-12-27T04:13:57.551Z",
+      "checkedAt": "2026-12-28T01:15:52.158Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4126,11 +4155,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:13.002Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "KPD7KVzQaHI": {
       "title": "Irresponsible (2016)",
-      "checkedAt": "2026-12-27T05:14:24.037Z",
+      "checkedAt": "2026-12-28T01:15:53.249Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4143,11 +4172,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:13.354Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "1yLMxCICq60": {
       "title": "The Keys of Christmas (2016)",
-      "checkedAt": "2026-12-27T05:14:24.828Z",
+      "checkedAt": "2026-12-28T01:15:53.683Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4160,11 +4189,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:13.879Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Kc2kFk5M9x4": {
       "title": "Half in the Bag: Rogue One (2016) (S06E21)",
-      "checkedAt": "2026-12-27T05:14:24.987Z",
+      "checkedAt": "2026-12-28T01:15:54.227Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4177,11 +4206,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:14.416Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "FaakDBgfJ7I": {
       "title": "Yona of the Dawn OVA: The Yellow Dragon Zeno's Past, Part 2: A Red Star Rises (2016) (S01E03)",
-      "checkedAt": "2026-12-27T05:14:25.671Z",
+      "checkedAt": "2026-12-28T01:15:54.762Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4194,7 +4223,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:14.888Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "nfbEzfudb9w": {
       "title": "Would I Lie to You?: At Christmas (2016) (S10E10)",
@@ -6349,63 +6378,64 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T00:23:43.831Z",
+    "checkedAt": "2026-12-28T01:19:57.458Z",
     "uploads": [
       "Z4xKgFUAwu8",
       "_bTRq-hEj0E",
-      "ioTEgEcBPXU",
-      "PGhkXFQF62I",
-      "eLhJnFccTCU",
-      "aWWRDeJ9H5o",
-      "TDmgFmj1vYk",
-      "nXuqqy2ZWdE",
-      "DRAlK2TaTLk",
-      "FV8pas46V64",
-      "sBmlLKzMA_s",
-      "fr5A3UTD2h4",
-      "m3Qhrs_Uh1c",
-      "qJqgvLPTol0",
-      "qk7DT43hwFw",
-      "Rt6ETe753is",
-      "bN0Y3GuR-9A",
-      "Bknt00olZ0Q",
-      "a9THmo2xBkk",
-      "6-A4zT8wp8E"
+      "mwzH7eSOwAc",
+      "4FwSQbsjnUc",
+      "NFEtS2XaVaE",
+      "Ys1CgqrhT7k",
+      "_iWp3TUDZA0",
+      "rtJVRleZHJk",
+      "LYKwaoQNQxU",
+      "ln96dfTnbeQ",
+      "ddB_E46XG7k",
+      "yAyNEj3mc_U",
+      "ug0XQ06a10Y",
+      "mNtuYgrI6Gk",
+      "GWL6CfFNfEg",
+      "eNfTUctQYOI",
+      "KPD7KVzQaHI",
+      "1yLMxCICq60",
+      "Kc2kFk5M9x4",
+      "FaakDBgfJ7I"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "Z4xKgFUAwu8",
       "_bTRq-hEj0E",
-      "ioTEgEcBPXU",
-      "PGhkXFQF62I",
-      "eLhJnFccTCU",
-      "aWWRDeJ9H5o",
-      "TDmgFmj1vYk",
-      "nXuqqy2ZWdE",
-      "DRAlK2TaTLk",
-      "FV8pas46V64",
-      "sBmlLKzMA_s",
-      "fr5A3UTD2h4",
-      "m3Qhrs_Uh1c",
-      "qJqgvLPTol0",
-      "qk7DT43hwFw",
-      "Rt6ETe753is",
-      "bN0Y3GuR-9A",
-      "Bknt00olZ0Q",
-      "a9THmo2xBkk",
-      "6-A4zT8wp8E"
+      "mwzH7eSOwAc",
+      "4FwSQbsjnUc",
+      "NFEtS2XaVaE",
+      "Ys1CgqrhT7k",
+      "_iWp3TUDZA0",
+      "rtJVRleZHJk",
+      "LYKwaoQNQxU",
+      "ln96dfTnbeQ",
+      "ddB_E46XG7k",
+      "yAyNEj3mc_U",
+      "ug0XQ06a10Y",
+      "mNtuYgrI6Gk",
+      "GWL6CfFNfEg",
+      "eNfTUctQYOI",
+      "KPD7KVzQaHI",
+      "1yLMxCICq60",
+      "Kc2kFk5M9x4",
+      "FaakDBgfJ7I"
     ],
-    "availabilityOnly": true,
-    "availabilityLimitation": {
-      "unverifiedUploads": 20,
-      "reason": "All 20 uploads returned no matching watch-page video metadata after a positive embed preview. Direct diagnostics for The Moon Warriors and Ricky & Barabba returned LOGIN_REQUIRED with bot verification. These are inconclusive checks, not confirmed source failures.",
-      "diagnosedUploads": [
-        "_bTRq-hEj0E",
-        "Z4xKgFUAwu8"
-      ],
-      "priorPositiveEvidencePreserved": true
-    },
-    "visualLimitation": "No new changing visible frames were gathered. The Chromium runtime and Playwright browser executable are absent. Prior visual evidence, approved intake records, owner-requested retirements and confirmed failures are preserved."
+    "recoveredUploads": [
+      "Z4xKgFUAwu8",
+      "_bTRq-hEj0E"
+    ],
+    "availabilityOnly": false,
+    "metadataChecks": 20,
+    "visualProbeUploads": [
+      "_bTRq-hEj0E"
+    ],
+    "visualProbeOutcome": "unverified",
+    "availabilityNote": "All 20 exact uploads returned positive embedding and matching non-DRM video metadata. Older inconclusive uploads outside this batch remain unverified.",
+    "visualLimitation": "One bounded standalone cloud-Chrome embed attempt for The Moon Warriors displayed Error 153 with no visible video. The station player was not started. The local Chromium runtime and Playwright browser executable remain absent. No changing-frame picture pass was recorded; prior evidence is preserved."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-28T00:14:48.708Z"

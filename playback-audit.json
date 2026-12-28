@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T05:16:57.816Z",
+  "updatedAt": "2026-12-28T06:13:53.417Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -721,7 +721,7 @@
     },
     "5t_Pi5WTvRo": {
       "title": "Io e mia sorella (1987)",
-      "checkedAt": "2026-12-27T09:14:59.562Z",
+      "checkedAt": "2026-12-28T06:13:18.653Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -734,7 +734,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:47.420Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "cUH2w9iic4c": {
       "title": "The Tale of Genji (1987)",
@@ -1258,7 +1258,7 @@
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
-      "checkedAt": "2026-12-28T05:16:07.825Z",
+      "checkedAt": "2026-12-28T06:13:11.302Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1271,7 +1271,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:37.957Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:05.229Z",
         "status": "allowed",
@@ -1288,7 +1288,7 @@
     },
     "u5iG4PCQEk0": {
       "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
-      "checkedAt": "2026-12-28T03:18:20.389Z",
+      "checkedAt": "2026-12-28T06:13:11.295Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1301,7 +1301,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:38.175Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T14:17:56.429Z",
         "status": "allowed",
@@ -1318,7 +1318,7 @@
     },
     "O1r0ARstcSc": {
       "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
-      "checkedAt": "2026-12-27T23:22:50.183Z",
+      "checkedAt": "2026-12-28T06:13:17.709Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1331,7 +1331,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:39.023Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
@@ -1780,7 +1780,7 @@
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
-      "checkedAt": "2026-12-27T16:21:17.523Z",
+      "checkedAt": "2026-12-28T06:13:17.619Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1793,7 +1793,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.106Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
@@ -5286,7 +5286,7 @@
     },
     "hHuyaEY5Mhw": {
       "title": "Alfred Hitchcock Presents: The Right Kind of Medicine (S07E11) (1961)",
-      "checkedAt": "2026-12-27T09:15:03.575Z",
+      "checkedAt": "2026-12-28T06:13:19.488Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5299,11 +5299,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:55.280Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "IUs_qvTveC4": {
       "title": "The Children's Hour (1961)",
-      "checkedAt": "2026-12-27T08:15:01.795Z",
+      "checkedAt": "2026-12-28T06:13:18.582Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5316,11 +5316,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:55.272Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "1KOt4Zrwb5I": {
       "title": "The Dick Van Dyke Show: Sally Is a Girl (S01E13) (1961)",
-      "checkedAt": "2026-12-27T09:15:03.706Z",
+      "checkedAt": "2026-12-28T06:13:19.647Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5333,11 +5333,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:56.153Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "lxVj1K8LSmc": {
       "title": "A Symposium on Popular Songs (1962)",
-      "checkedAt": "2026-12-27T09:15:04.467Z",
+      "checkedAt": "2026-12-28T06:13:20.200Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5350,11 +5350,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:56.211Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "-Wqg3vD1KXk": {
       "title": "The Dick Van Dyke Show: A Man's Teeth Are Not His Own (S02E13) (1962)",
-      "checkedAt": "2026-12-27T09:15:04.497Z",
+      "checkedAt": "2026-12-28T06:13:20.715Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5367,11 +5367,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:57.108Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "q3aK9tPqPyQ": {
       "title": "The Beverly Hillbillies: Home for Christmas (S01E13) (1962)",
-      "checkedAt": "2026-12-27T09:15:05.306Z",
+      "checkedAt": "2026-12-28T06:13:21.110Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5384,11 +5384,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:57.188Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "7eN-czNXFbM": {
       "title": "Hypnosis (1962)",
-      "checkedAt": "2026-12-27T09:15:05.344Z",
+      "checkedAt": "2026-12-28T06:13:21.647Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5401,11 +5401,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:57.988Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "kulz1X1Rl3w": {
       "title": "Sahte nikah (1962)",
-      "checkedAt": "2026-12-27T09:15:06.126Z",
+      "checkedAt": "2026-12-28T06:13:22.124Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5418,7 +5418,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:58.118Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "jyU1VZzvIMM": {
       "title": "Wolfsland: 20 Stunden (2022) (S01E11)",
@@ -5457,7 +5457,7 @@
     },
     "adtIbOVphYI": {
       "title": "Mediterranean Holiday (1962)",
-      "checkedAt": "2026-12-27T09:15:06.276Z",
+      "checkedAt": "2026-12-28T06:13:22.862Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5470,11 +5470,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:59.023Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "qGIxw77_YsY": {
       "title": "Victor/Victoria (1995)",
-      "checkedAt": "2026-12-27T09:15:06.943Z",
+      "checkedAt": "2026-12-28T06:13:23.221Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5487,11 +5487,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:59.208Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "4sFK4ieCAcY": {
       "title": "Ten Brothers (1995)",
-      "checkedAt": "2026-12-27T09:15:07.204Z",
+      "checkedAt": "2026-12-28T06:13:24.070Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5504,11 +5504,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:59.930Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "gDxBBNtj-vo": {
       "title": "Naked City: Spectre of the Rose Street Gang (S04E14) (1962)",
-      "checkedAt": "2026-12-27T09:15:07.727Z",
+      "checkedAt": "2026-12-28T06:13:24.250Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5521,11 +5521,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:19:00.154Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "BvlCEBFGYys": {
       "title": "The Many Loves of Dobie Gillis: Will the Real Santa Claus Please Come Down the Chimney? (S04E13) (1962)",
-      "checkedAt": "2026-12-27T09:15:08.114Z",
+      "checkedAt": "2026-12-28T06:13:25.086Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5538,11 +5538,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:19:00.753Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "AXSOy4Ckaik": {
       "title": "Move Over, Darling (1963)",
-      "checkedAt": "2026-12-27T09:15:08.726Z",
+      "checkedAt": "2026-12-28T06:13:25.263Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5555,11 +5555,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:19:01.033Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "AcyJ7F4_lQo": {
       "title": "Sandokan the Great (1963)",
-      "checkedAt": "2026-12-27T09:15:08.915Z",
+      "checkedAt": "2026-12-28T06:13:26.178Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5572,7 +5572,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:19:01.598Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "y_iGuFeaLlI": {
       "title": "The Saint: The Bunco Artists (S02E14) (1963)",
@@ -6638,51 +6638,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T05:16:57.816Z",
+    "checkedAt": "2026-12-28T06:13:53.417Z",
     "uploads": [
-      "eLhJnFccTCU",
+      "u5iG4PCQEk0",
       "TDmgFmj1vYk",
-      "aPm6poWNtcw",
-      "KXUWnGL_Kcc",
-      "QsUspOBEsw8",
-      "Ak2U-DBRnzQ",
-      "gEL8aHfSk-4",
-      "kb02fXJfcMQ",
-      "KBtrQ0GJSV0",
-      "vyJFz33l6BU",
-      "ONy6Tzse5yU",
-      "1sCBEzxF_K4",
-      "97EKruFytE0",
-      "_nMuykkWyN4",
-      "Ykj-NjBwL7w",
-      "D17HTEhMh3s",
-      "EbfIhuC25Z4",
-      "XaKT-q4NYQM",
-      "YWMUWFofMJA",
-      "QLYmkrOmxy4"
+      "0m7RE5yxxKY",
+      "O1r0ARstcSc",
+      "IUs_qvTveC4",
+      "5t_Pi5WTvRo",
+      "hHuyaEY5Mhw",
+      "1KOt4Zrwb5I",
+      "lxVj1K8LSmc",
+      "-Wqg3vD1KXk",
+      "q3aK9tPqPyQ",
+      "7eN-czNXFbM",
+      "kulz1X1Rl3w",
+      "adtIbOVphYI",
+      "qGIxw77_YsY",
+      "4sFK4ieCAcY",
+      "gDxBBNtj-vo",
+      "BvlCEBFGYys",
+      "AXSOy4Ckaik",
+      "AcyJ7F4_lQo"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "eLhJnFccTCU",
+      "u5iG4PCQEk0",
       "TDmgFmj1vYk",
-      "aPm6poWNtcw",
-      "KXUWnGL_Kcc",
-      "QsUspOBEsw8",
-      "Ak2U-DBRnzQ",
-      "gEL8aHfSk-4",
-      "kb02fXJfcMQ",
-      "KBtrQ0GJSV0",
-      "vyJFz33l6BU",
-      "ONy6Tzse5yU",
-      "1sCBEzxF_K4",
-      "97EKruFytE0",
-      "_nMuykkWyN4",
-      "Ykj-NjBwL7w",
-      "D17HTEhMh3s",
-      "EbfIhuC25Z4",
-      "XaKT-q4NYQM",
-      "YWMUWFofMJA",
-      "QLYmkrOmxy4"
+      "0m7RE5yxxKY",
+      "O1r0ARstcSc",
+      "IUs_qvTveC4",
+      "5t_Pi5WTvRo",
+      "hHuyaEY5Mhw",
+      "1KOt4Zrwb5I",
+      "lxVj1K8LSmc",
+      "-Wqg3vD1KXk",
+      "q3aK9tPqPyQ",
+      "7eN-czNXFbM",
+      "kulz1X1Rl3w",
+      "adtIbOVphYI",
+      "qGIxw77_YsY",
+      "4sFK4ieCAcY",
+      "gDxBBNtj-vo",
+      "BvlCEBFGYys",
+      "AXSOy4Ckaik",
+      "AcyJ7F4_lQo"
     ],
     "availabilityOnly": true,
     "availabilityResults": {

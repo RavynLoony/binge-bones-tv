@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T08:15:45.144Z",
+  "updatedAt": "2026-12-28T09:18:59.950Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 330,
+    "metadataAllowed": 332,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -1324,7 +1324,7 @@
     },
     "O1r0ARstcSc": {
       "title": "Prime Suspect: Keeper of Souls: Part 2 (1993) (S03E02)",
-      "checkedAt": "2026-12-28T08:14:48.603Z",
+      "checkedAt": "2026-12-28T09:17:09.854Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1337,7 +1337,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:39.023Z",
-      "metadataRefreshes": 7
+      "metadataRefreshes": 8
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
@@ -1371,7 +1371,7 @@
     },
     "PGhkXFQF62I": {
       "title": "The Adventures of Pete & Pete: Rangeboy (1993) (S01E04)",
-      "checkedAt": "2026-12-28T07:21:35.779Z",
+      "checkedAt": "2026-12-28T09:17:09.847Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1384,7 +1384,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:35.434Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:03.299Z",
         "status": "allowed",
@@ -4879,11 +4879,11 @@
     },
     "4Pf_6cytBEo": {
       "title": "Highway Patrol: Phony Insurance (1955)",
-      "checkedAt": "2026-12-28T02:13:21.279Z",
+      "checkedAt": "2026-12-28T09:17:13.994Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "No matching watch-page video metadata",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/4Pf_6cytBEo",
         "watchUrl": "https://www.youtube.com/watch?v=4Pf_6cytBEo"
       },
@@ -4892,22 +4892,28 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:42.448Z",
-      "metadataRefreshes": 2,
+      "metadataRefreshes": 3,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T06:12:14.121Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/4Pf_6cytBEo",
         "watchUrl": "https://www.youtube.com/watch?v=4Pf_6cytBEo"
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-28T09:17:13.994Z",
+        "previousCheckedAt": "2026-12-28T02:13:21.279Z",
+        "previousReason": "No matching watch-page video metadata",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "m8ORPpHyPCM": {
       "title": "The Adventures of Robin Hood: The Youngest Outlaw (1955)",
-      "checkedAt": "2026-12-28T02:13:21.998Z",
+      "checkedAt": "2026-12-28T09:17:14.049Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "No matching watch-page video metadata",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/m8ORPpHyPCM",
         "watchUrl": "https://www.youtube.com/watch?v=m8ORPpHyPCM"
       },
@@ -4916,13 +4922,19 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:42.631Z",
-      "metadataRefreshes": 2,
+      "metadataRefreshes": 3,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T06:12:14.869Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/m8ORPpHyPCM",
         "watchUrl": "https://www.youtube.com/watch?v=m8ORPpHyPCM"
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-28T09:17:14.049Z",
+        "previousCheckedAt": "2026-12-28T02:13:21.998Z",
+        "previousReason": "No matching watch-page video metadata",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "cB7WQkTcDwc": {
@@ -5768,7 +5780,7 @@
     },
     "y_iGuFeaLlI": {
       "title": "The Saint: The Bunco Artists (S02E14) (1963)",
-      "checkedAt": "2026-12-27T09:15:09.768Z",
+      "checkedAt": "2026-12-28T09:17:15.062Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5781,11 +5793,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:55.298Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Rdx-PhPm08U": {
       "title": "Three Ruthless Ones (1963)",
-      "checkedAt": "2026-12-27T09:15:09.468Z",
+      "checkedAt": "2026-12-28T09:17:14.815Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5798,11 +5810,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:55.290Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "p9n8oqUz7z8": {
       "title": "Kraft Suspense Theatre: The Hunt (S01E09) (1963)",
-      "checkedAt": "2026-12-27T09:15:10.310Z",
+      "checkedAt": "2026-12-28T09:17:15.771Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5815,11 +5827,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:58.583Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "tjq0R7oHuqE": {
       "title": "My Three Sons: Windfall (S04E14) (1963)",
-      "checkedAt": "2026-12-27T09:15:10.782Z",
+      "checkedAt": "2026-12-28T09:17:15.965Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5832,11 +5844,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:58.640Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "5AhBJCYjpb8": {
       "title": "Bonanza: All Ye His Saints (S07E14) (1965)",
-      "checkedAt": "2026-12-27T10:20:00.900Z",
+      "checkedAt": "2026-12-28T09:17:16.983Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5849,11 +5861,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:59.556Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "D5dMgU0USx4": {
       "title": "Gideon C.I.D.: Big Fish Little Fish (S01E08) (1964)",
-      "checkedAt": "2026-12-27T10:20:00.194Z",
+      "checkedAt": "2026-12-28T09:17:16.603Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5866,7 +5878,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:59.486Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "aUyb6cD0sgE": {
       "title": "Voyage to the Bottom of the Sea: The Monster from Outer Space (S02E13) (1965)",
@@ -5903,7 +5915,7 @@
     },
     "7dYGMd2V7Jg": {
       "title": "Misunderstood (1966)",
-      "checkedAt": "2026-12-27T10:20:01.069Z",
+      "checkedAt": "2026-12-28T09:17:17.622Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5916,11 +5928,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:00.365Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "3tX4PvL2qmY": {
       "title": "The Spy with a Cold Nose (1966)",
-      "checkedAt": "2026-12-27T10:20:01.627Z",
+      "checkedAt": "2026-12-28T09:17:17.885Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5933,11 +5945,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:00.560Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "4jufhb8t_Fg": {
       "title": "Nelia (2021)",
-      "checkedAt": "2026-12-27T10:20:01.913Z",
+      "checkedAt": "2026-12-28T09:17:18.594Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5950,11 +5962,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:01.320Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "WJGacl8G1ug": {
       "title": "7 vs. Wild: Niklas' 7 Tage (2021) (S01E15)",
-      "checkedAt": "2026-12-27T10:20:02.505Z",
+      "checkedAt": "2026-12-28T09:17:18.745Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5967,11 +5979,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:01.393Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "s2VKuz6Cnt8": {
       "title": "Doc Martin: Last Christmas in Portwenn (2022) (S10E09)",
-      "checkedAt": "2026-12-27T10:20:02.863Z",
+      "checkedAt": "2026-12-28T09:17:19.592Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5984,11 +5996,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:02.302Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "235vjS-qR7M": {
       "title": "The Big Valley: Hide the Children (1966) (S02E14)",
-      "checkedAt": "2026-12-27T10:20:03.339Z",
+      "checkedAt": "2026-12-28T09:17:19.686Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6001,11 +6013,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:02.334Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "EspOW88R5_4": {
       "title": "Colonel Kalsi (2022)",
-      "checkedAt": "2026-12-27T10:20:03.732Z",
+      "checkedAt": "2026-12-28T09:17:20.605Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6018,11 +6030,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:03.154Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "echfw8b-9eU": {
       "title": "Midsomer Murders: A Climate of Death (2023) (S24E04)",
-      "checkedAt": "2026-12-27T10:20:04.225Z",
+      "checkedAt": "2026-12-28T09:17:20.643Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6035,11 +6047,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:03.233Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "xi1YS_HfNyY": {
       "title": "Lisa: My Only Wish (2023) (Music Video)",
-      "checkedAt": "2026-12-27T10:20:04.595Z",
+      "checkedAt": "2026-12-28T09:17:21.457Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6052,11 +6064,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:04.137Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "02KeKrjxL8Y": {
       "title": "Wenn Ludwig ins Manöver zieht (1967)",
-      "checkedAt": "2026-12-27T10:20:05.174Z",
+      "checkedAt": "2026-12-28T09:17:21.530Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6069,7 +6081,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:04.166Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ZFQVV1i7TfI": {
       "title": "Asterix and Cleopatra (1968)",
@@ -6706,7 +6718,7 @@
     },
     "h0QdYygqdaU": {
       "title": "The Lone Ranger: Cannonball McKay (1949) (S01E16)",
-      "checkedAt": "2026-12-27T18:17:02.124Z",
+      "checkedAt": "2026-12-28T09:17:17.175Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6719,11 +6731,18 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T18:17:02.124Z",
-      "metadataRefreshes": 0
+      "metadataRefreshes": 1,
+      "priorityAvailabilityEvidence": {
+        "checkedAt": "2026-12-28T09:17:17.175Z",
+        "source": "station-priority.js planAnniversaries available/checkEmbed",
+        "workId": 371,
+        "priorityAt": "2026-12-29T10:28:03.708Z",
+        "visualVerified": false
+      }
     },
     "10OhW307yUs": {
       "title": "Peter Gunn: The Leaper (1958) (S01E15)",
-      "checkedAt": "2026-12-27T19:19:56.585Z",
+      "checkedAt": "2026-12-28T09:17:17.175Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6736,7 +6755,14 @@
         "reason": "No changing visible frames verified. The Chromium launcher exists, but /usr/lib/chromium/chromium is missing; the Playwright browser executable is also absent. Prior cloud-browser testing was inconclusive."
       },
       "firstCheckedAt": "2026-12-27T19:19:56.585Z",
-      "metadataRefreshes": 0
+      "metadataRefreshes": 1,
+      "priorityAvailabilityEvidence": {
+        "checkedAt": "2026-12-28T09:17:17.175Z",
+        "source": "station-priority.js planAnniversaries available/checkEmbed",
+        "workId": 372,
+        "priorityAt": "2026-12-29T10:49:40.708Z",
+        "visualVerified": false
+      }
     },
     "V9YI4oNxcQE": {
       "title": "Bonanza (1959) S1E15: The Last Hunt",
@@ -6766,7 +6792,7 @@
     },
     "NLbe1aniYV0": {
       "title": "One Step Beyond (1959) S2E15: The Hand",
-      "checkedAt": "2026-12-27T23:23:19.961Z",
+      "checkedAt": "2026-12-28T09:17:17.175Z",
       "firstCheckedAt": "2026-12-27T23:23:19.961Z",
       "status": "unverified",
       "availability": {
@@ -6779,7 +6805,7 @@
         "status": "unverified",
         "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
       },
-      "metadataRefreshes": 0,
+      "metadataRefreshes": 1,
       "intake": {
         "status": "programmed",
         "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
@@ -6788,6 +6814,13 @@
         "runnerResult": "Initial GitHub-runner check was inconclusive: No matching watch-page video metadata. Fresh local checks and prepareProgramming passed without weakening validation.",
         "releaseCheckedAt": "2026-12-27T23:26:27.335Z",
         "workId": 374
+      },
+      "priorityAvailabilityEvidence": {
+        "checkedAt": "2026-12-28T09:17:17.175Z",
+        "source": "station-priority.js planAnniversaries available/checkEmbed",
+        "workId": 374,
+        "priorityAt": "2026-12-29T11:15:35.708Z",
+        "visualVerified": false
       }
     },
     "sRogwoV6Gzg": {
@@ -6844,51 +6877,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T08:15:45.144Z",
+    "checkedAt": "2026-12-28T09:18:00.936Z",
     "uploads": [
       "O1r0ARstcSc",
-      "u5iG4PCQEk0",
-      "_F7C1gKnKfo",
-      "sV93_b9eFr4",
-      "rQCjse6LJVk",
-      "Z4xKgFUAwu8",
-      "nfbEzfudb9w",
-      "GWYHcmRNwPE",
-      "fW7cG0apZwU",
-      "zum_y4kJO0Q",
-      "6BJokXg8eLE",
-      "L9hwGZFPSmw",
-      "_lUiJsnGXh8",
-      "TO_lLb8pI84",
-      "GZ-Gw-i60Bc",
-      "l_lblj8Cq0o",
-      "iKFZLrWPP4k",
-      "PPMwCsDpd0o",
-      "YQH6OimMN6g",
-      "Dsl42sS_V2w"
+      "PGhkXFQF62I",
+      "4Pf_6cytBEo",
+      "m8ORPpHyPCM",
+      "Rdx-PhPm08U",
+      "y_iGuFeaLlI",
+      "p9n8oqUz7z8",
+      "tjq0R7oHuqE",
+      "D5dMgU0USx4",
+      "5AhBJCYjpb8",
+      "7dYGMd2V7Jg",
+      "3tX4PvL2qmY",
+      "4jufhb8t_Fg",
+      "WJGacl8G1ug",
+      "s2VKuz6Cnt8",
+      "235vjS-qR7M",
+      "echfw8b-9eU",
+      "EspOW88R5_4",
+      "xi1YS_HfNyY",
+      "02KeKrjxL8Y"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "O1r0ARstcSc",
-      "u5iG4PCQEk0",
-      "_F7C1gKnKfo",
-      "sV93_b9eFr4",
-      "rQCjse6LJVk",
-      "Z4xKgFUAwu8",
-      "nfbEzfudb9w",
-      "GWYHcmRNwPE",
-      "fW7cG0apZwU",
-      "zum_y4kJO0Q",
-      "6BJokXg8eLE",
-      "L9hwGZFPSmw",
-      "_lUiJsnGXh8",
-      "TO_lLb8pI84",
-      "GZ-Gw-i60Bc",
-      "l_lblj8Cq0o",
-      "iKFZLrWPP4k",
-      "PPMwCsDpd0o",
-      "YQH6OimMN6g",
-      "Dsl42sS_V2w"
+      "PGhkXFQF62I",
+      "4Pf_6cytBEo",
+      "m8ORPpHyPCM",
+      "Rdx-PhPm08U",
+      "y_iGuFeaLlI",
+      "p9n8oqUz7z8",
+      "tjq0R7oHuqE",
+      "D5dMgU0USx4",
+      "5AhBJCYjpb8",
+      "7dYGMd2V7Jg",
+      "3tX4PvL2qmY",
+      "4jufhb8t_Fg",
+      "WJGacl8G1ug",
+      "s2VKuz6Cnt8",
+      "235vjS-qR7M",
+      "echfw8b-9eU",
+      "EspOW88R5_4",
+      "xi1YS_HfNyY",
+      "02KeKrjxL8Y"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
@@ -6898,7 +6931,30 @@
       "reason": "All 20 exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. Metadata does not verify visible picture playback.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No new changing visible frames were gathered. Local browser executables remain absent. The prior bounded cloud-Chrome standalone embed probe returned Error 153 and remains unverified. Preserve its complete visual record and history without repeating the same unsupported probe at scale."
+    "visualLimitation": "No new changing visible frames were gathered. Local browser executables remain absent. The prior bounded cloud-Chrome standalone embed probe returned Error 153 and remains unverified. Preserve its complete visual record and history without repeating the same unsupported probe at scale.",
+    "priorityAvailabilityChecks": [
+      {
+        "videoId": "h0QdYygqdaU",
+        "workId": 371,
+        "checkedAt": "2026-12-28T09:17:17.175Z",
+        "status": "allowed",
+        "visualVerified": false
+      },
+      {
+        "videoId": "10OhW307yUs",
+        "workId": 372,
+        "checkedAt": "2026-12-28T09:17:17.175Z",
+        "status": "allowed",
+        "visualVerified": false
+      },
+      {
+        "videoId": "NLbe1aniYV0",
+        "workId": 374,
+        "checkedAt": "2026-12-28T09:17:17.175Z",
+        "status": "allowed",
+        "visualVerified": false
+      }
+    ]
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-28T00:14:48.708Z"

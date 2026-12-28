@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T13:21:31.915Z",
+  "updatedAt": "2026-12-28T14:16:34.020Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 314,
+    "metadataAllowed": 315,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -322,7 +322,7 @@
     },
     "1sCI8nhlLlg": {
       "title": "A Talent for Murder (1983)",
-      "checkedAt": "2026-12-27T14:18:00.988Z",
+      "checkedAt": "2026-12-28T14:15:52.498Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -336,7 +336,7 @@
       },
       "nextScheduledAt": "2026-12-26T15:00:52.176Z",
       "firstCheckedAt": "2026-12-25T23:22:05.969Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "eM7K2KYDNHU": {
       "title": "Newhart: The Looks of Love (1983) (S02E09)",
@@ -376,7 +376,7 @@
     },
     "KnB1D34hALU": {
       "title": "Die Wannseekonferenz (1984)",
-      "checkedAt": "2026-12-27T14:18:01.829Z",
+      "checkedAt": "2026-12-28T14:15:53.484Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -390,11 +390,11 @@
       },
       "nextScheduledAt": "2026-12-26T17:49:40.176Z",
       "firstCheckedAt": "2026-12-25T23:22:07.683Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "eo43KkOQzCQ": {
       "title": "Arch of Triumph (1984)",
-      "checkedAt": "2026-12-27T15:14:49.629Z",
+      "checkedAt": "2026-12-28T14:15:57.771Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -408,7 +408,7 @@
       },
       "nextScheduledAt": "2026-12-26T19:11:37.176Z",
       "firstCheckedAt": "2026-12-25T23:22:07.785Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "Jp0MqjNkL3c": {
       "title": "Tutti dentro (1984)",
@@ -480,7 +480,7 @@
     },
     "W-BeY5NDD1E": {
       "title": "The Life and Times of Grizzly Adams: Once Upon a Starry Night (1978) (S02E24)",
-      "checkedAt": "2026-12-27T14:18:01.379Z",
+      "checkedAt": "2026-12-28T14:15:53.393Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -493,11 +493,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:41.395Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "KlvPIDHaVZA": {
       "title": "I... For Icarus (1979)",
-      "checkedAt": "2026-12-27T14:18:02.125Z",
+      "checkedAt": "2026-12-28T14:15:54.310Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -510,11 +510,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:41.476Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Alkqaua0tio": {
       "title": "The Magnificent Butcher (1979)",
-      "checkedAt": "2026-12-27T14:18:02.653Z",
+      "checkedAt": "2026-12-28T14:15:54.420Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -527,11 +527,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:42.238Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Wv0f685tGVg": {
       "title": "Banjo the Woodpile Cat (1979)",
-      "checkedAt": "2026-12-27T14:18:02.891Z",
+      "checkedAt": "2026-12-28T14:15:55.273Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -544,11 +544,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:42.445Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "0A_U3ykbpDs": {
       "title": "Nero Wolfe (1979)",
-      "checkedAt": "2026-12-27T14:18:03.422Z",
+      "checkedAt": "2026-12-28T14:15:55.746Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -561,11 +561,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:43.304Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "xRPAGHdt3kc": {
       "title": "Pink Suds (1979)",
-      "checkedAt": "2026-12-27T15:14:43.838Z",
+      "checkedAt": "2026-12-28T14:15:56.269Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -578,11 +578,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:43.343Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "r7tpYCLJBK0": {
       "title": "Vega$: Classic Connection (1979) (S02E10)",
-      "checkedAt": "2026-12-27T15:14:44.599Z",
+      "checkedAt": "2026-12-28T14:15:56.835Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -595,11 +595,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:44.219Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "PZCC-3v81r4": {
       "title": "Lady Oscar: The Rose of Versailles: Fersen kitaguni he saru (1979) (S01E11)",
-      "checkedAt": "2026-12-27T15:14:44.843Z",
+      "checkedAt": "2026-12-28T14:15:57.157Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -612,7 +612,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:44.320Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "AUmtjuVznfM": {
       "title": "The Colbys: A House Divided (1985) (S01E06)",
@@ -1492,7 +1492,7 @@
     },
     "gozOHoiHles": {
       "title": "One Christmas (1994)",
-      "checkedAt": "2026-12-28T13:20:59.032Z",
+      "checkedAt": "2026-12-28T14:15:45.923Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1505,7 +1505,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.710Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:21.152Z",
         "status": "allowed",
@@ -1522,11 +1522,11 @@
     },
     "KgYcDtUx4DI": {
       "title": "Magic Island (1995)",
-      "checkedAt": "2026-12-28T10:21:38.230Z",
+      "checkedAt": "2026-12-28T14:15:45.893Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/KgYcDtUx4DI",
         "watchUrl": "https://www.youtube.com/watch?v=KgYcDtUx4DI"
       },
@@ -1535,7 +1535,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:40.498Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:21.414Z",
         "status": "allowed",
@@ -1544,9 +1544,9 @@
         "watchUrl": "https://www.youtube.com/watch?v=KgYcDtUx4DI"
       },
       "availabilityRecovery": {
-        "checkedAt": "2026-12-28T03:18:21.414Z",
-        "previousCheckedAt": "2026-12-27T21:17:52.844Z",
-        "previousReason": "No matching watch-page video metadata",
+        "checkedAt": "2026-12-28T14:15:45.893Z",
+        "previousCheckedAt": "2026-12-28T10:21:38.230Z",
+        "previousReason": "Watch-page video metadata unavailable",
         "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
@@ -1766,7 +1766,7 @@
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
-      "checkedAt": "2026-12-28T07:21:35.056Z",
+      "checkedAt": "2026-12-28T14:15:49.551Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1779,7 +1779,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.757Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T15:14:49.129Z",
         "status": "allowed",
@@ -1796,7 +1796,7 @@
     },
     "4FwSQbsjnUc": {
       "title": "Who Is Running? (1997)",
-      "checkedAt": "2026-12-28T07:21:36.658Z",
+      "checkedAt": "2026-12-28T14:15:50.536Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1809,11 +1809,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:45.188Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "_F7C1gKnKfo": {
       "title": "Beast Wars II: Lio Convoy's Close Call! (1998)",
-      "checkedAt": "2026-12-28T08:14:53.561Z",
+      "checkedAt": "2026-12-28T14:15:52.423Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1826,7 +1826,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:45.908Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T15:14:50.389Z",
         "status": "allowed",
@@ -1901,7 +1901,7 @@
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
-      "checkedAt": "2026-12-28T07:21:35.000Z",
+      "checkedAt": "2026-12-28T14:15:49.502Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1914,7 +1914,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.946Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "HBaDbWfVmAI": {
       "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
@@ -1935,7 +1935,7 @@
     },
     "sV93_b9eFr4": {
       "title": "Farscape: Die Me, Dichotomy (2000) (S02E22)",
-      "checkedAt": "2026-12-28T08:14:53.486Z",
+      "checkedAt": "2026-12-28T14:15:51.485Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1948,7 +1948,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:09.685Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "NRSx64KGCPY": {
       "title": "Yu-Gi-Oh!: Yugi vs. Pegasus: Match of the Millennium, Part 1 (2000) (S01E35)",
@@ -6746,7 +6746,7 @@
     },
     "aPRRX7-9ZDg": {
       "title": "The Whispering Skull (1944)",
-      "checkedAt": "2026-12-28T07:21:36.873Z",
+      "checkedAt": "2026-12-28T14:15:50.592Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6759,7 +6759,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T17:16:05.356Z",
-      "metadataRefreshes": 1,
+      "metadataRefreshes": 2,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -6811,7 +6811,7 @@
     },
     "89-KvC7iJBc": {
       "title": "The Far Frontier (1948)",
-      "checkedAt": "2026-12-28T07:21:36.873Z",
+      "checkedAt": "2026-12-28T14:15:51.464Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6824,7 +6824,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T18:16:56.898Z",
-      "metadataRefreshes": 1,
+      "metadataRefreshes": 2,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -7062,51 +7062,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T13:21:31.915Z",
+    "checkedAt": "2026-12-28T14:16:34.020Z",
     "uploads": [
-      "rQCjse6LJVk",
       "gozOHoiHles",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "fP4G2tu0fk8",
-      "U_m4sDM3eg4",
-      "03-5cMp8SxQ",
-      "jsxype5qq5w",
-      "hpSPLagLU3M",
-      "8FxZap0eTJU",
-      "FOPBfi9W_vY",
-      "hUXaFj3HNOI",
-      "AyNwy5Fb2Og",
-      "nnl-peDwG9w",
-      "OpvHZxv91jU",
-      "XFFjWlYGT6Q",
-      "4H8FOkQSfJs",
-      "n43lPF8laTU",
-      "GLWxJ8d1wu8"
+      "KgYcDtUx4DI",
+      "ioTEgEcBPXU",
+      "j61KjVNGEIs",
+      "aPRRX7-9ZDg",
+      "4FwSQbsjnUc",
+      "sV93_b9eFr4",
+      "89-KvC7iJBc",
+      "_F7C1gKnKfo",
+      "1sCI8nhlLlg",
+      "W-BeY5NDD1E",
+      "KnB1D34hALU",
+      "KlvPIDHaVZA",
+      "Alkqaua0tio",
+      "Wv0f685tGVg",
+      "0A_U3ykbpDs",
+      "xRPAGHdt3kc",
+      "r7tpYCLJBK0",
+      "PZCC-3v81r4",
+      "eo43KkOQzCQ"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "rQCjse6LJVk",
       "gozOHoiHles",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "fP4G2tu0fk8",
-      "U_m4sDM3eg4",
-      "03-5cMp8SxQ",
-      "jsxype5qq5w",
-      "hpSPLagLU3M",
-      "8FxZap0eTJU",
-      "FOPBfi9W_vY",
-      "hUXaFj3HNOI",
-      "AyNwy5Fb2Og",
-      "nnl-peDwG9w",
-      "OpvHZxv91jU",
-      "XFFjWlYGT6Q",
-      "4H8FOkQSfJs",
-      "n43lPF8laTU",
-      "GLWxJ8d1wu8"
+      "KgYcDtUx4DI",
+      "ioTEgEcBPXU",
+      "j61KjVNGEIs",
+      "aPRRX7-9ZDg",
+      "4FwSQbsjnUc",
+      "sV93_b9eFr4",
+      "89-KvC7iJBc",
+      "_F7C1gKnKfo",
+      "1sCI8nhlLlg",
+      "W-BeY5NDD1E",
+      "KnB1D34hALU",
+      "KlvPIDHaVZA",
+      "Alkqaua0tio",
+      "Wv0f685tGVg",
+      "0A_U3ykbpDs",
+      "xRPAGHdt3kc",
+      "r7tpYCLJBK0",
+      "PZCC-3v81r4",
+      "eo43KkOQzCQ"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
@@ -7116,7 +7116,15 @@
       "reason": "All 20 exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. Metadata does not verify visible picture playback.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No new changing visible frames were gathered this run. Local browser executables remain absent. The latest bounded cloud-Chrome station-page probe for O1r0ARstcSc at 2026-12-28T10:22:35Z through 10:23:16Z showed Tuning in, Reconnecting and Still loading without visible program frames; it remains unverified and its reported startup timeouts are preserved. The earlier standalone embed Error 153 and complete per-upload visual history are preserved. Xbox playback cannot be verified directly. Do not repeat blocked visual probes at scale or treat metadata as a picture pass."
+    "visualLimitation": "No new changing visible frames were gathered this run. The /usr/bin/chromium launcher exists, but chromium --version failed with exit 127 because /usr/lib/chromium/chromium is absent; the Playwright browser cache is also absent. Local visual testing remains unavailable. The latest bounded cloud-Chrome station-page probe for O1r0ARstcSc at 2026-12-28T10:22:35Z through 10:23:16Z remained unverified without visible program frames; its reported startup timeouts, the earlier standalone embed Error 153 and all per-upload visual histories are preserved. Xbox playback cannot be verified directly. Do not repeat blocked probes at scale or treat metadata as a picture pass.",
+    "environmentCheck": {
+      "checkedAt": "2026-12-28T14:17:29.554Z",
+      "command": "chromium --version",
+      "exitCode": 127,
+      "reason": "Chromium launcher could not execute missing /usr/lib/chromium/chromium browser binary",
+      "playwrightBrowserCachePresent": false,
+      "visualTesting": "unavailable"
+    }
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-28T00:14:48.708Z"

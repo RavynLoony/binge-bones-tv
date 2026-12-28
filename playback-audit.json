@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T03:18:59.913Z",
+  "updatedAt": "2026-12-28T04:14:30.130Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -1198,7 +1198,7 @@
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
-      "checkedAt": "2026-12-28T03:18:16.371Z",
+      "checkedAt": "2026-12-28T04:12:58.745Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1211,7 +1211,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.931Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:04.216Z",
         "status": "allowed",
@@ -1258,11 +1258,11 @@
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
-      "checkedAt": "2026-12-28T00:20:54.826Z",
+      "checkedAt": "2026-12-28T04:12:58.738Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "No matching watch-page video metadata",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/TDmgFmj1vYk",
         "watchUrl": "https://www.youtube.com/watch?v=TDmgFmj1vYk"
       },
@@ -1271,13 +1271,19 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:37.957Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:05.229Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/TDmgFmj1vYk",
         "watchUrl": "https://www.youtube.com/watch?v=TDmgFmj1vYk"
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-28T04:12:58.738Z",
+        "previousCheckedAt": "2026-12-28T00:20:54.826Z",
+        "previousReason": "No matching watch-page video metadata",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "u5iG4PCQEk0": {
@@ -4729,7 +4735,7 @@
     },
     "cB7WQkTcDwc": {
       "title": "Der Kongress tanzt (1955)",
-      "checkedAt": "2026-12-27T06:12:14.924Z",
+      "checkedAt": "2026-12-28T04:13:03.053Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4742,11 +4748,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:43.382Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "h6J7nBTTzrs": {
       "title": "Death Valley Days: The Hangman Waits (S04E08) (1955)",
-      "checkedAt": "2026-12-27T06:12:15.742Z",
+      "checkedAt": "2026-12-28T04:13:03.290Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4759,15 +4765,15 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:43.591Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "4EWEfQegP5w": {
       "title": "The Girl Can't Help It (1956)",
-      "checkedAt": "2026-12-27T06:12:15.806Z",
+      "checkedAt": "2026-12-28T04:13:04.226Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "YouTube did not confirm embedded playback",
         "embedUrl": "https://www.youtube.com/embed/4EWEfQegP5w",
         "watchUrl": "https://www.youtube.com/watch?v=4EWEfQegP5w"
       },
@@ -4776,11 +4782,18 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:44.239Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T06:12:15.806Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/4EWEfQegP5w",
+        "watchUrl": "https://www.youtube.com/watch?v=4EWEfQegP5w"
+      }
     },
     "By6ImJQjo3Q": {
       "title": "The Adventures of Ozzie and Harriet: The Busy Christmas (S05E12) (1956)",
-      "checkedAt": "2026-12-27T06:12:16.484Z",
+      "checkedAt": "2026-12-28T04:13:04.243Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4793,11 +4806,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:44.463Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "pPDTDP1CJDA": {
       "title": "Windom's Way (1957)",
-      "checkedAt": "2026-12-27T06:12:17.351Z",
+      "checkedAt": "2026-12-28T04:13:05.227Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4810,11 +4823,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:45.369Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "mCOjyXiXX6M": {
       "title": "Father Knows Best: The Angel's Sweater (S03E15) (1956)",
-      "checkedAt": "2026-12-27T06:12:16.693Z",
+      "checkedAt": "2026-12-28T04:13:04.474Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4827,11 +4840,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:45.197Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "nbaOJ9fc7zQ": {
       "title": "Wien, du Stadt meiner Träume (1957)",
-      "checkedAt": "2026-12-27T06:12:17.600Z",
+      "checkedAt": "2026-12-28T04:13:05.398Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4844,11 +4857,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:46.237Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "A9UactPnzd4": {
       "title": "Magoo's Private War (1957)",
-      "checkedAt": "2026-12-27T07:13:38.060Z",
+      "checkedAt": "2026-12-28T04:13:06.350Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4861,11 +4874,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:46.271Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "LRExaNVSUzc": {
       "title": "Christine (1958)",
-      "checkedAt": "2026-12-27T07:13:38.886Z",
+      "checkedAt": "2026-12-28T04:13:07.524Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4878,11 +4891,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:43.723Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "q1XBom-gYVs": {
       "title": "Immer wenn der Tag beginnt (1957)",
-      "checkedAt": "2026-12-27T07:13:38.273Z",
+      "checkedAt": "2026-12-28T04:13:06.520Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4895,11 +4908,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:43.713Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "zrW-h7S0VJU": {
       "title": "A Date by Christmas Eve (2019)",
-      "checkedAt": "2026-12-27T07:13:39.089Z",
+      "checkedAt": "2026-12-28T04:13:07.568Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4912,11 +4925,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:46.717Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "jZbaNnoZPNA": {
       "title": "Vater, Mutter und neun Kinder (1958)",
-      "checkedAt": "2026-12-27T07:13:39.677Z",
+      "checkedAt": "2026-12-28T04:13:08.557Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4929,11 +4942,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:46.848Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "o-it0Qt5MM8": {
       "title": "Amore e guai... (1958)",
-      "checkedAt": "2026-12-27T07:13:39.948Z",
+      "checkedAt": "2026-12-28T04:13:08.736Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4946,11 +4959,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:47.669Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "aDdhSCnJEtA": {
       "title": "77 Sunset Strip (1959) (S01E11)",
-      "checkedAt": "2026-12-27T07:13:40.578Z",
+      "checkedAt": "2026-12-28T04:13:09.577Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4963,11 +4976,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:47.764Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "kmo6lZcdkO0": {
       "title": "Patriot Act with Hasan Minhaj: How America Is Causing Global Obesity (2019) (S05E07)",
-      "checkedAt": "2026-12-27T07:13:40.773Z",
+      "checkedAt": "2026-12-28T04:13:09.878Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4980,11 +4993,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:48.526Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "2t1YsPF9M3U": {
       "title": "A Sina do Aventureiro (1958)",
-      "checkedAt": "2026-12-27T07:13:41.405Z",
+      "checkedAt": "2026-12-28T04:13:10.777Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4997,11 +5010,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:48.663Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "oqW3_AZRSlw": {
       "title": "The Goes Wrong Show: The Nativity (2020) (S02E00)",
-      "checkedAt": "2026-12-27T07:13:41.569Z",
+      "checkedAt": "2026-12-28T04:13:10.976Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5014,11 +5027,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:49.532Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "7LF3RRbVm5g": {
       "title": "IMDb Originals: In Memoriam 2020 (2020) (S03E123)",
-      "checkedAt": "2026-12-27T07:13:42.386Z",
+      "checkedAt": "2026-12-28T04:13:11.801Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5031,7 +5044,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:49.791Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Ak2U-DBRnzQ": {
       "title": "Loves Spell (2020)",
@@ -6625,58 +6638,58 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T03:18:59.913Z",
+    "checkedAt": "2026-12-28T04:14:30.130Z",
     "uploads": [
+      "TDmgFmj1vYk",
       "eLhJnFccTCU",
-      "qkm4JYSzE70",
-      "hq22q7yNzLM",
-      "u5iG4PCQEk0",
-      "gozOHoiHles",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "j_Fv1JSxEUk",
-      "aAJCyyx-Puo",
-      "bzP9II7Lj3M",
-      "iKDIxs7zQoc",
-      "qkEpuOyaJvo",
-      "AUmtjuVznfM",
-      "jTScUYJeNDM",
-      "w4cEG2Vl8iM",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0"
+      "h6J7nBTTzrs",
+      "cB7WQkTcDwc",
+      "4EWEfQegP5w",
+      "By6ImJQjo3Q",
+      "mCOjyXiXX6M",
+      "nbaOJ9fc7zQ",
+      "pPDTDP1CJDA",
+      "q1XBom-gYVs",
+      "A9UactPnzd4",
+      "zrW-h7S0VJU",
+      "LRExaNVSUzc",
+      "jZbaNnoZPNA",
+      "o-it0Qt5MM8",
+      "aDdhSCnJEtA",
+      "kmo6lZcdkO0",
+      "2t1YsPF9M3U",
+      "oqW3_AZRSlw",
+      "7LF3RRbVm5g"
     ],
     "newUploads": [],
     "refreshedUploads": [
+      "TDmgFmj1vYk",
       "eLhJnFccTCU",
-      "qkm4JYSzE70",
-      "hq22q7yNzLM",
-      "u5iG4PCQEk0",
-      "gozOHoiHles",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "j_Fv1JSxEUk",
-      "aAJCyyx-Puo",
-      "bzP9II7Lj3M",
-      "iKDIxs7zQoc",
-      "qkEpuOyaJvo",
-      "AUmtjuVznfM",
-      "jTScUYJeNDM",
-      "w4cEG2Vl8iM",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0"
+      "h6J7nBTTzrs",
+      "cB7WQkTcDwc",
+      "4EWEfQegP5w",
+      "By6ImJQjo3Q",
+      "mCOjyXiXX6M",
+      "nbaOJ9fc7zQ",
+      "pPDTDP1CJDA",
+      "q1XBom-gYVs",
+      "A9UactPnzd4",
+      "zrW-h7S0VJU",
+      "LRExaNVSUzc",
+      "jZbaNnoZPNA",
+      "o-it0Qt5MM8",
+      "aDdhSCnJEtA",
+      "kmo6lZcdkO0",
+      "2t1YsPF9M3U",
+      "oqW3_AZRSlw",
+      "7LF3RRbVm5g"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
-      "allowedUploads": 20,
-      "unverifiedUploads": 0,
+      "allowedUploads": 19,
+      "unverifiedUploads": 1,
       "confirmedFailures": 0,
-      "reason": "All 20 exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. Metadata does not verify visible picture playback.",
+      "reason": "Nineteen exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. The Girl Can't Help It upload 4EWEfQegP5w did not provide a positive embedding confirmation and remains inconclusive. Preserve its prior positive evidence and programming. Metadata does not verify visible picture playback.",
       "priorEvidencePreserved": true
     },
     "visualLimitation": "No new changing visible frames were gathered. Local browser executables remain absent. The prior bounded cloud-Chrome standalone embed probe returned Error 153 and remains unverified. Preserve its complete visual record and history without repeating the same unsupported probe at scale."

@@ -32,6 +32,10 @@ Run `node --test station-queue.test.js station-live.test.js playback.test.js clo
 
 The Worker retries temporary schedule-fetch failures before using a validated snapshot younger than 90 seconds. The snapshot retains published future boundaries; the broadcast clock and confirmed D1 source failures are resolved afresh. A cold or expired cache and permanent upstream HTTP errors still return a service error. Snapshot use is recorded in Worker logs and requires no additional binding.
 
+A D1 outage keeps the independently published broadcast clock running. The Worker applies its last validated confirmed-source snapshot when available and marks source verification unavailable in the live API response. It does not infer new source failures, viewer counts or completed airings. Diagnostics return unavailable until D1 recovers. No paid-plan upgrade is automatic.
+
+The frequent `/history` query covers programs that started within the last 24 hours and reads a bounded range of the minute primary key. Raw samples still retain 30 days; `airing-records.json` preserves older verified airings. Boundary and gap checks still apply, and a missing or interrupted measurement never counts as a complete zero-viewer airing.
+
 GitHub Pages public repositories expose source and program listings. Never put API keys in these files.
 
 ## Program summaries

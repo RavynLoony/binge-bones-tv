@@ -157,6 +157,10 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {status,
 
 const MINUTE=60000;
 const RETENTION=30*86400000;
+// Maintenance persists older complete airings in its GitHub ledger. Keep the
+// frequent history query on the minute primary key instead of rescanning every
+// retained day on each request. Raw samples still retain the full thirty days.
+const HISTORY_WINDOW=86400000;
 const SCHEDULE_URL='https://raw.githubusercontent.com/RavynLoony/binge-bones-tv/main/schedule.json';
 const SCHEDULE_SNAPSHOT_KEY='https://binge-bones-live.ravyngranholm.workers.dev/internal/published-schedule-v1';
 const SCHEDULE_SNAPSHOT_MAX_AGE=90000;
@@ -275,9 +279,10 @@ async function monitorHealth(db){
 async function history(env){
   await ensureHistory(env.DB);
   const now=Date.now();
-  const report=await env.DB.prepare('WITH sampled AS (SELECT minute,video_id,start_ms,end_ms,LAG(minute) OVER(ORDER BY minute) AS prev_minute,LEAD(minute) OVER(ORDER BY minute) AS next_minute FROM airing_minutes WHERE video_id IS NOT NULL) SELECT a.video_id,a.start_ms,a.end_ms,COUNT(*) AS samples,MIN(a.minute) AS first_minute,MAX(a.minute) AS last_minute,MIN(a.prev_minute) AS before_minute,MAX(a.next_minute) AS after_minute,MAX(CASE WHEN a.prev_minute IS NULL OR a.next_minute IS NULL OR a.minute-a.prev_minute>6 OR a.next_minute-a.minute>6 THEN 1 ELSE 0 END) AS gap,(SELECT COALESCE(MAX(v.seen),0) FROM airing_minutes v WHERE v.minute BETWEEN (a.start_ms/60000)-2 AND ((a.end_ms-1)/60000)) AS watched FROM sampled a WHERE a.start_ms>=? AND a.end_ms<=? GROUP BY a.video_id,a.start_ms,a.end_ms ORDER BY a.start_ms DESC LIMIT 3000').bind(now-RETENTION,now-180000).all();
-  const latest=await env.DB.prepare('SELECT MAX(minute) AS minute FROM airing_minutes WHERE video_id IS NOT NULL').first();
-  return {schema:1,latestSample:latest.minute===null?null:Number(latest.minute)*MINUTE,airings:report.results.map(a=>{const first=Math.ceil(a.start_ms/MINUTE),last=Math.floor((a.end_ms-1)/MINUTE),expected=last-first+1;return {videoId:a.video_id,startAt:new Date(a.start_ms).toISOString(),endAt:new Date(a.end_ms).toISOString(),complete:expected>0&&a.samples>0&&a.gap===0&&a.before_minute!==null&&a.after_minute!==null&&a.before_minute*MINUTE<=a.start_ms&&a.after_minute*MINUTE>=a.end_ms&&a.first_minute>=first&&a.last_minute<=last,watched:Number(a.watched)>0}})};
+  const since=now-HISTORY_WINDOW,firstMinute=Math.floor(since/MINUTE)-2;
+  const report=await env.DB.prepare('WITH sampled AS (SELECT minute,video_id,start_ms,end_ms,LAG(minute) OVER(ORDER BY minute) AS prev_minute,LEAD(minute) OVER(ORDER BY minute) AS next_minute FROM airing_minutes WHERE minute>=? AND video_id IS NOT NULL) SELECT a.video_id,a.start_ms,a.end_ms,COUNT(*) AS samples,MIN(a.minute) AS first_minute,MAX(a.minute) AS last_minute,MIN(a.prev_minute) AS before_minute,MAX(a.next_minute) AS after_minute,MAX(CASE WHEN a.prev_minute IS NULL OR a.next_minute IS NULL OR a.minute-a.prev_minute>6 OR a.next_minute-a.minute>6 THEN 1 ELSE 0 END) AS gap,(SELECT COALESCE(MAX(v.seen),0) FROM airing_minutes v WHERE v.minute BETWEEN (a.start_ms/60000)-2 AND ((a.end_ms-1)/60000)) AS watched FROM sampled a WHERE a.start_ms>=? AND a.end_ms<=? GROUP BY a.video_id,a.start_ms,a.end_ms ORDER BY a.start_ms DESC LIMIT 3000').bind(firstMinute,since,now-180000).all();
+  const latest=await env.DB.prepare('SELECT minute FROM airing_minutes WHERE minute>=? AND video_id IS NOT NULL ORDER BY minute DESC LIMIT 1').bind(firstMinute).first();
+  return {schema:1,windowStart:new Date(since).toISOString(),latestSample:latest?.minute==null?null:Number(latest.minute)*MINUTE,airings:report.results.map(a=>{const first=Math.ceil(a.start_ms/MINUTE),last=Math.floor((a.end_ms-1)/MINUTE),expected=last-first+1;return {videoId:a.video_id,startAt:new Date(a.start_ms).toISOString(),endAt:new Date(a.end_ms).toISOString(),complete:expected>0&&a.samples>0&&a.gap===0&&a.before_minute!==null&&a.after_minute!==null&&a.before_minute*MINUTE<=a.start_ms&&a.after_minute*MINUTE>=a.end_ms&&a.first_minute>=first&&a.last_minute<=last,watched:Number(a.watched)>0}})};
 }
 
 
@@ -320,14 +325,39 @@ async function checkFailure(db,id){
   if(!claim.meta.changes)return;
   if(await verifySource(id))await db.prepare('UPDATE source_failures SET confirmed_at=? WHERE video_id=? AND checked_at=?').bind(Date.now(),id,now).run();
 }
+const FAILURE_SNAPSHOT_KEY='https://binge-bones-live.ravyngranholm.workers.dev/internal/confirmed-failures-v1';
+let failureMemo;
+function validFailures(rows){
+  return Array.isArray(rows)&&rows.every(f=>/^[A-Za-z0-9_-]{11}$/.test(f.videoId||'')&&Number.isSafeInteger(f.confirmedAt)&&f.confirmedAt>0&&f.confirmedAt<=Date.now());
+}
 async function confirmedFailures(db){
   await ensureFailures(db);
   const rows=await db.prepare('SELECT video_id,confirmed_at FROM source_failures WHERE confirmed_at IS NOT NULL').all();
-  return rows.results.map(r=>({videoId:r.video_id,confirmedAt:r.confirmed_at}));
+  const failures=rows.results.map(r=>({videoId:r.video_id,confirmedAt:r.confirmed_at}));
+  const now=Date.now(),prior=failureMemo;
+  failureMemo={failures,checkedAt:now};
+  if(globalThis.caches?.default&&(!prior||JSON.stringify(prior.failures)!==JSON.stringify(failures)||now-(prior.cachedAt||0)>=MINUTE)){
+    try{await caches.default.put(FAILURE_SNAPSHOT_KEY,new Response(JSON.stringify(failureMemo),{headers:{'Content-Type':'application/json','Cache-Control':'max-age=86400'}}));failureMemo.cachedAt=now}catch{}
+  }else if(prior)failureMemo.cachedAt=prior.cachedAt;
+  return failures;
+}
+async function knownFailures(){
+  const valid=record=>record&&Number.isFinite(record.checkedAt)&&Date.now()-record.checkedAt>=0&&Date.now()-record.checkedAt<86400000&&validFailures(record.failures);
+  if(valid(failureMemo))return failureMemo;
+  try{const cached=await globalThis.caches?.default?.match(FAILURE_SNAPSHOT_KEY);if(cached){const record=await cached.json();if(valid(record))return record}}catch{}
+  return null;
 }
 async function loadLiveSchedule(env){
   const base=await readPublishedSchedule('live',Date.now());
-  return effectiveSchedule(base,await confirmedFailures(env.DB));
+  try{return effectiveSchedule(base,await confirmedFailures(env.DB))}
+  catch(error){
+    // A diagnostics outage cannot stop an independently published station
+    // clock. Retain known confirmed skips; never infer a new source failure or
+    // a complete/zero-viewer measurement from missing storage observations.
+    const known=await knownFailures();
+    console.warn('source_verification_unavailable_using_published_clock',{error:error.name,message:error.message,knownAt:known?.checkedAt??null});
+    return {...effectiveSchedule(base,known?.failures||[]),sourceVerification:{status:'unavailable',knownAt:known?.checkedAt??null,fallback:known?'last-confirmed':'published-schedule'}};
+  }
 }
 function recentSchedule(schedule,now=Date.now()){
   return broadcastSchedule(schedule,now);

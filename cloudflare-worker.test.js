@@ -7,15 +7,15 @@ const source=fs.readFileSync(__dirname+'/cloudflare-worker.js','utf8');
 const start=Date.parse('2026-12-26T08:42:24.176Z');
 const program=(videoId)=>({kind:'youtube',videoId,title:videoId,duration:600});
 const lineup=()=>({schema:1,versions:[{startAt:new Date(start).toISOString(),items:[program('AAAAAAAAAAA'),program('BBBBBBBBBBB')]}]});
-function setup(responses,{failures=[],clock=start+120000,cache,onParse}={}){
+function setup(responses,{failures=[],clock=start+120000,cache,onParse,dbError}={}){
   const requests=[],warnings=[],errors=[],samples=[],queries=[];
   const db={prepare(sql){
     queries.push(sql);
     const query={
       bind(...params){return {...query,params}},
-      async first(){return sql.includes('COUNT(*)')?{watching:0}:null},
-      async all(){return {results:failures}},
-      async run(){if(sql.startsWith('INSERT INTO airing_minutes'))samples.push(this.params)}
+      async first(){const error=dbError?.(sql,'first');if(error)throw error;return sql.includes('COUNT(*)')?{watching:0}:null},
+      async all(){const error=dbError?.(sql,'all');if(error)throw error;return {results:failures}},
+      async run(){const error=dbError?.(sql,'run');if(error)throw error;if(sql.startsWith('INSERT INTO airing_minutes'))samples.push(this.params)}
     };
     return query;
   }};
@@ -33,7 +33,7 @@ function setup(responses,{failures=[],clock=start+120000,cache,onParse}={}){
       return next;
     }
   };
-  const api=vm.runInNewContext(source.replace('export default','const worker =')+';({worker,loadLiveSchedule,monitor,liveSlot,verifySource})',context);
+  const api=vm.runInNewContext(source.replace('export default','const worker =')+';({worker,loadLiveSchedule,monitor,liveSlot,verifySource,history})',context);
   const env={DB:db};
   const live=()=>api.worker.fetch({url:'https://station.invalid/live-schedule',method:'GET'},env);
   return {api,env,live,state,requests,warnings,errors,samples,queries};
@@ -322,4 +322,67 @@ test('temporary source metadata errors remain inconclusive while existing 401 an
     assert.equal(await h.api.verifySource('AAAAAAAAAAA'),status===401||status===404);
     assert.equal(h.requests.length,1);
   }
+});
+
+test('D1 exhaustion preserves the published current slot and signals unavailable verification',async()=>{
+  const data=lineup(),cut=start+600000;
+  data.versions.push({startAt:new Date(cut).toISOString(),items:[program('CCCCCCCCCCC')]});
+  const h=setup([ok(data)],{dbError:()=>Error('D1_ERROR: daily row read limit')});
+  const response=await h.live(),result=await response.json();
+  assert.equal(response.status,200);
+  assert.deepEqual(result.versions,data.versions);
+  assert.deepEqual(result.sourceVerification,{status:'unavailable',knownAt:null,fallback:'published-schedule'});
+  const slot=h.api.liveSlot(result.versions,h.state.clock);
+  assert.equal(slot.p.videoId,'AAAAAAAAAAA');assert.equal(slot.start,start);assert.equal(slot.end,cut);
+  assert.equal(h.samples.length,0);
+});
+
+test('a cold Worker retains previously confirmed skips during D1 exhaustion, then accepts fresh programming',async()=>{
+  const cache=snapshotCache(),failure={video_id:'AAAAAAAAAAA',confirmed_at:start+60000};
+  const first=setup([ok()],{cache,failures:[failure]});await first.live();
+  let unavailable=true;
+  const next=setup([ok(),ok()],{cache,clock:start+150000,dbError:()=>unavailable?Error('D1 quota'):null});
+  const degraded=await (await next.live()).json();
+  assert.equal(degraded.sourceVerification.fallback,'last-confirmed');
+  assert.equal(next.api.liveSlot(degraded.versions,next.state.clock).p.videoId,'BBBBBBBBBBB');
+  unavailable=false;
+  const healthy=await (await next.live()).json();
+  assert.equal(healthy.sourceVerification,undefined);
+  assert.equal(next.api.liveSlot(healthy.versions,next.state.clock).p.videoId,'AAAAAAAAAAA');
+});
+
+test('invalid or stale failure snapshots cannot invent a source skip',async()=>{
+  for(const record of [{checkedAt:start+121000,failures:[{videoId:'AAAAAAAAAAA',confirmedAt:start+60000}]},
+    {checkedAt:start-86400000,failures:[{videoId:'AAAAAAAAAAA',confirmedAt:start-1000}]},
+    {checkedAt:start+120000,failures:[{videoId:'AAAAAAAAAAA',confirmedAt:start+999999}]}]){
+    const cache=snapshotCache();cache.entries.set('https://binge-bones-live.ravyngranholm.workers.dev/internal/confirmed-failures-v1',JSON.stringify(record));
+    const h=setup([ok()],{cache,dbError:()=>Error('D1 quota')});
+    const result=await (await h.live()).json();
+    assert.equal(result.sourceVerification.fallback,'published-schedule');
+    assert.equal(h.api.liveSlot(result.versions,h.state.clock).p.videoId,'AAAAAAAAAAA');
+  }
+});
+
+test('D1 failure cannot be converted into a complete zero-viewer measurement',async()=>{
+  const h=setup([],{dbError:()=>Error('D1 quota')});
+  await assert.rejects(h.api.monitor({scheduledTime:h.state.clock},h.env),/D1 quota/);
+  assert.equal(h.samples.length,0);
+  const history=await h.api.worker.fetch({url:'https://station.invalid/history',method:'GET'},h.env);
+  assert.equal(history.status,503);
+});
+
+test('history scans only the recent primary-key range and retains full-slot completeness rules',async()=>{
+  const h=setup([],{clock:start+3600000}),queries=[];
+  const first=Math.ceil(start/60000),last=Math.floor((start+600000-1)/60000);
+  const row={video_id:'AAAAAAAAAAA',start_ms:start,end_ms:start+600000,samples:last-first+1,
+    first_minute:first,last_minute:last,before_minute:first-1,after_minute:last+1,gap:0,watched:0};
+  const rows=[row,{...row,video_id:'BBBBBBBBBBB',before_minute:null},{...row,video_id:'CCCCCCCCCCC',gap:1,watched:1}];
+  const db={prepare(sql){const q={bind(...params){queries.push({sql,params});return q},async run(){},async all(){return{results:rows}},async first(){return{minute:last+1}}};return q}};
+  const result=await h.api.history({DB:db});
+  assert.equal(result.windowStart,new Date(h.state.clock-86400000).toISOString());
+  assert.equal(result.airings[0].complete,true);assert.equal(result.airings[0].watched,false);
+  assert.equal(result.airings[1].complete,false);assert.equal(result.airings[2].complete,false);assert.equal(result.airings[2].watched,true);
+  const report=queries.find(q=>q.sql.startsWith('WITH sampled'));
+  assert.match(report.sql,/FROM airing_minutes WHERE minute>=\? AND video_id IS NOT NULL/);
+  assert.deepEqual(report.params,[Math.floor((h.state.clock-86400000)/60000)-2,h.state.clock-86400000,h.state.clock-180000]);
 });

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T10:24:55.157Z",
+  "updatedAt": "2026-12-28T11:20:32.905Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 311,
+    "metadataAllowed": 313,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -768,7 +768,7 @@
     },
     "ZJj_7C5NiNI": {
       "title": "Robert Townsend and His Partners in Crime (1987)",
-      "checkedAt": "2026-12-27T12:16:03.762Z",
+      "checkedAt": "2026-12-28T11:18:44.659Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -781,7 +781,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:48.464Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "4H8FOkQSfJs": {
       "title": "The Jeweller's Shop (1988)",
@@ -853,7 +853,7 @@
     },
     "gG9lN3DQjdU": {
       "title": "Sõda (1987)",
-      "checkedAt": "2026-12-27T12:16:03.752Z",
+      "checkedAt": "2026-12-28T11:18:43.811Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -866,7 +866,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:23.124Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "C35_-tl98k8": {
       "title": "Marcus Welby, M.D.: A Holiday Affair (1988)",
@@ -1402,7 +1402,7 @@
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
-      "checkedAt": "2026-12-28T07:21:35.905Z",
+      "checkedAt": "2026-12-28T11:18:32.742Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1415,7 +1415,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:35.479Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:04.272Z",
         "status": "allowed",
@@ -1462,7 +1462,7 @@
     },
     "rQCjse6LJVk": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
-      "checkedAt": "2026-12-28T08:14:54.558Z",
+      "checkedAt": "2026-12-28T11:18:32.750Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1475,7 +1475,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.599Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T19:20:01.293Z",
         "status": "allowed",
@@ -1732,7 +1732,7 @@
     },
     "KXUWnGL_Kcc": {
       "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
-      "checkedAt": "2026-12-28T05:16:13.166Z",
+      "checkedAt": "2026-12-28T11:18:36.836Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1745,11 +1745,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.623Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "QsUspOBEsw8": {
       "title": "Auguri professore (1997)",
-      "checkedAt": "2026-12-28T05:16:14.052Z",
+      "checkedAt": "2026-12-28T11:18:37.747Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1762,7 +1762,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.289Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
@@ -1867,7 +1867,7 @@
     },
     "aPm6poWNtcw": {
       "title": "One Love: The Bob Marley All-Star Tribute (1999)",
-      "checkedAt": "2026-12-28T05:16:13.013Z",
+      "checkedAt": "2026-12-28T11:18:36.753Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1880,7 +1880,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:46.861Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
@@ -6321,7 +6321,7 @@
     },
     "pO5lNzRarAg": {
       "title": "Der Kommissar: Das Ungeheuer (1969) (S01E14)",
-      "checkedAt": "2026-12-27T11:21:40.399Z",
+      "checkedAt": "2026-12-28T11:18:37.815Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6334,11 +6334,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:21:59.965Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "QFPDLEXINbI": {
       "title": "The Inspector: Le Ball and Chain Gang (1968)",
-      "checkedAt": "2026-12-27T11:21:40.527Z",
+      "checkedAt": "2026-12-28T11:18:38.663Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6351,11 +6351,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:00.027Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "G6ZLZQGydPc": {
       "title": "The Pink Panther: We Give Pink Stamps (1965)",
-      "checkedAt": "2026-12-27T11:21:41.261Z",
+      "checkedAt": "2026-12-28T11:18:38.705Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6368,11 +6368,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:00.905Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "pTclv2CtQ7o": {
       "title": "The Inspector: Crow de Guerre (1967)",
-      "checkedAt": "2026-12-27T11:21:41.347Z",
+      "checkedAt": "2026-12-28T11:18:39.646Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6385,11 +6385,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:00.949Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "f0Amoz6kCMQ": {
       "title": "Bonanza: A Home for Jamie (1971) (S13E13)",
-      "checkedAt": "2026-12-27T11:21:42.139Z",
+      "checkedAt": "2026-12-28T11:18:40.740Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6402,11 +6402,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:01.937Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "1gyf5ii4hWg": {
       "title": "The Homecoming: A Christmas Story (1971)",
-      "checkedAt": "2026-12-27T11:21:42.065Z",
+      "checkedAt": "2026-12-28T11:18:39.732Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6419,11 +6419,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:01.872Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Ri5V_xyi0Kw": {
       "title": "On the Buses: A Thin Time (1971) (S05E14)",
-      "checkedAt": "2026-12-27T11:21:42.833Z",
+      "checkedAt": "2026-12-28T11:18:40.747Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6436,11 +6436,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:02.775Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "bs6WJ-2BVu0": {
       "title": "Der Seewolf: Das Land der kleinen Zweige (1971) (S01E03)",
-      "checkedAt": "2026-12-27T11:21:42.940Z",
+      "checkedAt": "2026-12-28T11:18:41.698Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6453,11 +6453,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:02.831Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Ue3e6Sx34ZM": {
       "title": "Tatort: Der Boss (1971) (S01E13)",
-      "checkedAt": "2026-12-27T11:21:43.710Z",
+      "checkedAt": "2026-12-28T11:18:41.933Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6470,11 +6470,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:03.711Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "wXVekTBalsk": {
       "title": "Miss Leslie's Dolls (1972)",
-      "checkedAt": "2026-12-27T11:21:43.894Z",
+      "checkedAt": "2026-12-28T11:18:42.624Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6487,11 +6487,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:03.814Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "DG0lOXFWgUg": {
       "title": "Bonanza: The Bucket Dog (1972) (S14E11)",
-      "checkedAt": "2026-12-27T11:21:44.541Z",
+      "checkedAt": "2026-12-28T11:18:42.870Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6504,11 +6504,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:04.655Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "rHqFGwty5CM": {
       "title": "Schloß Hubertus (1973)",
-      "checkedAt": "2026-12-27T11:21:44.658Z",
+      "checkedAt": "2026-12-28T11:18:43.582Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6521,11 +6521,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:04.729Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "u_UD4wxC7qc": {
       "title": "Swept Away (1974)",
-      "checkedAt": "2026-12-27T12:16:10.209Z",
+      "checkedAt": "2026-12-28T11:18:44.883Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6538,7 +6538,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:05.537Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "E6sJFbMhGW0": {
       "title": "Monty Python & the Holy Grail Location Report (1974)",
@@ -6942,12 +6942,12 @@
     },
     "sRogwoV6Gzg": {
       "title": "The Rifleman (1959) S2E14: The Surveyors",
-      "checkedAt": "2026-12-28T10:24:55.157Z",
+      "checkedAt": "2026-12-28T11:18:39.638Z",
       "firstCheckedAt": "2026-12-27T23:23:20.948Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "The supported anniversary planner could not verify this exact upload during this run. This is inconclusive and does not confirm a source failure.",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/sRogwoV6Gzg",
         "watchUrl": "https://www.youtube.com/watch?v=sRogwoV6Gzg"
       },
@@ -6955,7 +6955,7 @@
         "status": "unverified",
         "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
       },
-      "metadataRefreshes": 1,
+      "metadataRefreshes": 2,
       "intake": {
         "status": "programmed",
         "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
@@ -6973,24 +6973,41 @@
         "watchUrl": "https://www.youtube.com/watch?v=sRogwoV6Gzg"
       },
       "priorityAvailabilityEvidence": {
-        "checkedAt": "2026-12-28T10:24:55.157Z",
-        "checkedAtBasis": "Recorded after the planner returned its inconclusive availability result.",
+        "checkedAt": "2026-12-28T11:18:39.638Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
         "workId": 375,
-        "priorityDate": "2026-12-29",
-        "status": "unverified",
-        "visualVerified": false,
-        "published": false
-      }
+        "priorityAt": "2026-12-29T11:40:18.708Z",
+        "status": "allowed",
+        "published": true,
+        "visualVerified": false
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-28T11:18:39.638Z",
+        "previousCheckedAt": "2026-12-28T10:24:55.157Z",
+        "previousReason": "The supported anniversary planner could not verify this exact upload during this run. This is inconclusive and does not confirm a source failure.",
+        "reason": "The supported anniversary planner obtained a fresh positive exact-upload embedding and non-DRM metadata check. Picture remains unverified."
+      },
+      "priorityAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T10:24:55.157Z",
+          "checkedAtBasis": "Recorded after the planner returned its inconclusive availability result.",
+          "source": "station-priority.js planAnniversaries available/checkEmbed",
+          "workId": 375,
+          "priorityDate": "2026-12-29",
+          "status": "unverified",
+          "visualVerified": false,
+          "published": false
+        }
+      ]
     },
     "F1a5nGy6XM4": {
       "title": "The Life and Legend of Wyatt Earp (1959) S5E18: Wells Fargo Calling Marshal Earp",
-      "checkedAt": "2026-12-28T10:24:55.157Z",
+      "checkedAt": "2026-12-28T11:18:39.638Z",
       "firstCheckedAt": "2026-12-27T23:23:22.026Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "The supported anniversary planner could not verify this exact upload during this run. This is inconclusive and does not confirm a source failure.",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/F1a5nGy6XM4",
         "watchUrl": "https://www.youtube.com/watch?v=F1a5nGy6XM4"
       },
@@ -6998,7 +7015,7 @@
         "status": "unverified",
         "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
       },
-      "metadataRefreshes": 1,
+      "metadataRefreshes": 2,
       "intake": {
         "status": "programmed",
         "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
@@ -7016,95 +7033,108 @@
         "watchUrl": "https://www.youtube.com/watch?v=F1a5nGy6XM4"
       },
       "priorityAvailabilityEvidence": {
-        "checkedAt": "2026-12-28T10:24:55.157Z",
-        "checkedAtBasis": "Recorded after the planner returned its inconclusive availability result.",
+        "checkedAt": "2026-12-28T11:18:39.638Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
         "workId": 376,
-        "priorityDate": "2026-12-29",
-        "status": "unverified",
-        "visualVerified": false,
-        "published": false
-      }
+        "priorityAt": "2026-12-29T12:06:05.708Z",
+        "status": "allowed",
+        "published": true,
+        "visualVerified": false
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-28T11:18:39.638Z",
+        "previousCheckedAt": "2026-12-28T10:24:55.157Z",
+        "previousReason": "The supported anniversary planner could not verify this exact upload during this run. This is inconclusive and does not confirm a source failure.",
+        "reason": "The supported anniversary planner obtained a fresh positive exact-upload embedding and non-DRM metadata check. Picture remains unverified."
+      },
+      "priorityAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T10:24:55.157Z",
+          "checkedAtBasis": "Recorded after the planner returned its inconclusive availability result.",
+          "source": "station-priority.js planAnniversaries available/checkEmbed",
+          "workId": 376,
+          "priorityDate": "2026-12-29",
+          "status": "unverified",
+          "visualVerified": false,
+          "published": false
+        }
+      ]
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T10:24:55.157Z",
+    "checkedAt": "2026-12-28T11:19:43.759Z",
     "uploads": [
-      "PGhkXFQF62I",
-      "O1r0ARstcSc",
-      "gozOHoiHles",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "hq22q7yNzLM",
-      "aAJCyyx-Puo",
-      "j_Fv1JSxEUk",
-      "4EWEfQegP5w",
-      "bzP9II7Lj3M",
-      "hFNo-w_3LJU",
-      "ZFQVV1i7TfI",
-      "-LHl0zf09pE",
-      "cUH2w9iic4c",
-      "k0AbD54CR6U",
-      "gNtjCke5ocU",
-      "YudGVcyDUrk",
-      "R4Wdv1imaT4"
+      "rQCjse6LJVk",
+      "aWWRDeJ9H5o",
+      "aPm6poWNtcw",
+      "KXUWnGL_Kcc",
+      "pO5lNzRarAg",
+      "QsUspOBEsw8",
+      "QFPDLEXINbI",
+      "G6ZLZQGydPc",
+      "1gyf5ii4hWg",
+      "pTclv2CtQ7o",
+      "f0Amoz6kCMQ",
+      "Ri5V_xyi0Kw",
+      "bs6WJ-2BVu0",
+      "Ue3e6Sx34ZM",
+      "wXVekTBalsk",
+      "DG0lOXFWgUg",
+      "rHqFGwty5CM",
+      "gG9lN3DQjdU",
+      "ZJj_7C5NiNI",
+      "u_UD4wxC7qc"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "PGhkXFQF62I",
-      "O1r0ARstcSc",
-      "gozOHoiHles",
-      "KgYcDtUx4DI",
-      "nE2ld66WpTA",
-      "qCNa123eAK0",
-      "sf9Jze81Exo",
-      "hq22q7yNzLM",
-      "aAJCyyx-Puo",
-      "j_Fv1JSxEUk",
-      "4EWEfQegP5w",
-      "bzP9II7Lj3M",
-      "hFNo-w_3LJU",
-      "ZFQVV1i7TfI",
-      "-LHl0zf09pE",
-      "cUH2w9iic4c",
-      "k0AbD54CR6U",
-      "gNtjCke5ocU",
-      "YudGVcyDUrk",
-      "R4Wdv1imaT4"
+      "rQCjse6LJVk",
+      "aWWRDeJ9H5o",
+      "aPm6poWNtcw",
+      "KXUWnGL_Kcc",
+      "pO5lNzRarAg",
+      "QsUspOBEsw8",
+      "QFPDLEXINbI",
+      "G6ZLZQGydPc",
+      "1gyf5ii4hWg",
+      "pTclv2CtQ7o",
+      "f0Amoz6kCMQ",
+      "Ri5V_xyi0Kw",
+      "bs6WJ-2BVu0",
+      "Ue3e6Sx34ZM",
+      "wXVekTBalsk",
+      "DG0lOXFWgUg",
+      "rHqFGwty5CM",
+      "gG9lN3DQjdU",
+      "ZJj_7C5NiNI",
+      "u_UD4wxC7qc"
     ],
-    "availabilityOnly": false,
+    "availabilityOnly": true,
     "availabilityResults": {
-      "allowedUploads": 0,
-      "unverifiedUploads": 20,
+      "allowedUploads": 20,
+      "unverifiedUploads": 0,
       "confirmedFailures": 0,
-      "reason": "Nineteen uploads returned watch-page video metadata unavailable; The Girl Can't Help It returned no positive embedding confirmation. No fresh bot, referrer, or source-failure cause is inferred from these inconclusive responses.",
-      "priorPositiveEvidencePreserved": true
+      "reason": "All 20 exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. Metadata does not verify visible picture playback.",
+      "priorEvidencePreserved": true
     },
+    "visualLimitation": "No new visual test was performed this run. Preserve the prior live-station loading/timeout probe and all other visual history. Metadata does not establish visible-picture playback.",
     "priorityAvailabilityChecks": [
       {
         "videoId": "sRogwoV6Gzg",
         "workId": 375,
-        "checkedAt": "2026-12-28T10:24:55.157Z",
-        "status": "unverified",
-        "published": false
+        "checkedAt": "2026-12-28T11:18:39.638Z",
+        "status": "allowed",
+        "published": true,
+        "visualVerified": false
       },
       {
         "videoId": "F1a5nGy6XM4",
         "workId": 376,
-        "checkedAt": "2026-12-28T10:24:55.157Z",
-        "status": "unverified",
-        "published": false
+        "checkedAt": "2026-12-28T11:18:39.638Z",
+        "status": "allowed",
+        "published": true,
+        "visualVerified": false
       }
-    ],
-    "visualProbe": {
-      "videoId": "O1r0ARstcSc",
-      "checkedAt": "2026-12-28T10:23:03Z",
-      "status": "unverified",
-      "actualProgramFramesObserved": false
-    },
-    "visualLimitation": "The live station cloud-Chrome probe remained loading after the standard player and station fallback attempt. No visible program frames were observed. Other uploads received no new visual test; preserve their complete prior visual records."
+    ]
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-28T00:14:48.708Z"

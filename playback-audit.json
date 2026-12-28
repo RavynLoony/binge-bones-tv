@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T11:20:32.905Z",
+  "updatedAt": "2026-12-28T12:27:48.291Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -31,7 +31,7 @@
   "uploads": {
     "Xjyh0O0-XIs": {
       "title": "The Kingdom of Diamonds (1980)",
-      "checkedAt": "2026-12-27T13:16:20.149Z",
+      "checkedAt": "2026-12-28T12:19:32.894Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -45,11 +45,11 @@
       },
       "nextScheduledAt": "2026-12-26T00:25:46.176Z",
       "firstCheckedAt": "2026-12-25T23:21:53.719Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "4sRz964lfcU": {
       "title": "Lion of the Desert (1980)",
-      "checkedAt": "2026-12-27T13:16:19.945Z",
+      "checkedAt": "2026-12-28T12:19:32.081Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -84,11 +84,11 @@
       },
       "nextScheduledAt": "2026-12-25T21:47:04.176Z",
       "firstCheckedAt": "2026-12-25T23:21:53.703Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "CmhALfPiQAw": {
       "title": "Inside Moves (1980)",
-      "checkedAt": "2026-12-27T13:16:20.730Z",
+      "checkedAt": "2026-12-28T12:19:33.066Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -102,7 +102,7 @@
       },
       "nextScheduledAt": "2026-12-26T02:16:13.176Z",
       "firstCheckedAt": "2026-12-25T23:22:00.181Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "fP4G2tu0fk8": {
       "title": "Invasion: UFO (1980)",
@@ -340,7 +340,7 @@
     },
     "eM7K2KYDNHU": {
       "title": "Newhart: The Looks of Love (1983) (S02E09)",
-      "checkedAt": "2026-12-27T13:16:19.010Z",
+      "checkedAt": "2026-12-28T12:19:31.270Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -354,11 +354,11 @@
       },
       "nextScheduledAt": "2026-12-26T16:00:08.176Z",
       "firstCheckedAt": "2026-12-25T23:22:06.752Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "VbaSGbSf3zw": {
       "title": "Don't Open Till Christmas (1984)",
-      "checkedAt": "2026-12-27T13:16:19.329Z",
+      "checkedAt": "2026-12-28T12:19:31.994Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -372,7 +372,7 @@
       },
       "nextScheduledAt": "2026-12-26T16:24:32.176Z",
       "firstCheckedAt": "2026-12-25T23:22:06.910Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "KnB1D34hALU": {
       "title": "Die Wannseekonferenz (1984)",
@@ -1402,7 +1402,7 @@
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
-      "checkedAt": "2026-12-28T11:18:32.742Z",
+      "checkedAt": "2026-12-28T12:19:21.107Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1415,7 +1415,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:35.479Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:04.272Z",
         "status": "allowed",
@@ -1462,7 +1462,7 @@
     },
     "rQCjse6LJVk": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
-      "checkedAt": "2026-12-28T11:18:32.750Z",
+      "checkedAt": "2026-12-28T12:19:21.115Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1475,7 +1475,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.599Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T19:20:01.293Z",
         "status": "allowed",
@@ -1884,7 +1884,7 @@
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
-      "checkedAt": "2026-12-28T06:13:17.619Z",
+      "checkedAt": "2026-12-28T12:19:25.387Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1897,7 +1897,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.106Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
@@ -6542,7 +6542,7 @@
     },
     "E6sJFbMhGW0": {
       "title": "Monty Python & the Holy Grail Location Report (1974)",
-      "checkedAt": "2026-12-27T12:16:10.334Z",
+      "checkedAt": "2026-12-28T12:19:25.456Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6555,11 +6555,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:05.643Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "u6HM5oVNRtI": {
       "title": "The Streets of San Francisco: Mister Nobody (1974) (S03E14)",
-      "checkedAt": "2026-12-27T12:16:11.222Z",
+      "checkedAt": "2026-12-28T12:19:26.446Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6572,11 +6572,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:06.455Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "vjePb2R6q4Q": {
       "title": "Father Brown: The Secret Garden (1974) (S01E13)",
-      "checkedAt": "2026-12-27T12:16:11.244Z",
+      "checkedAt": "2026-12-28T12:19:26.450Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6589,11 +6589,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:22:06.554Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "dmaCQrUtFVU": {
       "title": "The Good Life: Mr. Fix-It (1975) (S02E03)",
-      "checkedAt": "2026-12-27T12:16:11.962Z",
+      "checkedAt": "2026-12-28T12:19:27.296Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6606,11 +6606,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:08.973Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "8n1hHG54zu4": {
       "title": "The Wishing Tree (1976)",
-      "checkedAt": "2026-12-27T12:16:12.005Z",
+      "checkedAt": "2026-12-28T12:19:27.631Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6623,11 +6623,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:08.985Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "X6ne2PooaOM": {
       "title": "Heavenly Swallows (1976)",
-      "checkedAt": "2026-12-27T12:16:12.686Z",
+      "checkedAt": "2026-12-28T12:19:28.184Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6640,11 +6640,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:14.599Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "9SqN8z_SqYk": {
       "title": "Menya eto ne kasaetsya (1976)",
-      "checkedAt": "2026-12-27T12:16:12.915Z",
+      "checkedAt": "2026-12-28T12:19:28.521Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6657,11 +6657,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:14.668Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "cka30m-VpYM": {
       "title": "Wilma (1977)",
-      "checkedAt": "2026-12-27T12:16:13.476Z",
+      "checkedAt": "2026-12-28T12:19:29.264Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6674,11 +6674,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:15.502Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "-M9x0C9Kqrk": {
       "title": "Ota ala nar (1977)",
-      "checkedAt": "2026-12-27T12:16:13.925Z",
+      "checkedAt": "2026-12-28T12:19:29.478Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6691,11 +6691,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:15.689Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "_ucBpt5J9Vs": {
       "title": "Tobi (1978)",
-      "checkedAt": "2026-12-27T12:16:14.704Z",
+      "checkedAt": "2026-12-28T12:19:30.435Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6708,11 +6708,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:16.615Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ERCNVgZ8Ukc": {
       "title": "George & Mildred: The Dorothy Letters (1977) (S02E06)",
-      "checkedAt": "2026-12-27T12:16:14.251Z",
+      "checkedAt": "2026-12-28T12:19:30.196Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6725,11 +6725,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:16.504Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Rzaxs_QD5TU": {
       "title": "The Carpenters: A Christmas Portrait (1978)",
-      "checkedAt": "2026-12-27T13:16:18.317Z",
+      "checkedAt": "2026-12-28T12:19:31.055Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6742,7 +6742,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T15:17:17.415Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "aPRRX7-9ZDg": {
       "title": "The Whispering Skull (1944)",
@@ -7062,51 +7062,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T11:19:43.759Z",
+    "checkedAt": "2026-12-28T12:27:48.291Z",
     "uploads": [
-      "rQCjse6LJVk",
       "aWWRDeJ9H5o",
-      "aPm6poWNtcw",
-      "KXUWnGL_Kcc",
-      "pO5lNzRarAg",
-      "QsUspOBEsw8",
-      "QFPDLEXINbI",
-      "G6ZLZQGydPc",
-      "1gyf5ii4hWg",
-      "pTclv2CtQ7o",
-      "f0Amoz6kCMQ",
-      "Ri5V_xyi0Kw",
-      "bs6WJ-2BVu0",
-      "Ue3e6Sx34ZM",
-      "wXVekTBalsk",
-      "DG0lOXFWgUg",
-      "rHqFGwty5CM",
-      "gG9lN3DQjdU",
-      "ZJj_7C5NiNI",
-      "u_UD4wxC7qc"
+      "rQCjse6LJVk",
+      "E6sJFbMhGW0",
+      "0m7RE5yxxKY",
+      "u6HM5oVNRtI",
+      "vjePb2R6q4Q",
+      "dmaCQrUtFVU",
+      "8n1hHG54zu4",
+      "X6ne2PooaOM",
+      "9SqN8z_SqYk",
+      "cka30m-VpYM",
+      "-M9x0C9Kqrk",
+      "ERCNVgZ8Ukc",
+      "_ucBpt5J9Vs",
+      "Rzaxs_QD5TU",
+      "eM7K2KYDNHU",
+      "VbaSGbSf3zw",
+      "4sRz964lfcU",
+      "Xjyh0O0-XIs",
+      "CmhALfPiQAw"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "rQCjse6LJVk",
       "aWWRDeJ9H5o",
-      "aPm6poWNtcw",
-      "KXUWnGL_Kcc",
-      "pO5lNzRarAg",
-      "QsUspOBEsw8",
-      "QFPDLEXINbI",
-      "G6ZLZQGydPc",
-      "1gyf5ii4hWg",
-      "pTclv2CtQ7o",
-      "f0Amoz6kCMQ",
-      "Ri5V_xyi0Kw",
-      "bs6WJ-2BVu0",
-      "Ue3e6Sx34ZM",
-      "wXVekTBalsk",
-      "DG0lOXFWgUg",
-      "rHqFGwty5CM",
-      "gG9lN3DQjdU",
-      "ZJj_7C5NiNI",
-      "u_UD4wxC7qc"
+      "rQCjse6LJVk",
+      "E6sJFbMhGW0",
+      "0m7RE5yxxKY",
+      "u6HM5oVNRtI",
+      "vjePb2R6q4Q",
+      "dmaCQrUtFVU",
+      "8n1hHG54zu4",
+      "X6ne2PooaOM",
+      "9SqN8z_SqYk",
+      "cka30m-VpYM",
+      "-M9x0C9Kqrk",
+      "ERCNVgZ8Ukc",
+      "_ucBpt5J9Vs",
+      "Rzaxs_QD5TU",
+      "eM7K2KYDNHU",
+      "VbaSGbSf3zw",
+      "4sRz964lfcU",
+      "Xjyh0O0-XIs",
+      "CmhALfPiQAw"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
@@ -7116,25 +7116,7 @@
       "reason": "All 20 exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. Metadata does not verify visible picture playback.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No new visual test was performed this run. Preserve the prior live-station loading/timeout probe and all other visual history. Metadata does not establish visible-picture playback.",
-    "priorityAvailabilityChecks": [
-      {
-        "videoId": "sRogwoV6Gzg",
-        "workId": 375,
-        "checkedAt": "2026-12-28T11:18:39.638Z",
-        "status": "allowed",
-        "published": true,
-        "visualVerified": false
-      },
-      {
-        "videoId": "F1a5nGy6XM4",
-        "workId": 376,
-        "checkedAt": "2026-12-28T11:18:39.638Z",
-        "status": "allowed",
-        "published": true,
-        "visualVerified": false
-      }
-    ]
+    "visualLimitation": "No new changing visible frames were gathered this run. Local browser executables remain absent. The latest bounded cloud-Chrome station-page probe for O1r0ARstcSc at 2026-12-28T10:22:35Z through 10:23:16Z showed Tuning in, Reconnecting and Still loading without visible program frames; it remains unverified and its reported startup timeouts are preserved. The earlier standalone embed Error 153 and complete per-upload visual history are preserved. Xbox playback cannot be verified directly. Do not repeat blocked visual probes at scale or treat metadata as a picture pass."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-28T00:14:48.708Z"

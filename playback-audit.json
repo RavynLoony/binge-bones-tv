@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T04:14:30.130Z",
+  "updatedAt": "2026-12-28T05:16:57.816Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -704,7 +704,7 @@
     },
     "97EKruFytE0": {
       "title": "Råttis (1986)",
-      "checkedAt": "2026-12-27T08:14:48.938Z",
+      "checkedAt": "2026-12-28T05:16:18.347Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -717,7 +717,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:46.915Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "5t_Pi5WTvRo": {
       "title": "Io e mia sorella (1987)",
@@ -1198,7 +1198,7 @@
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
-      "checkedAt": "2026-12-28T04:12:58.745Z",
+      "checkedAt": "2026-12-28T05:16:07.831Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1211,7 +1211,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.931Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:04.216Z",
         "status": "allowed",
@@ -1258,7 +1258,7 @@
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
-      "checkedAt": "2026-12-28T04:12:58.738Z",
+      "checkedAt": "2026-12-28T05:16:07.825Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1271,7 +1271,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:37.957Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:05.229Z",
         "status": "allowed",
@@ -1647,7 +1647,7 @@
     },
     "KXUWnGL_Kcc": {
       "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
-      "checkedAt": "2026-12-27T22:19:06.179Z",
+      "checkedAt": "2026-12-28T05:16:13.166Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1660,11 +1660,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.623Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "QsUspOBEsw8": {
       "title": "Auguri professore (1997)",
-      "checkedAt": "2026-12-27T22:19:06.300Z",
+      "checkedAt": "2026-12-28T05:16:14.052Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1677,7 +1677,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.289Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
@@ -1763,7 +1763,7 @@
     },
     "aPm6poWNtcw": {
       "title": "One Love: The Bob Marley All-Star Tribute (1999)",
-      "checkedAt": "2026-12-27T16:21:16.828Z",
+      "checkedAt": "2026-12-28T05:16:13.013Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1776,7 +1776,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:46.861Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
@@ -5048,7 +5048,7 @@
     },
     "Ak2U-DBRnzQ": {
       "title": "Loves Spell (2020)",
-      "checkedAt": "2026-12-27T07:13:42.418Z",
+      "checkedAt": "2026-12-28T05:16:14.139Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5061,11 +5061,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:50.351Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "kb02fXJfcMQ": {
       "title": "Being Bridget Jones (2020)",
-      "checkedAt": "2026-12-27T07:13:43.281Z",
+      "checkedAt": "2026-12-28T05:16:15.201Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5078,11 +5078,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:50.694Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "gEL8aHfSk-4": {
       "title": "Vader: A Star Wars Theory Fan Series: The Amethyst Blade (2020) (S01E02)",
-      "checkedAt": "2026-12-27T07:13:43.364Z",
+      "checkedAt": "2026-12-28T05:16:15.218Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5095,11 +5095,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:51.223Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "vyJFz33l6BU": {
       "title": "Bình Ngô Đại Chiến (2020)",
-      "checkedAt": "2026-12-27T07:13:44.237Z",
+      "checkedAt": "2026-12-28T05:16:16.373Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5112,11 +5112,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:51.620Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "KBtrQ0GJSV0": {
       "title": "Gilly and Keeves: Uncle Daycare (2020) (S01E02)",
-      "checkedAt": "2026-12-27T07:13:44.508Z",
+      "checkedAt": "2026-12-28T05:16:16.387Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5129,11 +5129,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:52.289Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "ONy6Tzse5yU": {
       "title": "IMDbrief: The Future of Star Wars (2020) (S03E10)",
-      "checkedAt": "2026-12-27T07:13:45.191Z",
+      "checkedAt": "2026-12-28T05:16:17.337Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5146,11 +5146,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:52.481Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "1sCBEzxF_K4": {
       "title": "A Smiling Woman Christmas (2021)",
-      "checkedAt": "2026-12-27T07:13:45.263Z",
+      "checkedAt": "2026-12-28T05:16:17.603Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5163,11 +5163,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:53.166Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "_nMuykkWyN4": {
       "title": "7 vs. Wild: Die letzte Challenge (2021) (S01E14)",
-      "checkedAt": "2026-12-27T08:14:58.534Z",
+      "checkedAt": "2026-12-28T05:16:18.496Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5180,11 +5180,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:53.426Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "Ykj-NjBwL7w": {
       "title": "Man with a Camera: Six Faces of Satan (1958) (S01E10)",
-      "checkedAt": "2026-12-27T08:14:58.990Z",
+      "checkedAt": "2026-12-28T05:16:19.366Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5197,11 +5197,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:54.209Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "D17HTEhMh3s": {
       "title": "Ssora v Lukashakh (1959)",
-      "checkedAt": "2026-12-27T08:14:59.360Z",
+      "checkedAt": "2026-12-28T05:16:20.071Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5214,11 +5214,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:54.417Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "EbfIhuC25Z4": {
       "title": "Peter Gunn: Sepi (S03E12) (1960)",
-      "checkedAt": "2026-12-27T08:14:59.893Z",
+      "checkedAt": "2026-12-28T05:16:20.381Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5231,11 +5231,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:50.317Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "XaKT-q4NYQM": {
       "title": "La paz empieza nunca (1960)",
-      "checkedAt": "2026-12-27T08:15:00.168Z",
+      "checkedAt": "2026-12-28T05:16:21.007Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5248,11 +5248,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:50.328Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "QLYmkrOmxy4": {
       "title": "Maigret: My Friend the Inspector (S01E08) (1960)",
-      "checkedAt": "2026-12-27T08:15:01.045Z",
+      "checkedAt": "2026-12-28T05:16:22.388Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5265,11 +5265,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:54.383Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "YWMUWFofMJA": {
       "title": "Making the Wish: Disney's Newest Cruise Ship (2022)",
-      "checkedAt": "2026-12-27T08:15:00.894Z",
+      "checkedAt": "2026-12-28T05:16:21.336Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5282,7 +5282,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:54.331Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2
     },
     "hHuyaEY5Mhw": {
       "title": "Alfred Hitchcock Presents: The Right Kind of Medicine (S07E11) (1961)",
@@ -6638,58 +6638,58 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T04:14:30.130Z",
+    "checkedAt": "2026-12-28T05:16:57.816Z",
     "uploads": [
-      "TDmgFmj1vYk",
       "eLhJnFccTCU",
-      "h6J7nBTTzrs",
-      "cB7WQkTcDwc",
-      "4EWEfQegP5w",
-      "By6ImJQjo3Q",
-      "mCOjyXiXX6M",
-      "nbaOJ9fc7zQ",
-      "pPDTDP1CJDA",
-      "q1XBom-gYVs",
-      "A9UactPnzd4",
-      "zrW-h7S0VJU",
-      "LRExaNVSUzc",
-      "jZbaNnoZPNA",
-      "o-it0Qt5MM8",
-      "aDdhSCnJEtA",
-      "kmo6lZcdkO0",
-      "2t1YsPF9M3U",
-      "oqW3_AZRSlw",
-      "7LF3RRbVm5g"
+      "TDmgFmj1vYk",
+      "aPm6poWNtcw",
+      "KXUWnGL_Kcc",
+      "QsUspOBEsw8",
+      "Ak2U-DBRnzQ",
+      "gEL8aHfSk-4",
+      "kb02fXJfcMQ",
+      "KBtrQ0GJSV0",
+      "vyJFz33l6BU",
+      "ONy6Tzse5yU",
+      "1sCBEzxF_K4",
+      "97EKruFytE0",
+      "_nMuykkWyN4",
+      "Ykj-NjBwL7w",
+      "D17HTEhMh3s",
+      "EbfIhuC25Z4",
+      "XaKT-q4NYQM",
+      "YWMUWFofMJA",
+      "QLYmkrOmxy4"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "TDmgFmj1vYk",
       "eLhJnFccTCU",
-      "h6J7nBTTzrs",
-      "cB7WQkTcDwc",
-      "4EWEfQegP5w",
-      "By6ImJQjo3Q",
-      "mCOjyXiXX6M",
-      "nbaOJ9fc7zQ",
-      "pPDTDP1CJDA",
-      "q1XBom-gYVs",
-      "A9UactPnzd4",
-      "zrW-h7S0VJU",
-      "LRExaNVSUzc",
-      "jZbaNnoZPNA",
-      "o-it0Qt5MM8",
-      "aDdhSCnJEtA",
-      "kmo6lZcdkO0",
-      "2t1YsPF9M3U",
-      "oqW3_AZRSlw",
-      "7LF3RRbVm5g"
+      "TDmgFmj1vYk",
+      "aPm6poWNtcw",
+      "KXUWnGL_Kcc",
+      "QsUspOBEsw8",
+      "Ak2U-DBRnzQ",
+      "gEL8aHfSk-4",
+      "kb02fXJfcMQ",
+      "KBtrQ0GJSV0",
+      "vyJFz33l6BU",
+      "ONy6Tzse5yU",
+      "1sCBEzxF_K4",
+      "97EKruFytE0",
+      "_nMuykkWyN4",
+      "Ykj-NjBwL7w",
+      "D17HTEhMh3s",
+      "EbfIhuC25Z4",
+      "XaKT-q4NYQM",
+      "YWMUWFofMJA",
+      "QLYmkrOmxy4"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
-      "allowedUploads": 19,
-      "unverifiedUploads": 1,
+      "allowedUploads": 20,
+      "unverifiedUploads": 0,
       "confirmedFailures": 0,
-      "reason": "Nineteen exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. The Girl Can't Help It upload 4EWEfQegP5w did not provide a positive embedding confirmation and remains inconclusive. Preserve its prior positive evidence and programming. Metadata does not verify visible picture playback.",
+      "reason": "All 20 exact uploads passed positive embed preview and matching non-DRM watch-page metadata checks. Metadata does not verify visible picture playback.",
       "priorEvidencePreserved": true
     },
     "visualLimitation": "No new changing visible frames were gathered. Local browser executables remain absent. The prior bounded cloud-Chrome standalone embed probe returned Error 153 and remains unverified. Preserve its complete visual record and history without repeating the same unsupported probe at scale."

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T23:30:24.773Z",
+  "updatedAt": "2026-12-28T00:23:43.831Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 315,
+    "metadataAllowed": 296,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -1084,7 +1084,7 @@
     },
     "_bTRq-hEj0E": {
       "title": "The Moon Warriors (1992)",
-      "checkedAt": "2026-12-27T21:17:51.818Z",
+      "checkedAt": "2026-12-28T00:20:48.358Z",
       "status": "unverified",
       "availability": {
         "status": "unverified",
@@ -1097,22 +1097,31 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.668Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T14:18:00.159Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/_bTRq-hEj0E",
         "watchUrl": "https://www.youtube.com/watch?v=_bTRq-hEj0E"
+      },
+      "lastAvailabilityDiagnostic": {
+        "checkedAt": "2026-12-28T00:22:41.641Z",
+        "http": 200,
+        "matchingVideoDetails": false,
+        "playabilityStatus": "LOGIN_REQUIRED",
+        "reason": "Sign in to confirm you’re not a bot",
+        "botVerification": true,
+        "conclusion": "Testing blocked by YouTube bot verification; not a confirmed unavailable upload."
       }
     },
     "Z4xKgFUAwu8": {
       "title": "Ricky & Barabba (1992)",
-      "checkedAt": "2026-12-27T23:22:50.513Z",
+      "checkedAt": "2026-12-28T00:20:48.364Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/Z4xKgFUAwu8",
         "watchUrl": "https://www.youtube.com/watch?v=Z4xKgFUAwu8"
       },
@@ -1121,15 +1130,31 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:35.903Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T23:22:50.513Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Z4xKgFUAwu8",
+        "watchUrl": "https://www.youtube.com/watch?v=Z4xKgFUAwu8"
+      },
+      "lastAvailabilityDiagnostic": {
+        "checkedAt": "2026-12-28T00:22:42.363Z",
+        "http": 200,
+        "matchingVideoDetails": false,
+        "playabilityStatus": "LOGIN_REQUIRED",
+        "reason": "Sign in to confirm you’re not a bot",
+        "botVerification": true,
+        "conclusion": "Testing blocked by YouTube bot verification; not a confirmed unavailable upload."
+      }
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
-      "checkedAt": "2026-12-27T18:17:04.216Z",
+      "checkedAt": "2026-12-28T00:20:53.828Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/eLhJnFccTCU",
         "watchUrl": "https://www.youtube.com/watch?v=eLhJnFccTCU"
       },
@@ -1138,7 +1163,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.931Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T18:17:04.216Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/eLhJnFccTCU",
+        "watchUrl": "https://www.youtube.com/watch?v=eLhJnFccTCU"
+      }
     },
     "qkm4JYSzE70": {
       "title": "Highlander: See No Evil (1992) (S01E11)",
@@ -1159,11 +1191,11 @@
     },
     "TDmgFmj1vYk": {
       "title": "Scattered Dreams (1993)",
-      "checkedAt": "2026-12-27T18:17:05.229Z",
+      "checkedAt": "2026-12-28T00:20:54.826Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/TDmgFmj1vYk",
         "watchUrl": "https://www.youtube.com/watch?v=TDmgFmj1vYk"
       },
@@ -1172,7 +1204,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:37.957Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T18:17:05.229Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/TDmgFmj1vYk",
+        "watchUrl": "https://www.youtube.com/watch?v=TDmgFmj1vYk"
+      }
     },
     "u5iG4PCQEk0": {
       "title": "Prime Suspect: Keeper of Souls: Part 1 (1993) (S03E01)",
@@ -1217,11 +1256,11 @@
     },
     "aWWRDeJ9H5o": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 1 (1994) (S01E04)",
-      "checkedAt": "2026-12-27T18:17:04.272Z",
+      "checkedAt": "2026-12-28T00:20:54.107Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/aWWRDeJ9H5o",
         "watchUrl": "https://www.youtube.com/watch?v=aWWRDeJ9H5o"
       },
@@ -1230,15 +1269,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:35.479Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T18:17:04.272Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/aWWRDeJ9H5o",
+        "watchUrl": "https://www.youtube.com/watch?v=aWWRDeJ9H5o"
+      }
     },
     "PGhkXFQF62I": {
       "title": "The Adventures of Pete & Pete: Rangeboy (1993) (S01E04)",
-      "checkedAt": "2026-12-27T18:17:03.299Z",
+      "checkedAt": "2026-12-28T00:20:53.011Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/PGhkXFQF62I",
         "watchUrl": "https://www.youtube.com/watch?v=PGhkXFQF62I"
       },
@@ -1247,7 +1293,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:35.434Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T18:17:03.299Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/PGhkXFQF62I",
+        "watchUrl": "https://www.youtube.com/watch?v=PGhkXFQF62I"
+      }
     },
     "rQCjse6LJVk": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
@@ -1494,11 +1547,11 @@
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
-      "checkedAt": "2026-12-27T15:14:49.129Z",
+      "checkedAt": "2026-12-28T00:20:52.808Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/ioTEgEcBPXU",
         "watchUrl": "https://www.youtube.com/watch?v=ioTEgEcBPXU"
       },
@@ -1507,7 +1560,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.757Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T15:14:49.129Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ioTEgEcBPXU",
+        "watchUrl": "https://www.youtube.com/watch?v=ioTEgEcBPXU"
+      }
     },
     "4FwSQbsjnUc": {
       "title": "Who Is Running? (1997)",
@@ -3554,11 +3614,11 @@
     },
     "nXuqqy2ZWdE": {
       "title": "Cyril and Methodius: The Apostles of the Slavs (2013)",
-      "checkedAt": "2026-12-27T03:18:05.751Z",
+      "checkedAt": "2026-12-28T00:20:55.039Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/nXuqqy2ZWdE",
         "watchUrl": "https://www.youtube.com/watch?v=nXuqqy2ZWdE"
       },
@@ -3567,15 +3627,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:27.058Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:05.751Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/nXuqqy2ZWdE",
+        "watchUrl": "https://www.youtube.com/watch?v=nXuqqy2ZWdE"
+      }
     },
     "DRAlK2TaTLk": {
       "title": "BoJack Horseman Christmas Special: Sabrina's Christmas Wish (2014)",
-      "checkedAt": "2026-12-27T03:18:05.773Z",
+      "checkedAt": "2026-12-28T00:20:55.895Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/DRAlK2TaTLk",
         "watchUrl": "https://www.youtube.com/watch?v=DRAlK2TaTLk"
       },
@@ -3584,15 +3651,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:27.231Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:05.773Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/DRAlK2TaTLk",
+        "watchUrl": "https://www.youtube.com/watch?v=DRAlK2TaTLk"
+      }
     },
     "FV8pas46V64": {
       "title": "Byomkesh Phire Elo (2014)",
-      "checkedAt": "2026-12-27T03:18:06.671Z",
+      "checkedAt": "2026-12-28T00:20:56.060Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/FV8pas46V64",
         "watchUrl": "https://www.youtube.com/watch?v=FV8pas46V64"
       },
@@ -3601,15 +3675,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:28.066Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:06.671Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/FV8pas46V64",
+        "watchUrl": "https://www.youtube.com/watch?v=FV8pas46V64"
+      }
     },
     "sBmlLKzMA_s": {
       "title": "Dji. Death Sails (2014)",
-      "checkedAt": "2026-12-27T03:18:06.683Z",
+      "checkedAt": "2026-12-28T00:20:56.921Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/sBmlLKzMA_s",
         "watchUrl": "https://www.youtube.com/watch?v=sBmlLKzMA_s"
       },
@@ -3618,15 +3699,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:28.087Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:06.683Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/sBmlLKzMA_s",
+        "watchUrl": "https://www.youtube.com/watch?v=sBmlLKzMA_s"
+      }
     },
     "fr5A3UTD2h4": {
       "title": "How the 'Dook Stole Christmas (2014)",
-      "checkedAt": "2026-12-27T03:18:07.539Z",
+      "checkedAt": "2026-12-28T00:20:57.226Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/fr5A3UTD2h4",
         "watchUrl": "https://www.youtube.com/watch?v=fr5A3UTD2h4"
       },
@@ -3635,15 +3723,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:28.986Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:07.539Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/fr5A3UTD2h4",
+        "watchUrl": "https://www.youtube.com/watch?v=fr5A3UTD2h4"
+      }
     },
     "m3Qhrs_Uh1c": {
       "title": "The Angry Video Game Nerd: Porky’s (2014) (S08E13)",
-      "checkedAt": "2026-12-27T03:18:07.571Z",
+      "checkedAt": "2026-12-28T00:20:58.042Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/m3Qhrs_Uh1c",
         "watchUrl": "https://www.youtube.com/watch?v=m3Qhrs_Uh1c"
       },
@@ -3652,15 +3747,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:29.003Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:07.571Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/m3Qhrs_Uh1c",
+        "watchUrl": "https://www.youtube.com/watch?v=m3Qhrs_Uh1c"
+      }
     },
     "qJqgvLPTol0": {
       "title": "Not Going Out: Lucy (2014) (S07E09)",
-      "checkedAt": "2026-12-27T03:18:08.367Z",
+      "checkedAt": "2026-12-28T00:20:58.313Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/qJqgvLPTol0",
         "watchUrl": "https://www.youtube.com/watch?v=qJqgvLPTol0"
       },
@@ -3669,15 +3771,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:29.985Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:08.367Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qJqgvLPTol0",
+        "watchUrl": "https://www.youtube.com/watch?v=qJqgvLPTol0"
+      }
     },
     "qk7DT43hwFw": {
       "title": "Nicki Minaj: The Pinkprint Movie (2014)",
-      "checkedAt": "2026-12-27T03:18:08.615Z",
+      "checkedAt": "2026-12-28T00:20:59.164Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/qk7DT43hwFw",
         "watchUrl": "https://www.youtube.com/watch?v=qk7DT43hwFw"
       },
@@ -3686,15 +3795,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:30.080Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T03:18:08.615Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/qk7DT43hwFw",
+        "watchUrl": "https://www.youtube.com/watch?v=qk7DT43hwFw"
+      }
     },
     "Rt6ETe753is": {
       "title": "Shaun the Sheep: Fruit and Nuts (2014) (S04E30)",
-      "checkedAt": "2026-12-27T04:13:49.343Z",
+      "checkedAt": "2026-12-28T00:20:59.304Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/Rt6ETe753is",
         "watchUrl": "https://www.youtube.com/watch?v=Rt6ETe753is"
       },
@@ -3703,15 +3819,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:30.921Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T04:13:49.343Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Rt6ETe753is",
+        "watchUrl": "https://www.youtube.com/watch?v=Rt6ETe753is"
+      }
     },
     "bN0Y3GuR-9A": {
       "title": "Torpedo Alley (1952)",
-      "checkedAt": "2026-12-27T04:13:50.064Z",
+      "checkedAt": "2026-12-28T00:21:00.202Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/bN0Y3GuR-9A",
         "watchUrl": "https://www.youtube.com/watch?v=bN0Y3GuR-9A"
       },
@@ -3720,15 +3843,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:31.112Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T04:13:50.064Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/bN0Y3GuR-9A",
+        "watchUrl": "https://www.youtube.com/watch?v=bN0Y3GuR-9A"
+      }
     },
     "Bknt00olZ0Q": {
       "title": "The Late Late Show with Craig Ferguson: Final Show (2014) (S11E73)",
-      "checkedAt": "2026-12-27T04:13:50.540Z",
+      "checkedAt": "2026-12-28T00:21:00.480Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/Bknt00olZ0Q",
         "watchUrl": "https://www.youtube.com/watch?v=Bknt00olZ0Q"
       },
@@ -3737,15 +3867,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:31.988Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T04:13:50.540Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/Bknt00olZ0Q",
+        "watchUrl": "https://www.youtube.com/watch?v=Bknt00olZ0Q"
+      }
     },
     "a9THmo2xBkk": {
       "title": "Haggada Kone: End of the Rope (2014)",
-      "checkedAt": "2026-12-27T04:13:51.037Z",
+      "checkedAt": "2026-12-28T00:21:01.272Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/a9THmo2xBkk",
         "watchUrl": "https://www.youtube.com/watch?v=a9THmo2xBkk"
       },
@@ -3754,15 +3891,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T08:17:32.126Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T04:13:51.037Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/a9THmo2xBkk",
+        "watchUrl": "https://www.youtube.com/watch?v=a9THmo2xBkk"
+      }
     },
     "6-A4zT8wp8E": {
       "title": "The Unfixable Thought Machine: Health Reminder 3 (2014)",
-      "checkedAt": "2026-12-27T04:13:51.523Z",
+      "checkedAt": "2026-12-28T00:21:01.644Z",
       "status": "unverified",
       "availability": {
-        "status": "allowed",
-        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "status": "unverified",
+        "reason": "No matching watch-page video metadata",
         "embedUrl": "https://www.youtube.com/embed/6-A4zT8wp8E",
         "watchUrl": "https://www.youtube.com/watch?v=6-A4zT8wp8E"
       },
@@ -3771,7 +3915,14 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T09:13:04.606Z",
-      "metadataRefreshes": 1
+      "metadataRefreshes": 2,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-27T04:13:51.523Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/6-A4zT8wp8E",
+        "watchUrl": "https://www.youtube.com/watch?v=6-A4zT8wp8E"
+      }
     },
     "mwzH7eSOwAc": {
       "title": "Death Battle: Kirby VS Majin Buu (2014) (S02E15)",
@@ -6198,68 +6349,63 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-27T23:30:24.773Z",
+    "checkedAt": "2026-12-28T00:23:43.831Z",
     "uploads": [
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "O1r0ARstcSc",
       "Z4xKgFUAwu8",
-      "qkm4JYSzE70",
-      "SZyoW8rUcN4",
-      "IBw8Jz7IwUY",
-      "xQtXsp4tIbw",
-      "0T4YDHw0-VQ",
-      "ZB8LdjHuwEo",
-      "Rq7sUPikhdw",
-      "0uW9qG_sXXE",
-      "OFNGlXuk-9Q",
-      "hpVV2X2fI8k",
-      "kFh6c_CwdBg",
-      "lf1WQLy5J0A",
-      "-FCOjeHru6s",
-      "OwGDVMptn8k",
-      "cP6VqB4klpQ",
-      "GNolxn9CjBQ"
+      "_bTRq-hEj0E",
+      "ioTEgEcBPXU",
+      "PGhkXFQF62I",
+      "eLhJnFccTCU",
+      "aWWRDeJ9H5o",
+      "TDmgFmj1vYk",
+      "nXuqqy2ZWdE",
+      "DRAlK2TaTLk",
+      "FV8pas46V64",
+      "sBmlLKzMA_s",
+      "fr5A3UTD2h4",
+      "m3Qhrs_Uh1c",
+      "qJqgvLPTol0",
+      "qk7DT43hwFw",
+      "Rt6ETe753is",
+      "bN0Y3GuR-9A",
+      "Bknt00olZ0Q",
+      "a9THmo2xBkk",
+      "6-A4zT8wp8E"
     ],
-    "newUploads": [
-      "V9YI4oNxcQE",
-      "NLbe1aniYV0",
-      "sRogwoV6Gzg",
-      "F1a5nGy6XM4"
-    ],
+    "newUploads": [],
     "refreshedUploads": [
-      "Xj2IaCHiOOw",
-      "-rwN_-yx7Jo",
-      "O1r0ARstcSc",
       "Z4xKgFUAwu8",
-      "qkm4JYSzE70",
-      "SZyoW8rUcN4",
-      "IBw8Jz7IwUY",
-      "xQtXsp4tIbw",
-      "0T4YDHw0-VQ",
-      "ZB8LdjHuwEo",
-      "Rq7sUPikhdw",
-      "0uW9qG_sXXE",
-      "OFNGlXuk-9Q",
-      "hpVV2X2fI8k",
-      "kFh6c_CwdBg",
-      "lf1WQLy5J0A",
-      "-FCOjeHru6s",
-      "OwGDVMptn8k",
-      "cP6VqB4klpQ",
-      "GNolxn9CjBQ"
+      "_bTRq-hEj0E",
+      "ioTEgEcBPXU",
+      "PGhkXFQF62I",
+      "eLhJnFccTCU",
+      "aWWRDeJ9H5o",
+      "TDmgFmj1vYk",
+      "nXuqqy2ZWdE",
+      "DRAlK2TaTLk",
+      "FV8pas46V64",
+      "sBmlLKzMA_s",
+      "fr5A3UTD2h4",
+      "m3Qhrs_Uh1c",
+      "qJqgvLPTol0",
+      "qk7DT43hwFw",
+      "Rt6ETe753is",
+      "bN0Y3GuR-9A",
+      "Bknt00olZ0Q",
+      "a9THmo2xBkk",
+      "6-A4zT8wp8E"
     ],
-    "intakeUploads": [
-      "V9YI4oNxcQE",
-      "NLbe1aniYV0",
-      "sRogwoV6Gzg",
-      "F1a5nGy6XM4"
-    ],
-    "activeAuditCount": 20,
-    "intakeCount": 4,
     "availabilityOnly": true,
-    "availabilityNote": "20 active uploads and four approved intake uploads passed local embedding and matching non-DRM video metadata checks. The station helper revalidated the four additions before publishing both queue and catalog together. Previously inconclusive uploads not retested remain unverified.",
-    "visualLimitation": "No new changing visible frames were gathered. Local browser executables are absent. Prior visual evidence, owner-requested retirements, pending intake evidence and confirmed failures are preserved."
+    "availabilityLimitation": {
+      "unverifiedUploads": 20,
+      "reason": "All 20 uploads returned no matching watch-page video metadata after a positive embed preview. Direct diagnostics for The Moon Warriors and Ricky & Barabba returned LOGIN_REQUIRED with bot verification. These are inconclusive checks, not confirmed source failures.",
+      "diagnosedUploads": [
+        "_bTRq-hEj0E",
+        "Z4xKgFUAwu8"
+      ],
+      "priorPositiveEvidencePreserved": true
+    },
+    "visualLimitation": "No new changing visible frames were gathered. The Chromium runtime and Playwright browser executable are absent. Prior visual evidence, approved intake records, owner-requested retirements and confirmed failures are preserved."
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
   "activeLineupEffectiveAt": "2026-12-28T00:14:48.708Z"

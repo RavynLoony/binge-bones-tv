@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T17:20:42.734Z",
+  "updatedAt": "2026-12-28T18:21:49.622Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -412,7 +412,7 @@
     },
     "Jp0MqjNkL3c": {
       "title": "Tutti dentro (1984)",
-      "checkedAt": "2026-12-27T18:17:06.231Z",
+      "checkedAt": "2026-12-28T18:20:33.122Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -425,7 +425,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:33.571Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "t2lvizCGRnw": {
       "title": "Highway to Heaven: Another Song for Christmas (1984) (S01E13)",
@@ -972,7 +972,7 @@
     },
     "rLK5SzSoPUQ": {
       "title": "Degrassi High: Little White Lies (1989) (S04E08)",
-      "checkedAt": "2026-12-27T18:17:02.263Z",
+      "checkedAt": "2026-12-28T18:20:32.027Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -985,11 +985,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:32.265Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "5Z2_mCmzjVE": {
       "title": "Lovushka dlya odinokogo muzhchiny (1990)",
-      "checkedAt": "2026-12-27T19:20:01.194Z",
+      "checkedAt": "2026-12-28T18:20:38.532Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1002,7 +1002,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:32.858Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "QHeD-GsBoBk": {
       "title": "The Trials of Life: Continuing the Line (1990) (S01E12)",
@@ -1679,7 +1679,7 @@
     },
     "sf9Jze81Exo": {
       "title": "Facciamo paradiso (1995)",
-      "checkedAt": "2026-12-28T16:23:17.911Z",
+      "checkedAt": "2026-12-28T18:20:27.156Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1692,7 +1692,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:41.576Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:23.161Z",
         "status": "allowed",
@@ -1720,7 +1720,7 @@
     },
     "j_Fv1JSxEUk": {
       "title": "The Thin Blue Line: Road Rage (1996) (S02E06)",
-      "checkedAt": "2026-12-28T16:23:18.192Z",
+      "checkedAt": "2026-12-28T18:20:27.165Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1733,7 +1733,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:42.297Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:23.561Z",
         "status": "allowed",
@@ -2012,7 +2012,7 @@
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
-      "checkedAt": "2026-12-28T12:19:25.387Z",
+      "checkedAt": "2026-12-28T18:20:31.758Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2025,7 +2025,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.106Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
@@ -2539,7 +2539,7 @@
     },
     "Vm3Ue-JeFnM": {
       "title": "Będzie lepiej (1936)",
-      "checkedAt": "2026-12-27T18:17:05.339Z",
+      "checkedAt": "2026-12-28T18:20:32.779Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2552,11 +2552,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:15.827Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "oLUOCrrfGxU": {
       "title": "Rangle River (1936)",
-      "checkedAt": "2026-12-27T18:17:06.399Z",
+      "checkedAt": "2026-12-28T18:20:33.953Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2569,11 +2569,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:16.725Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "EMuLOxhJV2c": {
       "title": "Artists and Models Abroad (1938)",
-      "checkedAt": "2026-12-27T18:17:07.194Z",
+      "checkedAt": "2026-12-28T18:20:34.160Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2586,7 +2586,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:16.825Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "wRCifT2SXCw": {
       "title": "Michael Shayne, Private Detective (1940)",
@@ -2623,7 +2623,7 @@
     },
     "k-hUckYd7bE": {
       "title": "Miracle on Main Street (1939)",
-      "checkedAt": "2026-12-27T18:17:07.363Z",
+      "checkedAt": "2026-12-28T18:20:35.177Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2636,11 +2636,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:17.717Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "KaogS-OIbro": {
       "title": "Sieben Jahre Pech (1940)",
-      "checkedAt": "2026-12-27T18:17:08.134Z",
+      "checkedAt": "2026-12-28T18:20:35.358Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2653,11 +2653,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:18.191Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "DtFNE7jtTG4": {
       "title": "The Perfect Snob (1941)",
-      "checkedAt": "2026-12-27T18:17:08.563Z",
+      "checkedAt": "2026-12-28T18:20:36.286Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2670,11 +2670,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:18.683Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "71yemX-zvgc": {
       "title": "Road to Happiness (1941)",
-      "checkedAt": "2026-12-27T18:17:08.999Z",
+      "checkedAt": "2026-12-28T18:20:36.483Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2687,11 +2687,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:19.289Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "gnoHtOs-ggM": {
       "title": "Law of the Timber (1941)",
-      "checkedAt": "2026-12-27T18:17:09.571Z",
+      "checkedAt": "2026-12-28T18:20:37.447Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2704,11 +2704,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:19.636Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "FXJDxeEpr9o": {
       "title": "Vaudeville Days (1942)",
-      "checkedAt": "2026-12-27T18:17:09.998Z",
+      "checkedAt": "2026-12-28T18:20:37.451Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2721,11 +2721,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:20.411Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "PQYjpKaryAA": {
       "title": "Der Engel mit dem Saitenspiel (1944)",
-      "checkedAt": "2026-12-27T18:17:10.644Z",
+      "checkedAt": "2026-12-28T18:20:38.424Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2738,11 +2738,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:20.525Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "aiOBmyeWhn4": {
       "title": "The Stork Club (1945)",
-      "checkedAt": "2026-12-27T19:20:02.302Z",
+      "checkedAt": "2026-12-28T18:20:39.566Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2755,11 +2755,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:42.744Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "-7oD6GmYibI": {
       "title": "Sorelle Materassi (1944)",
-      "checkedAt": "2026-12-27T19:20:02.176Z",
+      "checkedAt": "2026-12-28T18:20:39.459Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2772,11 +2772,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:42.731Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "doNxRIZj2rs": {
       "title": "The Drew Carey Show: Drew and the King (2001) (S07E13)",
-      "checkedAt": "2026-12-27T19:20:03.394Z",
+      "checkedAt": "2026-12-28T18:20:40.506Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2789,11 +2789,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:46.980Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "CKi1y03_apQ": {
       "title": "The Bernie Mac Show: A Christmas Story (2001) (S01E07)",
-      "checkedAt": "2026-12-27T19:20:03.158Z",
+      "checkedAt": "2026-12-28T18:20:40.466Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2806,7 +2806,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:46.973Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "rxb5ibh6Hi0": {
       "title": "Swiss Cheese Family Robinson (1947)",
@@ -7309,51 +7309,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T17:20:42.734Z",
+    "checkedAt": "2026-12-28T18:21:49.622Z",
     "uploads": [
-      "qCNa123eAK0",
-      "nE2ld66WpTA",
-      "aPm6poWNtcw",
-      "KXUWnGL_Kcc",
-      "sRogwoV6Gzg",
-      "QsUspOBEsw8",
-      "K1KkiV8yoxg",
-      "F1a5nGy6XM4",
-      "LKzg7HnaVWk",
-      "zcrNS3mm2xo",
-      "9T8XvmHAFUE",
-      "K0rPW-bdxeU",
-      "9jnCjlioSkU",
-      "7Q4RlvCoORc",
-      "ek-FlKPusQQ",
-      "NN6oKj5xI4c",
-      "HCt8Rij1X94",
-      "v1TktwG7L54",
-      "X3QvOV5zjk0",
-      "qkN5tJuBbOE"
+      "j_Fv1JSxEUk",
+      "sf9Jze81Exo",
+      "0m7RE5yxxKY",
+      "rLK5SzSoPUQ",
+      "Vm3Ue-JeFnM",
+      "Jp0MqjNkL3c",
+      "EMuLOxhJV2c",
+      "oLUOCrrfGxU",
+      "k-hUckYd7bE",
+      "KaogS-OIbro",
+      "DtFNE7jtTG4",
+      "71yemX-zvgc",
+      "FXJDxeEpr9o",
+      "gnoHtOs-ggM",
+      "PQYjpKaryAA",
+      "5Z2_mCmzjVE",
+      "-7oD6GmYibI",
+      "aiOBmyeWhn4",
+      "doNxRIZj2rs",
+      "CKi1y03_apQ"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "qCNa123eAK0",
-      "nE2ld66WpTA",
-      "aPm6poWNtcw",
-      "KXUWnGL_Kcc",
-      "sRogwoV6Gzg",
-      "QsUspOBEsw8",
-      "K1KkiV8yoxg",
-      "F1a5nGy6XM4",
-      "LKzg7HnaVWk",
-      "zcrNS3mm2xo",
-      "9T8XvmHAFUE",
-      "K0rPW-bdxeU",
-      "9jnCjlioSkU",
-      "7Q4RlvCoORc",
-      "ek-FlKPusQQ",
-      "NN6oKj5xI4c",
-      "HCt8Rij1X94",
-      "v1TktwG7L54",
-      "X3QvOV5zjk0",
-      "qkN5tJuBbOE"
+      "j_Fv1JSxEUk",
+      "sf9Jze81Exo",
+      "0m7RE5yxxKY",
+      "rLK5SzSoPUQ",
+      "Vm3Ue-JeFnM",
+      "Jp0MqjNkL3c",
+      "EMuLOxhJV2c",
+      "oLUOCrrfGxU",
+      "k-hUckYd7bE",
+      "KaogS-OIbro",
+      "DtFNE7jtTG4",
+      "71yemX-zvgc",
+      "FXJDxeEpr9o",
+      "gnoHtOs-ggM",
+      "PQYjpKaryAA",
+      "5Z2_mCmzjVE",
+      "-7oD6GmYibI",
+      "aiOBmyeWhn4",
+      "doNxRIZj2rs",
+      "CKi1y03_apQ"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
@@ -7373,12 +7373,14 @@
       "visualTesting": "unavailable"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-28T17:20:42.734Z",
+      "checkedAt": "2026-12-28T18:21:49.622Z",
       "storage": "unavailable",
       "reason": "Previously reported D1 free daily row-read limit persists",
       "liveClock": "HTTP 200; published clock remains restored",
       "sourceVerification": {
-        "status": "confirmed-source read succeeded for this live-clock request; source-history endpoint remains unavailable"
+        "status": "unavailable",
+        "knownAt": 1798481356022,
+        "fallback": "last-confirmed"
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "unavailable; existing ledger retained without inventing complete or zero-viewer measurements",
@@ -7405,8 +7407,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-28T17:20:42.734Z",
-      "liveClockLastVerifiedAt": "2026-12-28T17:20:42.734Z"
+      "lastCheckedAt": "2026-12-28T18:21:49.622Z",
+      "liveClockLastVerifiedAt": "2026-12-28T18:21:49.622Z"
     }
   ]
 }

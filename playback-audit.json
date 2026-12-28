@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T12:27:48.291Z",
+  "updatedAt": "2026-12-28T13:21:31.915Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 313,
+    "metadataAllowed": 314,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -106,7 +106,7 @@
     },
     "fP4G2tu0fk8": {
       "title": "Invasion: UFO (1980)",
-      "checkedAt": "2026-12-27T13:16:21.154Z",
+      "checkedAt": "2026-12-28T13:21:04.563Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -120,11 +120,11 @@
       },
       "nextScheduledAt": "2026-12-26T04:09:12.176Z",
       "firstCheckedAt": "2026-12-25T23:22:00.274Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "U_m4sDM3eg4": {
       "title": "Io e Caterina (1980)",
-      "checkedAt": "2026-12-27T13:16:21.577Z",
+      "checkedAt": "2026-12-28T13:21:05.171Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -138,11 +138,11 @@
       },
       "nextScheduledAt": "2026-12-26T05:46:22.176Z",
       "firstCheckedAt": "2026-12-25T23:22:01.132Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "03-5cMp8SxQ": {
       "title": "Tales of the Unexpected: The Party (1980) (S03E09)",
-      "checkedAt": "2026-12-27T13:16:21.943Z",
+      "checkedAt": "2026-12-28T13:21:05.543Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -156,11 +156,11 @@
       },
       "nextScheduledAt": "2026-12-26T07:31:29.176Z",
       "firstCheckedAt": "2026-12-25T23:22:01.227Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "jsxype5qq5w": {
       "title": "A Snow White Christmas (1980)",
-      "checkedAt": "2026-12-27T13:16:22.381Z",
+      "checkedAt": "2026-12-28T13:21:06.241Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -174,11 +174,11 @@
       },
       "nextScheduledAt": "2026-12-26T07:56:17.176Z",
       "firstCheckedAt": "2026-12-25T23:22:01.996Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "hpSPLagLU3M": {
       "title": "La guerra de los niños (1980)",
-      "checkedAt": "2026-12-27T13:16:22.798Z",
+      "checkedAt": "2026-12-28T13:21:06.490Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -192,11 +192,11 @@
       },
       "nextScheduledAt": "2026-12-26T08:42:24.176Z",
       "firstCheckedAt": "2026-12-25T23:22:02.227Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "8FxZap0eTJU": {
       "title": "Benson: Benson's Groupie (1980) (S02E07)",
-      "checkedAt": "2026-12-27T13:16:23.185Z",
+      "checkedAt": "2026-12-28T13:21:07.256Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -210,11 +210,11 @@
       },
       "nextScheduledAt": "2026-12-26T10:03:25.176Z",
       "firstCheckedAt": "2026-12-25T23:22:02.928Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "FOPBfi9W_vY": {
       "title": "Spider-Man: The Incredible Shrinking Spider-Man (1981) (S01E15)",
-      "checkedAt": "2026-12-27T13:16:23.604Z",
+      "checkedAt": "2026-12-28T13:21:07.544Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -228,11 +228,11 @@
       },
       "nextScheduledAt": "2026-12-26T10:27:57.176Z",
       "firstCheckedAt": "2026-12-25T23:22:03.286Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "hUXaFj3HNOI": {
       "title": "Space Warrior Baldios: The Movie (1981)",
-      "checkedAt": "2026-12-27T13:16:23.973Z",
+      "checkedAt": "2026-12-28T13:21:08.421Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -246,11 +246,11 @@
       },
       "nextScheduledAt": "2026-12-26T10:49:44.176Z",
       "firstCheckedAt": "2026-12-25T23:22:03.935Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "AyNwy5Fb2Og": {
       "title": "Outside Edge (1982)",
-      "checkedAt": "2026-12-27T13:16:24.422Z",
+      "checkedAt": "2026-12-28T13:21:08.545Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -264,11 +264,11 @@
       },
       "nextScheduledAt": "2026-12-26T12:15:31.176Z",
       "firstCheckedAt": "2026-12-25T23:22:04.256Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "nnl-peDwG9w": {
       "title": "Super Dimension Fortress Macross: First Contact (1982) (S01E11)",
-      "checkedAt": "2026-12-27T13:16:24.752Z",
+      "checkedAt": "2026-12-28T13:21:09.411Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -282,11 +282,11 @@
       },
       "nextScheduledAt": "2026-12-26T13:49:10.176Z",
       "firstCheckedAt": "2026-12-25T23:22:04.865Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "OpvHZxv91jU": {
       "title": "Archie Bunker's Place: Father Christmas (1982) (S04E11)",
-      "checkedAt": "2026-12-27T13:16:25.277Z",
+      "checkedAt": "2026-12-28T13:21:09.601Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -300,11 +300,11 @@
       },
       "nextScheduledAt": "2026-12-26T14:14:27.176Z",
       "firstCheckedAt": "2026-12-25T23:22:05.163Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "GLWxJ8d1wu8": {
       "title": "He-Man and the Masters of the Universe: Evilseed (1983) (S01E25)",
-      "checkedAt": "2026-12-27T14:18:00.573Z",
+      "checkedAt": "2026-12-28T13:21:11.606Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -318,7 +318,7 @@
       },
       "nextScheduledAt": "2026-12-26T14:39:21.176Z",
       "firstCheckedAt": "2026-12-25T23:22:05.845Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "1sCI8nhlLlg": {
       "title": "A Talent for Murder (1983)",
@@ -785,7 +785,7 @@
     },
     "4H8FOkQSfJs": {
       "title": "The Jeweller's Shop (1988)",
-      "checkedAt": "2026-12-27T14:17:51.602Z",
+      "checkedAt": "2026-12-28T13:21:10.578Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -849,7 +849,7 @@
         }
       },
       "firstCheckedAt": "2026-12-26T01:11:23.134Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "gG9lN3DQjdU": {
       "title": "Sõda (1987)",
@@ -887,7 +887,7 @@
     },
     "XFFjWlYGT6Q": {
       "title": "Newhart: I Came, I Saw, I Sat (1988) (S07E06)",
-      "checkedAt": "2026-12-27T14:17:51.614Z",
+      "checkedAt": "2026-12-28T13:21:10.671Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -900,7 +900,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:29.999Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "PBZcuSrnHVc": {
       "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
@@ -938,7 +938,7 @@
     },
     "n43lPF8laTU": {
       "title": "Coach: If Keith Jackson Calls, I'll Be at My Therapist's (1989) (S02E05)",
-      "checkedAt": "2026-12-27T14:17:57.400Z",
+      "checkedAt": "2026-12-28T13:21:11.568Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -951,7 +951,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:31.932Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "rLK5SzSoPUQ": {
       "title": "Degrassi High: Little White Lies (1989) (S04E08)",
@@ -1462,7 +1462,7 @@
     },
     "rQCjse6LJVk": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
-      "checkedAt": "2026-12-28T12:19:21.115Z",
+      "checkedAt": "2026-12-28T13:20:59.043Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1475,7 +1475,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.599Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T19:20:01.293Z",
         "status": "allowed",
@@ -1492,11 +1492,11 @@
     },
     "gozOHoiHles": {
       "title": "One Christmas (1994)",
-      "checkedAt": "2026-12-28T10:21:37.651Z",
+      "checkedAt": "2026-12-28T13:20:59.032Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/gozOHoiHles",
         "watchUrl": "https://www.youtube.com/watch?v=gozOHoiHles"
       },
@@ -1505,7 +1505,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.710Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:21.152Z",
         "status": "allowed",
@@ -1514,9 +1514,9 @@
         "watchUrl": "https://www.youtube.com/watch?v=gozOHoiHles"
       },
       "availabilityRecovery": {
-        "checkedAt": "2026-12-28T03:18:21.152Z",
-        "previousCheckedAt": "2026-12-27T21:17:52.226Z",
-        "previousReason": "No matching watch-page video metadata",
+        "checkedAt": "2026-12-28T13:20:59.032Z",
+        "previousCheckedAt": "2026-12-28T10:21:37.651Z",
+        "previousReason": "Watch-page video metadata unavailable",
         "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
@@ -1918,7 +1918,7 @@
     },
     "HBaDbWfVmAI": {
       "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
-      "checkedAt": "2026-12-27T16:21:18.565Z",
+      "checkedAt": "2026-12-28T13:21:03.075Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1931,7 +1931,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:09.697Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "sV93_b9eFr4": {
       "title": "Farscape: Die Me, Dichotomy (2000) (S02E22)",
@@ -1952,7 +1952,7 @@
     },
     "NRSx64KGCPY": {
       "title": "Yu-Gi-Oh!: Yugi vs. Pegasus: Match of the Millennium, Part 1 (2000) (S01E35)",
-      "checkedAt": "2026-12-27T16:21:19.233Z",
+      "checkedAt": "2026-12-28T13:21:03.361Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1965,11 +1965,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:14.594Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "TU0R-YyQMz0": {
       "title": "Bon Jovi: The Crush Tour (2000)",
-      "checkedAt": "2026-12-27T16:21:19.464Z",
+      "checkedAt": "2026-12-28T13:21:03.989Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1982,7 +1982,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:14.653Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "-F-JfWqMG6g": {
       "title": "t.A.T.u.: Ya Soshla S Uma (2000)",
@@ -7062,51 +7062,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T12:27:48.291Z",
+    "checkedAt": "2026-12-28T13:21:31.915Z",
     "uploads": [
-      "aWWRDeJ9H5o",
       "rQCjse6LJVk",
-      "E6sJFbMhGW0",
-      "0m7RE5yxxKY",
-      "u6HM5oVNRtI",
-      "vjePb2R6q4Q",
-      "dmaCQrUtFVU",
-      "8n1hHG54zu4",
-      "X6ne2PooaOM",
-      "9SqN8z_SqYk",
-      "cka30m-VpYM",
-      "-M9x0C9Kqrk",
-      "ERCNVgZ8Ukc",
-      "_ucBpt5J9Vs",
-      "Rzaxs_QD5TU",
-      "eM7K2KYDNHU",
-      "VbaSGbSf3zw",
-      "4sRz964lfcU",
-      "Xjyh0O0-XIs",
-      "CmhALfPiQAw"
+      "gozOHoiHles",
+      "HBaDbWfVmAI",
+      "NRSx64KGCPY",
+      "TU0R-YyQMz0",
+      "fP4G2tu0fk8",
+      "U_m4sDM3eg4",
+      "03-5cMp8SxQ",
+      "jsxype5qq5w",
+      "hpSPLagLU3M",
+      "8FxZap0eTJU",
+      "FOPBfi9W_vY",
+      "hUXaFj3HNOI",
+      "AyNwy5Fb2Og",
+      "nnl-peDwG9w",
+      "OpvHZxv91jU",
+      "XFFjWlYGT6Q",
+      "4H8FOkQSfJs",
+      "n43lPF8laTU",
+      "GLWxJ8d1wu8"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "aWWRDeJ9H5o",
       "rQCjse6LJVk",
-      "E6sJFbMhGW0",
-      "0m7RE5yxxKY",
-      "u6HM5oVNRtI",
-      "vjePb2R6q4Q",
-      "dmaCQrUtFVU",
-      "8n1hHG54zu4",
-      "X6ne2PooaOM",
-      "9SqN8z_SqYk",
-      "cka30m-VpYM",
-      "-M9x0C9Kqrk",
-      "ERCNVgZ8Ukc",
-      "_ucBpt5J9Vs",
-      "Rzaxs_QD5TU",
-      "eM7K2KYDNHU",
-      "VbaSGbSf3zw",
-      "4sRz964lfcU",
-      "Xjyh0O0-XIs",
-      "CmhALfPiQAw"
+      "gozOHoiHles",
+      "HBaDbWfVmAI",
+      "NRSx64KGCPY",
+      "TU0R-YyQMz0",
+      "fP4G2tu0fk8",
+      "U_m4sDM3eg4",
+      "03-5cMp8SxQ",
+      "jsxype5qq5w",
+      "hpSPLagLU3M",
+      "8FxZap0eTJU",
+      "FOPBfi9W_vY",
+      "hUXaFj3HNOI",
+      "AyNwy5Fb2Og",
+      "nnl-peDwG9w",
+      "OpvHZxv91jU",
+      "XFFjWlYGT6Q",
+      "4H8FOkQSfJs",
+      "n43lPF8laTU",
+      "GLWxJ8d1wu8"
     ],
     "availabilityOnly": true,
     "availabilityResults": {

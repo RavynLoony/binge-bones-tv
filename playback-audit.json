@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T18:21:49.622Z",
+  "updatedAt": "2026-12-28T19:17:55.343Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -429,7 +429,7 @@
     },
     "t2lvizCGRnw": {
       "title": "Highway to Heaven: Another Song for Christmas (1984) (S01E13)",
-      "checkedAt": "2026-12-27T19:20:07.342Z",
+      "checkedAt": "2026-12-28T19:17:23.688Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -442,11 +442,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:33.586Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "SePQq1nFSm4": {
       "title": "Captain Tsubasa: Dream Goal (1985) (S05E11)",
-      "checkedAt": "2026-12-27T19:20:09.872Z",
+      "checkedAt": "2026-12-28T19:17:25.870Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -459,11 +459,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:40.498Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "77PXoY_0Qeg": {
       "title": "St. Elsewhere: Dr. Wyler, I Presume (1984) (S03E13)",
-      "checkedAt": "2026-12-27T19:20:06.516Z",
+      "checkedAt": "2026-12-28T19:17:22.859Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -476,7 +476,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:40.451Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "W-BeY5NDD1E": {
       "title": "The Life and Times of Grizzly Adams: Once Upon a Starry Night (1978) (S02E24)",
@@ -1679,7 +1679,7 @@
     },
     "sf9Jze81Exo": {
       "title": "Facciamo paradiso (1995)",
-      "checkedAt": "2026-12-28T18:20:27.156Z",
+      "checkedAt": "2026-12-28T19:17:17.003Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1692,7 +1692,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:41.576Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:23.161Z",
         "status": "allowed",
@@ -1720,7 +1720,7 @@
     },
     "j_Fv1JSxEUk": {
       "title": "The Thin Blue Line: Road Rage (1996) (S02E06)",
-      "checkedAt": "2026-12-28T18:20:27.165Z",
+      "checkedAt": "2026-12-28T19:17:17.012Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1733,7 +1733,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:42.297Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:23.561Z",
         "status": "allowed",
@@ -2810,7 +2810,7 @@
     },
     "rxb5ibh6Hi0": {
       "title": "Swiss Cheese Family Robinson (1947)",
-      "checkedAt": "2026-12-27T19:20:04.155Z",
+      "checkedAt": "2026-12-28T19:17:20.712Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2823,11 +2823,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:47.951Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "rr5_aRm0wPw": {
       "title": "El santuario no se rinde (1949)",
-      "checkedAt": "2026-12-27T19:20:04.442Z",
+      "checkedAt": "2026-12-28T19:17:20.766Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2840,11 +2840,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:47.976Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "xt53VWnZ-2U": {
       "title": "Titus: Houseboat (2001) (S03E06)",
-      "checkedAt": "2026-12-27T19:20:05.190Z",
+      "checkedAt": "2026-12-28T19:17:21.623Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2857,11 +2857,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:48.917Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "YoEv8luV1JI": {
       "title": "Pokémon: In the Knicker of Time! (2002) (S06E05)",
-      "checkedAt": "2026-12-27T19:20:05.470Z",
+      "checkedAt": "2026-12-28T19:17:21.690Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2874,11 +2874,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:49.045Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "wHIbGyIOg8I": {
       "title": "Andai Ia Tahu (2002)",
-      "checkedAt": "2026-12-27T19:20:06.222Z",
+      "checkedAt": "2026-12-28T19:17:22.588Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2891,11 +2891,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:49.964Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Z4GkhlCCMGM": {
       "title": "Paycheck (2003)",
-      "checkedAt": "2026-12-27T19:20:07.609Z",
+      "checkedAt": "2026-12-28T19:17:23.855Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2908,11 +2908,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:50.119Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "B7gRwSHLDGA": {
       "title": "Dudes in the 10th Century (2003)",
-      "checkedAt": "2026-12-27T19:20:08.270Z",
+      "checkedAt": "2026-12-28T19:17:24.748Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2925,11 +2925,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:50.948Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "mts7nkbM8n8": {
       "title": "El Cid: The Legend (2003)",
-      "checkedAt": "2026-12-27T19:20:08.627Z",
+      "checkedAt": "2026-12-28T19:17:24.872Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2942,11 +2942,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:51.215Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "8c9A9rKNzEo": {
       "title": "Ennaku 20 Unakku 18 (2003)",
-      "checkedAt": "2026-12-27T19:20:09.550Z",
+      "checkedAt": "2026-12-28T19:17:25.821Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2959,11 +2959,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:52.142Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Z7BnmjE8y70": {
       "title": "Totò Sapore: The Pizza Story (2003)",
-      "checkedAt": "2026-12-27T20:15:47.016Z",
+      "checkedAt": "2026-12-28T19:17:26.954Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2976,11 +2976,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:52.325Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Ivq1iiJx0XU": {
       "title": "Satyam (2003)",
-      "checkedAt": "2026-12-27T20:15:47.150Z",
+      "checkedAt": "2026-12-28T19:17:27.010Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2993,11 +2993,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:53.174Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "hxtS6dxFOKQ": {
       "title": "Le lion (2003)",
-      "checkedAt": "2026-12-27T20:15:48.086Z",
+      "checkedAt": "2026-12-28T19:17:27.963Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3010,11 +3010,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:53.462Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "wGv2BF7UGkE": {
       "title": "Miracles: The Letter (2003) (S01E12)",
-      "checkedAt": "2026-12-27T20:15:48.119Z",
+      "checkedAt": "2026-12-28T19:17:28.125Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3027,11 +3027,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:54.191Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "g-_xOD-bxSQ": {
       "title": "Agatha Christie's Marple: The Murder at the Vicarage (2004) (S01E02)",
-      "checkedAt": "2026-12-27T20:15:49.116Z",
+      "checkedAt": "2026-12-28T19:17:29.046Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3044,11 +3044,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:54.460Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "NMEL1C-FuUE": {
       "title": "The Venture Bros.: A Very Venture Christmas (2004) (S01E14)",
-      "checkedAt": "2026-12-27T20:15:49.232Z",
+      "checkedAt": "2026-12-28T19:17:29.071Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3061,7 +3061,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:55.236Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "BgcU8wj9E30": {
       "title": "Totally Spies!: Super Nerd Much? (2004) (S03E10)",
@@ -7309,51 +7309,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T18:21:49.622Z",
+    "checkedAt": "2026-12-28T19:17:55.343Z",
     "uploads": [
       "j_Fv1JSxEUk",
       "sf9Jze81Exo",
-      "0m7RE5yxxKY",
-      "rLK5SzSoPUQ",
-      "Vm3Ue-JeFnM",
-      "Jp0MqjNkL3c",
-      "EMuLOxhJV2c",
-      "oLUOCrrfGxU",
-      "k-hUckYd7bE",
-      "KaogS-OIbro",
-      "DtFNE7jtTG4",
-      "71yemX-zvgc",
-      "FXJDxeEpr9o",
-      "gnoHtOs-ggM",
-      "PQYjpKaryAA",
-      "5Z2_mCmzjVE",
-      "-7oD6GmYibI",
-      "aiOBmyeWhn4",
-      "doNxRIZj2rs",
-      "CKi1y03_apQ"
+      "rxb5ibh6Hi0",
+      "rr5_aRm0wPw",
+      "xt53VWnZ-2U",
+      "YoEv8luV1JI",
+      "wHIbGyIOg8I",
+      "77PXoY_0Qeg",
+      "t2lvizCGRnw",
+      "Z4GkhlCCMGM",
+      "B7gRwSHLDGA",
+      "mts7nkbM8n8",
+      "SePQq1nFSm4",
+      "8c9A9rKNzEo",
+      "Z7BnmjE8y70",
+      "Ivq1iiJx0XU",
+      "wGv2BF7UGkE",
+      "hxtS6dxFOKQ",
+      "NMEL1C-FuUE",
+      "g-_xOD-bxSQ"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "j_Fv1JSxEUk",
       "sf9Jze81Exo",
-      "0m7RE5yxxKY",
-      "rLK5SzSoPUQ",
-      "Vm3Ue-JeFnM",
-      "Jp0MqjNkL3c",
-      "EMuLOxhJV2c",
-      "oLUOCrrfGxU",
-      "k-hUckYd7bE",
-      "KaogS-OIbro",
-      "DtFNE7jtTG4",
-      "71yemX-zvgc",
-      "FXJDxeEpr9o",
-      "gnoHtOs-ggM",
-      "PQYjpKaryAA",
-      "5Z2_mCmzjVE",
-      "-7oD6GmYibI",
-      "aiOBmyeWhn4",
-      "doNxRIZj2rs",
-      "CKi1y03_apQ"
+      "rxb5ibh6Hi0",
+      "rr5_aRm0wPw",
+      "xt53VWnZ-2U",
+      "YoEv8luV1JI",
+      "wHIbGyIOg8I",
+      "77PXoY_0Qeg",
+      "t2lvizCGRnw",
+      "Z4GkhlCCMGM",
+      "B7gRwSHLDGA",
+      "mts7nkbM8n8",
+      "SePQq1nFSm4",
+      "8c9A9rKNzEo",
+      "Z7BnmjE8y70",
+      "Ivq1iiJx0XU",
+      "wGv2BF7UGkE",
+      "hxtS6dxFOKQ",
+      "NMEL1C-FuUE",
+      "g-_xOD-bxSQ"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
@@ -7373,18 +7373,24 @@
       "visualTesting": "unavailable"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-28T18:21:49.622Z",
+      "checkedAt": "2026-12-28T19:17:55.343Z",
       "storage": "unavailable",
       "reason": "Previously reported D1 free daily row-read limit persists",
       "liveClock": "HTTP 200; published clock remains restored",
       "sourceVerification": {
-        "status": "unavailable",
-        "knownAt": 1798481356022,
-        "fallback": "last-confirmed"
+        "status": "confirmed-source read succeeded for this live-clock request; source-history endpoint remains unavailable"
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "unavailable; existing ledger retained without inventing complete or zero-viewer measurements",
-      "directXboxVerification": "unavailable"
+      "directXboxVerification": "unavailable",
+      "d1PlaybackProbe": {
+        "checkedAt": "2026-12-28T19:16:08.640Z",
+        "since": "2026-12-28T18:15:00Z",
+        "status": "readable",
+        "recordedErrors": [],
+        "reason": null,
+        "coverage": "Partial: HTTP diagnostic ingestion and history endpoints remain unavailable under the known D1 quota limit"
+      }
     }
   },
   "availabilityFirstPassCompletedAt": "2026-12-26T15:22:13.812Z",
@@ -7407,8 +7413,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-28T18:21:49.622Z",
-      "liveClockLastVerifiedAt": "2026-12-28T18:21:49.622Z"
+      "lastCheckedAt": "2026-12-28T19:17:55.343Z",
+      "liveClockLastVerifiedAt": "2026-12-28T19:17:55.343Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T20:14:46.783Z",
+  "updatedAt": "2026-12-28T21:14:33.673Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -646,7 +646,7 @@
     },
     "Dkkk9mRPp5w": {
       "title": "Hyper Sapien: People from Another Star (1986)",
-      "checkedAt": "2026-12-27T22:19:08.497Z",
+      "checkedAt": "2026-12-28T21:14:07.942Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -659,7 +659,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:45.421Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "eNfTUctQYOI": {
       "title": "Anubhav (1986)",
@@ -1802,7 +1802,7 @@
     },
     "bzP9II7Lj3M": {
       "title": "Kommissar Rex: Warum starb Romeo (1996) (S03E09)",
-      "checkedAt": "2026-12-28T20:14:24.067Z",
+      "checkedAt": "2026-12-28T21:13:59.988Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1815,7 +1815,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.297Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:24.677Z",
         "status": "allowed",
@@ -1843,7 +1843,7 @@
     },
     "KXUWnGL_Kcc": {
       "title": "100 Years of Horror: Blood-Drinking Beings (1996) (S01E02)",
-      "checkedAt": "2026-12-28T17:19:31.478Z",
+      "checkedAt": "2026-12-28T21:13:59.980Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1856,7 +1856,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:43.623Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "QsUspOBEsw8": {
       "title": "Auguri professore (1997)",
@@ -1877,7 +1877,7 @@
     },
     "ioTEgEcBPXU": {
       "title": "Boy Meets World: A Very Topanga Christmas (1997) (S05E11)",
-      "checkedAt": "2026-12-28T14:15:49.551Z",
+      "checkedAt": "2026-12-28T21:14:04.517Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1890,7 +1890,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:44.757Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T15:14:49.129Z",
         "status": "allowed",
@@ -1907,7 +1907,7 @@
     },
     "4FwSQbsjnUc": {
       "title": "Who Is Running? (1997)",
-      "checkedAt": "2026-12-28T14:15:50.536Z",
+      "checkedAt": "2026-12-28T21:14:05.617Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1920,11 +1920,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:45.188Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "_F7C1gKnKfo": {
       "title": "Beast Wars II: Lio Convoy's Close Call! (1998)",
-      "checkedAt": "2026-12-28T14:15:52.423Z",
+      "checkedAt": "2026-12-28T21:14:07.550Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1937,7 +1937,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:45.908Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T15:14:50.389Z",
         "status": "allowed",
@@ -2029,7 +2029,7 @@
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
-      "checkedAt": "2026-12-28T14:15:49.502Z",
+      "checkedAt": "2026-12-28T21:14:04.454Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2042,7 +2042,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.946Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "HBaDbWfVmAI": {
       "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
@@ -2063,7 +2063,7 @@
     },
     "sV93_b9eFr4": {
       "title": "Farscape: Die Me, Dichotomy (2000) (S02E22)",
-      "checkedAt": "2026-12-28T14:15:51.485Z",
+      "checkedAt": "2026-12-28T21:14:06.785Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2076,7 +2076,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:09.685Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "NRSx64KGCPY": {
       "title": "Yu-Gi-Oh!: Yugi vs. Pegasus: Match of the Millennium, Part 1 (2000) (S01E35)",
@@ -3500,7 +3500,7 @@
     },
     "CktrsNANqjs": {
       "title": "Sicak (2008)",
-      "checkedAt": "2026-12-27T22:19:09.620Z",
+      "checkedAt": "2026-12-28T21:14:08.855Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3513,11 +3513,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:13.569Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Bct0SrG0dKE": {
       "title": "Sanctuary: Instinct (2008) (S01E11)",
-      "checkedAt": "2026-12-27T22:19:09.521Z",
+      "checkedAt": "2026-12-28T21:14:08.755Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3530,11 +3530,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:13.558Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "nmjO1p9Oxrk": {
       "title": "Demi Lovato: La La Land (2008)",
-      "checkedAt": "2026-12-27T22:19:10.731Z",
+      "checkedAt": "2026-12-28T21:14:09.624Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3547,11 +3547,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:18.076Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "3UaH6Jq7qKg": {
       "title": "Prophet Joseph: Episode #1.26 (2008) (S01E26)",
-      "checkedAt": "2026-12-27T22:19:10.907Z",
+      "checkedAt": "2026-12-28T21:14:10.057Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3564,11 +3564,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:18.239Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "-UCOfo2n3y8": {
       "title": "Professor Layton and the Eternal Diva (2009)",
-      "checkedAt": "2026-12-27T22:19:11.948Z",
+      "checkedAt": "2026-12-28T21:14:10.959Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3581,11 +3581,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:19.016Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "ZMKHbUnu7VI": {
       "title": "Naruto: The Cross Roads - Za kurosu rôzu (2009)",
-      "checkedAt": "2026-12-27T22:19:12.071Z",
+      "checkedAt": "2026-12-28T21:14:11.043Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3598,11 +3598,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:19.165Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "-D5zgiD99d0": {
       "title": "Wakfu: Le Royaume Sadida (2009) (S01E19)",
-      "checkedAt": "2026-12-27T22:19:12.881Z",
+      "checkedAt": "2026-12-28T21:14:11.903Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3615,11 +3615,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:20.007Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "I7rOwj4BJS0": {
       "title": "Power Rangers RPM: End Game (2009) (S01E30)",
-      "checkedAt": "2026-12-27T22:19:13.073Z",
+      "checkedAt": "2026-12-28T21:14:11.964Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3632,11 +3632,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:20.271Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "yVbKH_RnvCo": {
       "title": "Power Rangers RPM: If Venjix Won (2009) (S01E29)",
-      "checkedAt": "2026-12-27T22:19:14.019Z",
+      "checkedAt": "2026-12-28T21:14:12.865Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3649,11 +3649,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:20.875Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "n_edsw_uKQE": {
       "title": "Leverage: The San Lorenzo Job (2010) (S03E16)",
-      "checkedAt": "2026-12-27T22:19:14.267Z",
+      "checkedAt": "2026-12-28T21:14:12.889Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -3666,7 +3666,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T07:16:21.202Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "nS3um-L-3WM": {
       "title": "Leverage: The Big Bang Job (2010) (S03E15)",
@@ -6993,7 +6993,7 @@
     },
     "aPRRX7-9ZDg": {
       "title": "The Whispering Skull (1944)",
-      "checkedAt": "2026-12-28T14:15:50.592Z",
+      "checkedAt": "2026-12-28T21:14:05.746Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -7006,7 +7006,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T17:16:05.356Z",
-      "metadataRefreshes": 2,
+      "metadataRefreshes": 3,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -7058,7 +7058,7 @@
     },
     "89-KvC7iJBc": {
       "title": "The Far Frontier (1948)",
-      "checkedAt": "2026-12-28T14:15:51.464Z",
+      "checkedAt": "2026-12-28T21:14:06.617Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -7071,7 +7071,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T18:16:56.898Z",
-      "metadataRefreshes": 2,
+      "metadataRefreshes": 3,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -7309,51 +7309,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-28T20:14:46.783Z",
+    "checkedAt": "2026-12-28T21:14:33.673Z",
     "uploads": [
-      "aAJCyyx-Puo",
       "bzP9II7Lj3M",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "BgcU8wj9E30",
-      "1ovcyF_ynJs",
-      "g8TufQ0WWrU",
-      "iPsKkHcCTA4",
-      "ZF0uFIrWZLM",
-      "TUSNzqqLFT0",
-      "zGtmOsMv_2o",
-      "elVF7oG0pQs",
-      "kIN8qlIzIQk",
-      "ufMf7XgcR80",
-      "Prd4TDBjgCc",
-      "eepGHKMdcLg",
-      "MNNpjBtu1W0",
-      "7x3-EAvFqog",
-      "Zg6NFCE9xfs"
+      "KXUWnGL_Kcc",
+      "j61KjVNGEIs",
+      "ioTEgEcBPXU",
+      "4FwSQbsjnUc",
+      "aPRRX7-9ZDg",
+      "89-KvC7iJBc",
+      "sV93_b9eFr4",
+      "_F7C1gKnKfo",
+      "Dkkk9mRPp5w",
+      "Bct0SrG0dKE",
+      "CktrsNANqjs",
+      "3UaH6Jq7qKg",
+      "nmjO1p9Oxrk",
+      "-UCOfo2n3y8",
+      "ZMKHbUnu7VI",
+      "I7rOwj4BJS0",
+      "-D5zgiD99d0",
+      "n_edsw_uKQE",
+      "yVbKH_RnvCo"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "aAJCyyx-Puo",
       "bzP9II7Lj3M",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "BgcU8wj9E30",
-      "1ovcyF_ynJs",
-      "g8TufQ0WWrU",
-      "iPsKkHcCTA4",
-      "ZF0uFIrWZLM",
-      "TUSNzqqLFT0",
-      "zGtmOsMv_2o",
-      "elVF7oG0pQs",
-      "kIN8qlIzIQk",
-      "ufMf7XgcR80",
-      "Prd4TDBjgCc",
-      "eepGHKMdcLg",
-      "MNNpjBtu1W0",
-      "7x3-EAvFqog",
-      "Zg6NFCE9xfs"
+      "KXUWnGL_Kcc",
+      "j61KjVNGEIs",
+      "ioTEgEcBPXU",
+      "4FwSQbsjnUc",
+      "aPRRX7-9ZDg",
+      "89-KvC7iJBc",
+      "sV93_b9eFr4",
+      "_F7C1gKnKfo",
+      "Dkkk9mRPp5w",
+      "Bct0SrG0dKE",
+      "CktrsNANqjs",
+      "3UaH6Jq7qKg",
+      "nmjO1p9Oxrk",
+      "-UCOfo2n3y8",
+      "ZMKHbUnu7VI",
+      "I7rOwj4BJS0",
+      "-D5zgiD99d0",
+      "n_edsw_uKQE",
+      "yVbKH_RnvCo"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
@@ -7363,7 +7363,7 @@
       "reason": "20 exact uploads have positive embedding and matching non-DRM metadata; 0 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No changing visible frames were gathered. A fresh local check at 2026-12-28T20:15:23Z found the Chromium launcher but no executable browser binary or Playwright browser cache. Preserve the previous local check, bounded cloud-browser visual probe, startup diagnostics, standalone embed Error 153 and all per-upload visual histories. Xbox picture cannot be verified directly. Embedding metadata never establishes a picture pass.",
+    "visualLimitation": "No new changing visible frames were gathered this run. The latest local browser check at 2026-12-28T20:15:23Z found a Chromium launcher but no runnable /usr/lib/chromium/chromium binary and no Playwright browser cache. Local visual testing remains unavailable. Preserve the earlier bounded cloud-Chrome station-page probe, its startup diagnostics, the standalone embed Error 153 and all per-upload visual histories. Xbox playback cannot be verified directly. Do not repeat blocked probes at scale or treat metadata as a picture pass.",
     "environmentCheck": {
       "checkedAt": "2026-12-28T20:15:23Z",
       "command": "chromium --version",
@@ -7374,28 +7374,37 @@
       "visualTesting": "unavailable"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-28T20:14:46.783Z",
+      "checkedAt": "2026-12-28T21:14:33.673Z",
       "storage": "unavailable",
       "reason": "Previously reported D1 free daily row-read limit persists",
       "liveClock": "HTTP 200; published clock remains restored",
       "sourceVerification": {
-        "status": "confirmed-source read succeeded for this live-clock request; source-history endpoint remains unavailable"
+        "status": "unavailable",
+        "knownAt": 1798492336089,
+        "fallback": "last-confirmed"
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "unavailable; existing ledger retained without inventing complete or zero-viewer measurements",
       "directXboxVerification": "unavailable",
       "d1PlaybackProbe": {
-        "checkedAt": "2026-12-28T20:13:18.713Z",
-        "since": "2026-12-28T19:15:00Z",
-        "status": "unavailable",
-        "recordedErrors": null,
-        "reason": "D1 daily read limit remains in effect",
+        "checkedAt": "2026-12-28T21:13:00.253Z",
+        "since": "2026-12-28T20:15:00Z",
+        "status": "readable",
+        "recordedErrors": [],
+        "reason": null,
         "coverage": "Partial: diagnostic ingestion and history endpoints remain unavailable under the known D1 quota limit"
       },
       "latestMaintenanceRun": {
         "id": 52367943639,
         "createdAt": "2026-12-28T19:23:36Z",
         "conclusion": "success"
+      },
+      "latestHealthWorkflow": {
+        "id": 52384515473,
+        "startedAt": "2026-12-28T21:00:12Z",
+        "conclusion": "failure",
+        "cause": "monitor-health, monitor and history returned HTTP 503 under the already reported D1 read cap; no new source failure established",
+        "url": "https://github.com/ravynloony/binge-bones-tv/actions/runs/52384515473"
       }
     }
   },
@@ -7419,8 +7428,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-28T20:14:46.783Z",
-      "liveClockLastVerifiedAt": "2026-12-28T20:14:46.783Z"
+      "lastCheckedAt": "2026-12-28T21:14:33.673Z",
+      "liveClockLastVerifiedAt": "2026-12-28T21:14:33.673Z"
     }
   ],
   "environmentCheckHistory": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T11:22:30.690Z",
+  "updatedAt": "2026-12-29T12:27:49.143Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 275,
+    "metadataAllowed": 277,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -88,7 +88,7 @@
     },
     "CmhALfPiQAw": {
       "title": "Inside Moves (1980)",
-      "checkedAt": "2026-12-28T12:19:33.066Z",
+      "checkedAt": "2026-12-29T12:18:50.105Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -102,11 +102,11 @@
       },
       "nextScheduledAt": "2026-12-26T02:16:13.176Z",
       "firstCheckedAt": "2026-12-25T23:22:00.181Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "fP4G2tu0fk8": {
       "title": "Invasion: UFO (1980)",
-      "checkedAt": "2026-12-28T13:21:04.563Z",
+      "checkedAt": "2026-12-29T12:18:51.190Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -120,11 +120,11 @@
       },
       "nextScheduledAt": "2026-12-26T04:09:12.176Z",
       "firstCheckedAt": "2026-12-25T23:22:00.274Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "U_m4sDM3eg4": {
       "title": "Io e Caterina (1980)",
-      "checkedAt": "2026-12-28T13:21:05.171Z",
+      "checkedAt": "2026-12-29T12:18:51.534Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -138,7 +138,7 @@
       },
       "nextScheduledAt": "2026-12-26T05:46:22.176Z",
       "firstCheckedAt": "2026-12-25T23:22:01.132Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "03-5cMp8SxQ": {
       "title": "Tales of the Unexpected: The Party (1980) (S03E09)",
@@ -1591,7 +1591,7 @@
     },
     "rQCjse6LJVk": {
       "title": "Fantaghirò: Cave of the Golden Rose: Fantaghirò 4, Part 2 (1994) (S01E04)",
-      "checkedAt": "2026-12-28T13:20:59.043Z",
+      "checkedAt": "2026-12-29T12:18:50.621Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1604,7 +1604,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:39.599Z",
-      "metadataRefreshes": 8,
+      "metadataRefreshes": 9,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T19:20:01.293Z",
         "status": "allowed",
@@ -2158,11 +2158,11 @@
     },
     "HBaDbWfVmAI": {
       "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
-      "checkedAt": "2026-12-29T08:23:42.806Z",
+      "checkedAt": "2026-12-29T12:18:39.465Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/HBaDbWfVmAI",
         "watchUrl": "https://www.youtube.com/watch?v=HBaDbWfVmAI"
       },
@@ -2171,13 +2171,22 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:09.697Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-29T02:15:07.462Z",
           "availability": {
             "status": "allowed",
             "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+            "embedUrl": "https://www.youtube.com/embed/HBaDbWfVmAI",
+            "watchUrl": "https://www.youtube.com/watch?v=HBaDbWfVmAI"
+          }
+        },
+        {
+          "checkedAt": "2026-12-29T08:23:42.806Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
             "embedUrl": "https://www.youtube.com/embed/HBaDbWfVmAI",
             "watchUrl": "https://www.youtube.com/watch?v=HBaDbWfVmAI"
           }
@@ -2191,6 +2200,12 @@
           "embedUrl": "https://www.youtube.com/embed/HBaDbWfVmAI",
           "watchUrl": "https://www.youtube.com/watch?v=HBaDbWfVmAI"
         }
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-29T12:18:39.465Z",
+        "previousCheckedAt": "2026-12-29T08:23:42.806Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "sV93_b9eFr4": {
@@ -2323,7 +2338,7 @@
     },
     "YnuX4RpvOSs": {
       "title": "Forensic Files: Time Will Tell (2000) (S05E15)",
-      "checkedAt": "2026-12-29T05:21:46.623Z",
+      "checkedAt": "2026-12-29T12:18:44.773Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2336,11 +2351,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:15.812Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "g3QBOnP8r_Y": {
       "title": "Dharma & Greg: Boxing Dharma (2000) (S04E09)",
-      "checkedAt": "2026-12-29T05:21:47.583Z",
+      "checkedAt": "2026-12-29T12:18:45.744Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2353,11 +2368,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:16.646Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "N7cax31cxpo": {
       "title": "Yu-Gi-Oh! Duel Monsters: Final Duel: Yuugi vs Pegasus (2000) (S01E35)",
-      "checkedAt": "2026-12-29T05:21:47.900Z",
+      "checkedAt": "2026-12-29T12:18:46.004Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2370,11 +2385,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:16.723Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "7A3GJVXIdJk": {
       "title": "Intimate Portrait: Linda Dano (2000)",
-      "checkedAt": "2026-12-29T05:21:49.009Z",
+      "checkedAt": "2026-12-29T12:18:47.058Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2387,11 +2402,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:17.719Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "eprR9XbIGIY": {
       "title": "Titus: The Last Noelle (2000) (S02E09)",
-      "checkedAt": "2026-12-29T05:21:48.536Z",
+      "checkedAt": "2026-12-29T12:18:46.611Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2404,11 +2419,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:17.573Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "m7_VcFcgApY": {
       "title": "The Sons of Mistletoe (2001)",
-      "checkedAt": "2026-12-29T05:21:49.998Z",
+      "checkedAt": "2026-12-29T12:18:47.958Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2421,11 +2436,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:18.702Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "HRryU3Tt30g": {
       "title": "Judging Amy: Waterworld (2000) (S02E08)",
-      "checkedAt": "2026-12-29T05:21:49.430Z",
+      "checkedAt": "2026-12-29T12:18:47.537Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2438,11 +2453,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:18.679Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "UGIwHFyFBes": {
       "title": "Fighting Spirit: Revival (2001) (S01E62)",
-      "checkedAt": "2026-12-29T05:21:51.084Z",
+      "checkedAt": "2026-12-29T12:18:48.445Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2455,11 +2470,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:19.639Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "r5oGdgr3iF8": {
       "title": "Kaidômaru (2001)",
-      "checkedAt": "2026-12-29T05:21:51.255Z",
+      "checkedAt": "2026-12-29T12:18:48.904Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2472,11 +2487,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:19.659Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "em51rkiL8vc": {
       "title": "Too Legit: The MC Hammer Story (2001)",
-      "checkedAt": "2026-12-29T05:21:52.222Z",
+      "checkedAt": "2026-12-29T12:18:49.375Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2489,7 +2504,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:20.563Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "FFbEMNvU_U0": {
       "title": "Hellsing: Order 11: Transcend Force (2001) (S01E11)",
@@ -2843,7 +2858,7 @@
     },
     "NN6oKj5xI4c": {
       "title": "Silly Symphony: More Kittens (1936)",
-      "checkedAt": "2026-12-29T05:21:45.113Z",
+      "checkedAt": "2026-12-29T12:18:43.828Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2856,11 +2871,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:13.866Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "v1TktwG7L54": {
       "title": "Give Me Liberty (1936)",
-      "checkedAt": "2026-12-29T05:21:45.219Z",
+      "checkedAt": "2026-12-29T12:18:43.867Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2873,11 +2888,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:14.656Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "HCt8Rij1X94": {
       "title": "College Holiday (1936)",
-      "checkedAt": "2026-12-29T05:21:46.601Z",
+      "checkedAt": "2026-12-29T12:18:44.737Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2890,7 +2905,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:14.834Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "X3QvOV5zjk0": {
       "title": "Jimmie Lunceford and His Dance Orchestra (1936)",
@@ -5808,7 +5823,7 @@
     },
     "4EWEfQegP5w": {
       "title": "The Girl Can't Help It (1956)",
-      "checkedAt": "2026-12-29T05:21:52.565Z",
+      "checkedAt": "2026-12-29T12:18:49.887Z",
       "status": "unverified",
       "availability": {
         "status": "unverified",
@@ -5821,7 +5836,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:44.239Z",
-      "metadataRefreshes": 6,
+      "metadataRefreshes": 7,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T06:12:15.806Z",
         "status": "allowed",
@@ -8263,12 +8278,12 @@
     },
     "F1a5nGy6XM4": {
       "title": "The Life and Legend of Wyatt Earp (1959) S5E18: Wells Fargo Calling Marshal Earp",
-      "checkedAt": "2026-12-29T07:14:05.728Z",
+      "checkedAt": "2026-12-29T12:18:39.458Z",
       "firstCheckedAt": "2026-12-27T23:23:22.026Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/F1a5nGy6XM4",
         "watchUrl": "https://www.youtube.com/watch?v=F1a5nGy6XM4"
       },
@@ -8276,7 +8291,7 @@
         "status": "unverified",
         "reason": "No changing visible frames verified. Local Chromium and Playwright browser executables are absent. Metadata approval does not verify picture playback."
       },
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "intake": {
         "status": "programmed",
         "programmingCommit": "81c1a73becfe07eefcd0ee33752dbe92d9b01b01",
@@ -8303,10 +8318,10 @@
         "visualVerified": false
       },
       "availabilityRecovery": {
-        "checkedAt": "2026-12-28T11:18:39.638Z",
-        "previousCheckedAt": "2026-12-28T10:24:55.157Z",
-        "previousReason": "The supported anniversary planner could not verify this exact upload during this run. This is inconclusive and does not confirm a source failure.",
-        "reason": "The supported anniversary planner obtained a fresh positive exact-upload embedding and non-DRM metadata check. Picture remains unverified."
+        "checkedAt": "2026-12-29T12:18:39.458Z",
+        "previousCheckedAt": "2026-12-29T07:14:05.728Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       },
       "priorityAvailabilityHistory": [
         {
@@ -8329,68 +8344,77 @@
             "embedUrl": "https://www.youtube.com/embed/F1a5nGy6XM4",
             "watchUrl": "https://www.youtube.com/watch?v=F1a5nGy6XM4"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T07:14:05.728Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/F1a5nGy6XM4",
+            "watchUrl": "https://www.youtube.com/watch?v=F1a5nGy6XM4"
+          }
         }
       ]
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-29T11:22:30.690Z",
+    "checkedAt": "2026-12-29T12:27:49.143Z",
     "uploads": [
-      "sRogwoV6Gzg",
-      "NLbe1aniYV0",
-      "ek-FlKPusQQ",
-      "k-hUckYd7bE",
-      "u6HM5oVNRtI",
-      "-F-JfWqMG6g",
-      "vjePb2R6q4Q",
-      "dmaCQrUtFVU",
-      "8n1hHG54zu4",
-      "X6ne2PooaOM",
-      "9SqN8z_SqYk",
-      "cka30m-VpYM",
-      "-M9x0C9Kqrk",
-      "ERCNVgZ8Ukc",
-      "Rzaxs_QD5TU",
-      "_ucBpt5J9Vs",
-      "eM7K2KYDNHU",
-      "VbaSGbSf3zw",
-      "4sRz964lfcU",
-      "Xjyh0O0-XIs"
+      "HBaDbWfVmAI",
+      "F1a5nGy6XM4",
+      "NN6oKj5xI4c",
+      "v1TktwG7L54",
+      "HCt8Rij1X94",
+      "YnuX4RpvOSs",
+      "g3QBOnP8r_Y",
+      "N7cax31cxpo",
+      "eprR9XbIGIY",
+      "7A3GJVXIdJk",
+      "HRryU3Tt30g",
+      "m7_VcFcgApY",
+      "UGIwHFyFBes",
+      "r5oGdgr3iF8",
+      "4EWEfQegP5w",
+      "em51rkiL8vc",
+      "CmhALfPiQAw",
+      "rQCjse6LJVk",
+      "fP4G2tu0fk8",
+      "U_m4sDM3eg4"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "sRogwoV6Gzg",
-      "NLbe1aniYV0",
-      "ek-FlKPusQQ",
-      "k-hUckYd7bE",
-      "u6HM5oVNRtI",
-      "-F-JfWqMG6g",
-      "vjePb2R6q4Q",
-      "dmaCQrUtFVU",
-      "8n1hHG54zu4",
-      "X6ne2PooaOM",
-      "9SqN8z_SqYk",
-      "cka30m-VpYM",
-      "-M9x0C9Kqrk",
-      "ERCNVgZ8Ukc",
-      "Rzaxs_QD5TU",
-      "_ucBpt5J9Vs",
-      "eM7K2KYDNHU",
-      "VbaSGbSf3zw",
-      "4sRz964lfcU",
-      "Xjyh0O0-XIs"
+      "HBaDbWfVmAI",
+      "F1a5nGy6XM4",
+      "NN6oKj5xI4c",
+      "v1TktwG7L54",
+      "HCt8Rij1X94",
+      "YnuX4RpvOSs",
+      "g3QBOnP8r_Y",
+      "N7cax31cxpo",
+      "eprR9XbIGIY",
+      "7A3GJVXIdJk",
+      "HRryU3Tt30g",
+      "m7_VcFcgApY",
+      "UGIwHFyFBes",
+      "r5oGdgr3iF8",
+      "4EWEfQegP5w",
+      "em51rkiL8vc",
+      "CmhALfPiQAw",
+      "rQCjse6LJVk",
+      "fP4G2tu0fk8",
+      "U_m4sDM3eg4"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
-      "allowedUploads": 20,
-      "unverifiedUploads": 0,
+      "allowedUploads": 19,
+      "unverifiedUploads": 1,
       "confirmedFailures": 0,
-      "reason": "20 exact uploads have positive embedding and matching non-DRM metadata; 0 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
+      "reason": "19 exact uploads have positive embedding and matching non-DRM metadata; 1 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No changing visible frames were gathered. Local Chromium remains absent. All 20 uploads in this batch have positive embedding and non-DRM metadata, but metadata does not verify picture. Earlier bot-verification evidence and all visual histories are preserved; other inconclusive uploads await rechecks. Xbox cannot be verified directly. No paid browser probe or restriction bypass.",
+    "visualLimitation": "No changing visible frames were gathered. Local Chromium remains absent. Nineteen uploads in this batch have positive embedding and non-DRM metadata; The Girl Can't Help It (4EWEfQegP5w) remains inconclusive. Preserve its prior positive evidence and all visual histories. Xbox cannot be verified directly. No picture pass, paid browser probe or restriction bypass.",
     "environmentCheck": {
-      "checkedAt": "2026-12-29T11:20:34.399Z",
+      "checkedAt": "2026-12-29T12:27:49.143Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
@@ -8399,7 +8423,7 @@
       "visualTesting": "unavailable"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-29T11:22:30.690Z",
+      "checkedAt": "2026-12-29T12:27:49.143Z",
       "storage": "available",
       "reason": "D1-backed diagnostic endpoints and current cron sampling are available",
       "liveClock": "HTTP 200; published clock preserved",
@@ -8408,16 +8432,16 @@
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "available; outage-spanning measurements remain incomplete",
-      "latestSample": 1798543320000,
+      "latestSample": 1798547220000,
       "latestCron": {
         "source": "cron",
-        "last_at": 1798543349813,
-        "scheduled_at": 1798543348000
+        "last_at": 1798547248832,
+        "scheduled_at": 1798547248000
       },
       "directXboxVerification": "unavailable",
       "administrativeObservation": {
-        "observedAt": "2026-12-29T11:20:07.901Z",
-        "from": "2026-12-29T10:15:00.000Z",
+        "observedAt": "2026-12-29T12:18:38.583Z",
+        "from": "2026-12-29T11:15:00.000Z",
         "d1": [
           {
             "results": [],
@@ -8426,25 +8450,25 @@
           {
             "results": [
               {
-                "samples": 680,
+                "samples": 739,
                 "first_minute": 29975040,
-                "last_minute": 29975719,
+                "last_minute": 29975778,
                 "largest_interval": 1
               }
             ],
-            "rowsRead": 2721
+            "rowsRead": 2957
           },
           {
             "results": [
               {
                 "source": "http",
-                "last_at": 1798515388754,
-                "scheduled_at": 1798515360000
+                "last_at": 1798544274756,
+                "scheduled_at": 1798544220000
               },
               {
                 "source": "cron",
-                "last_at": 1798543168779,
-                "scheduled_at": 1798543168000
+                "last_at": 1798546708809,
+                "scheduled_at": 1798546708000
               }
             ],
             "rowsRead": 2
@@ -8469,14 +8493,15 @@
             "rowsRead": 2
           }
         ],
-        "workerEvents": 77,
-        "returnedEvents": 77,
+        "workerEvents": 87,
+        "returnedEvents": 87,
         "workerErrors": [],
         "versions": [
           "edb32e25-043f-46fb-8169-b11963024e48"
         ]
       },
       "playbackReports": {
+        "since": "2026-12-29T11:15:00Z",
         "newReports": [],
         "priorTatortStartupTimeoutPreserved": true,
         "confirmedSourceFailure": false,
@@ -8484,77 +8509,103 @@
       }
     },
     "scheduledRun": {
-      "scheduledAt": "2026-12-29T11:15:00Z",
+      "scheduledAt": "2026-12-29T12:15:00Z",
+      "startedAt": "2026-12-29T12:16:21.982981Z",
       "timeZone": "America/Los_Angeles",
       "localDate": "2026-12-29",
-      "localTime": "03:15"
+      "localTime": "04:15"
     },
     "releaseFollowup": {
-      "checkedAt": "2026-12-29T11:22:30.690Z",
+      "checkedAt": "2026-12-29T12:27:49.143Z",
       "completeMeasuredHistoryAndLedgerReviewed": true,
       "postAirChecks": 0,
       "intakeChecks": 0,
       "missingCatalogUploads": 0,
       "dailyWork": {
         "localDate": "2026-12-29",
-        "status": "not_due",
-        "dueAt": "2026-12-29T12:15:00Z",
-        "countedHourlyChecksAsDaily": false
+        "status": "completed",
+        "scheduledAt": "2026-12-29T12:15:00Z",
+        "commit": "a846d31c4e92af2e4c46ee88e9bec7012f8dd969",
+        "attemptedIds": [
+          296,
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310
+        ],
+        "attempted": 15,
+        "newVerifiedDates": 11,
+        "unresolvedIds": [
+          296,
+          297,
+          306,
+          310
+        ],
+        "catalogWorks": 376,
+        "datedWorks": 283,
+        "countedHourlyChecksAsDaily": false,
+        "allScheduleVersionsReconciled": true,
+        "missingCatalogUploads": [],
+        "evidenceInDailyCommit": true
       }
     },
     "maintenance": {
       "programmingChanged": false,
-      "positiveCheckTimestampRefreshes": [
-        {
-          "id": 375,
-          "key": "yt:sRogwoV6Gzg",
-          "at": 1798544418708,
-          "previousCheckedAt": 1798456719638,
-          "checkedAt": 1798543225196
-        }
-      ],
+      "scheduleFileUnchanged": true,
+      "positiveCheckTimestampRefreshes": [],
       "retirements": [],
       "addedMeasuredAirings": [
         {
-          "videoId": "10OhW307yUs",
-          "startAt": "2026-12-29T10:49:40.708Z",
-          "endAt": "2026-12-29T11:15:35.708Z",
+          "videoId": "sRogwoV6Gzg",
+          "startAt": "2026-12-29T11:40:18.708Z",
+          "endAt": "2026-12-29T12:06:05.708Z",
           "complete": true,
           "watched": false
         },
         {
-          "videoId": "h0QdYygqdaU",
-          "startAt": "2026-12-29T10:28:03.708Z",
-          "endAt": "2026-12-29T10:49:40.708Z",
-          "complete": true,
-          "watched": false
-        },
-        {
-          "videoId": "89-KvC7iJBc",
-          "startAt": "2026-12-29T09:21:20.708Z",
-          "endAt": "2026-12-29T10:28:03.708Z",
+          "videoId": "NLbe1aniYV0",
+          "startAt": "2026-12-29T11:15:35.708Z",
+          "endAt": "2026-12-29T11:40:18.708Z",
           "complete": true,
           "watched": false
         }
       ],
-      "airingLedgerRows": 157,
+      "airingLedgerRows": 159,
       "plannerFixCommit": "54233727884499f62f4d86d7a0df33db0444e45b",
       "allSevenPublishedSlotsPreserved": true,
       "latestAutomaticWorkflow": {
         "id": 52495773343,
         "conclusion": "success",
         "rotationChecks": "success"
+      },
+      "latestAiringHealthWorkflow": {
+        "id": 52512356631,
+        "conclusion": "success"
       }
     },
     "auditBlocker": {
       "incidentId": "youtube-watch-bot-gate-2026-12-29",
-      "status": "recovered_for_this_batch",
-      "positiveMetadataUploads": 20,
-      "earlierUnverifiedActiveUploads": 58,
+      "status": "partially_recovered",
+      "positiveMetadataUploads": 19,
+      "inconclusiveMetadataUploads": 1,
+      "inconclusiveUploads": [
+        "4EWEfQegP5w"
+      ],
+      "earlierUnverifiedActiveUploads": 56,
       "visualTesting": "unavailable"
     },
     "anniversaryValidation": {
-      "checkedAt": "2026-12-29T11:22:30.690Z",
+      "checkedAt": "2026-12-29T12:27:49.143Z",
       "todaySourcedCatalogMatches": 7,
       "publishedPrioritySlots": 7,
       "firstAt": "2026-12-29T08:27:58.708Z",
@@ -8586,8 +8637,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-29T11:22:30.690Z",
-      "liveClockLastVerifiedAt": "2026-12-29T11:22:30.690Z",
+      "lastCheckedAt": "2026-12-29T12:25:57.438Z",
+      "liveClockLastVerifiedAt": "2026-12-29T12:25:57.438Z",
       "recoveryObservedAt": "2026-12-29T00:12:49.610Z",
       "samplingResumedAt": "2026-12-29T00:00:00Z",
       "measurementGap": {
@@ -8635,11 +8686,11 @@
       "restrictionsBypassed": false,
       "priorPositiveEvidencePreserved": true,
       "lastMetadataUnavailableAt": "2026-12-29T10:17:39.013Z",
-      "latestBatchIncompleteUploads": 0,
-      "latestBatchStatus": "positive_metadata",
-      "latestBatchPositiveUploads": 20,
-      "latestPositiveBatchAt": "2026-12-29T11:22:30.690Z",
-      "recoveryScope": "Current batch only; earlier inconclusive uploads still require individual recheck. No picture pass inferred.",
+      "latestBatchIncompleteUploads": 1,
+      "latestBatchStatus": "partial_positive_metadata",
+      "latestBatchPositiveUploads": 19,
+      "latestPositiveBatchAt": "2026-12-29T12:27:49.143Z",
+      "recoveryScope": "Nineteen current-batch uploads have positive metadata. The Girl Can't Help It remains inconclusive, and earlier inconclusive uploads still need individual rechecks. No picture pass inferred.",
       "latestChallengeSamples": [
         {
           "checkedAt": "2026-12-29T10:17:38.350Z",

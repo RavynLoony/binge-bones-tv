@@ -17,10 +17,10 @@ function midnightAfter(at){
   return hi;
 }
 async function available(p){
-  if(p.kind==='youtube')return (await checkEmbed(p.videoId)).status==='allowed';
+  if(p.kind==='youtube')return checkEmbed(p.videoId);
   if(p.kind!=='direct'||!p.url.startsWith('https://'))return false;
   const r=await fetch(p.url,{method:'HEAD',redirect:'error',signal:AbortSignal.timeout(8000)});
-  return r.ok;
+  return r.ok?{status:'allowed'}:{status:[404,410].includes(r.status)?'blocked':'unverified'};
 }
 // The published appointments are also the per-date history. Move past the last
 // aired work from the previous occurrence, even if that upload has since gone.
@@ -40,6 +40,9 @@ async function planAnniversaries(schedule,catalog,{
   const budget=Date.now()+65000;
   let requests=0;
   const original=versions.flatMap(v=>v.specials||[]);
+  // A failed verification request does not revoke a published positive check.
+  // Keep its old timestamp so the next run retries without claiming a new pass.
+  const priorStamp=key=>original.find(e=>e.key===key&&e.at>=first&&e.checkedAt<=now)?.checkedAt??null;
   for(const event of original){
     // Check projected sources again near airtime, once inside the last half hour.
     if(event.at>=first&&event.checkedAt<=now&&
@@ -51,10 +54,14 @@ async function planAnniversaries(schedule,catalog,{
     const key=liveKey(p);
     if(approved.has(key))return now;
     if(cache.has(key))return cache.get(key);
-    if(requests>=60||Date.now()>=budget)return null;
+    if(requests>=60||Date.now()>=budget)return priorStamp(key);
     requests++;
     let stamp=null;
-    try{if(await check(p))stamp=now}catch{}
+    try{
+      const outcome=await check(p);
+      if(outcome===true||outcome?.status==='allowed')stamp=now;
+      else if(outcome?.status==='unverified')stamp=priorStamp(key);
+    }catch{stamp=priorStamp(key)}
     cache.set(key,stamp);
     if(stamp===null)console.warn('Anniversary source not verified. Regular queue unchanged:',key,p.title);
     return stamp;

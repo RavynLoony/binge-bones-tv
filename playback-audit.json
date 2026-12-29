@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T02:15:57.977Z",
+  "updatedAt": "2026-12-29T03:16:45.105Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -1228,7 +1228,7 @@
     },
     "eLhJnFccTCU": {
       "title": "Homewrecker (1992)",
-      "checkedAt": "2026-12-28T05:16:07.831Z",
+      "checkedAt": "2026-12-29T03:15:50.714Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1241,7 +1241,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:36.931Z",
-      "metadataRefreshes": 8,
+      "metadataRefreshes": 9,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T18:17:04.216Z",
         "status": "allowed",
@@ -1954,7 +1954,7 @@
     },
     "hq22q7yNzLM": {
       "title": "Miracle on the 17th Green (1999)",
-      "checkedAt": "2026-12-29T02:15:02.888Z",
+      "checkedAt": "2026-12-29T03:15:41.038Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -1967,7 +1967,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:46.158Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-28T03:18:20.312Z",
         "status": "allowed",
@@ -1995,7 +1995,7 @@
     },
     "aPm6poWNtcw": {
       "title": "One Love: The Bob Marley All-Star Tribute (1999)",
-      "checkedAt": "2026-12-29T00:14:48.159Z",
+      "checkedAt": "2026-12-29T03:15:41.020Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2008,7 +2008,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:46.861Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
@@ -2029,7 +2029,7 @@
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
-      "checkedAt": "2026-12-28T21:14:04.454Z",
+      "checkedAt": "2026-12-29T03:15:46.132Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2042,7 +2042,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.946Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "HBaDbWfVmAI": {
       "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
@@ -2063,7 +2063,7 @@
     },
     "sV93_b9eFr4": {
       "title": "Farscape: Die Me, Dichotomy (2000) (S02E22)",
-      "checkedAt": "2026-12-28T21:14:06.785Z",
+      "checkedAt": "2026-12-29T03:15:47.734Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2076,7 +2076,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:09.685Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6
     },
     "NRSx64KGCPY": {
       "title": "Yu-Gi-Oh!: Yugi vs. Pegasus: Match of the Millennium, Part 1 (2000) (S01E35)",
@@ -2437,7 +2437,7 @@
     },
     "7Q4RlvCoORc": {
       "title": "The Littlest Rebel (1935)",
-      "checkedAt": "2026-12-28T17:19:36.590Z",
+      "checkedAt": "2026-12-29T03:15:45.895Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2450,7 +2450,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:12.789Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "ek-FlKPusQQ": {
       "title": "The Widow from Monte Carlo (1935)",
@@ -5363,7 +5363,7 @@
     },
     "aDdhSCnJEtA": {
       "title": "77 Sunset Strip (1959) (S01E11)",
-      "checkedAt": "2026-12-28T04:13:09.577Z",
+      "checkedAt": "2026-12-29T03:15:47.913Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5376,11 +5376,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:47.764Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "kmo6lZcdkO0": {
       "title": "Patriot Act with Hasan Minhaj: How America Is Causing Global Obesity (2019) (S05E07)",
-      "checkedAt": "2026-12-28T04:13:09.878Z",
+      "checkedAt": "2026-12-29T03:15:48.747Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5393,11 +5393,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:48.526Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "2t1YsPF9M3U": {
       "title": "A Sina do Aventureiro (1958)",
-      "checkedAt": "2026-12-28T04:13:10.777Z",
+      "checkedAt": "2026-12-29T03:15:48.832Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5410,11 +5410,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:48.663Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "oqW3_AZRSlw": {
       "title": "The Goes Wrong Show: The Nativity (2020) (S02E00)",
-      "checkedAt": "2026-12-28T04:13:10.976Z",
+      "checkedAt": "2026-12-29T03:15:49.774Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5427,11 +5427,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:49.532Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "7LF3RRbVm5g": {
       "title": "IMDb Originals: In Memoriam 2020 (2020) (S03E123)",
-      "checkedAt": "2026-12-28T04:13:11.801Z",
+      "checkedAt": "2026-12-29T03:15:49.814Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5444,11 +5444,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:49.791Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Ak2U-DBRnzQ": {
       "title": "Loves Spell (2020)",
-      "checkedAt": "2026-12-28T05:16:14.139Z",
+      "checkedAt": "2026-12-29T03:15:50.862Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5461,11 +5461,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:50.351Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "kb02fXJfcMQ": {
       "title": "Being Bridget Jones (2020)",
-      "checkedAt": "2026-12-28T05:16:15.201Z",
+      "checkedAt": "2026-12-29T03:15:51.701Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5478,11 +5478,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:50.694Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "gEL8aHfSk-4": {
       "title": "Vader: A Star Wars Theory Fan Series: The Amethyst Blade (2020) (S01E02)",
-      "checkedAt": "2026-12-28T05:16:15.218Z",
+      "checkedAt": "2026-12-29T03:15:51.801Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5495,11 +5495,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:51.223Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "vyJFz33l6BU": {
       "title": "Bình Ngô Đại Chiến (2020)",
-      "checkedAt": "2026-12-28T05:16:16.373Z",
+      "checkedAt": "2026-12-29T03:15:52.801Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5512,11 +5512,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:51.620Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "KBtrQ0GJSV0": {
       "title": "Gilly and Keeves: Uncle Daycare (2020) (S01E02)",
-      "checkedAt": "2026-12-28T05:16:16.387Z",
+      "checkedAt": "2026-12-29T03:15:53.037Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5529,11 +5529,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:52.289Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "ONy6Tzse5yU": {
       "title": "IMDbrief: The Future of Star Wars (2020) (S03E10)",
-      "checkedAt": "2026-12-28T05:16:17.337Z",
+      "checkedAt": "2026-12-29T03:15:53.863Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5546,11 +5546,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:52.481Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "1sCBEzxF_K4": {
       "title": "A Smiling Woman Christmas (2021)",
-      "checkedAt": "2026-12-28T05:16:17.603Z",
+      "checkedAt": "2026-12-29T03:15:53.993Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5563,7 +5563,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T11:11:53.166Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "_nMuykkWyN4": {
       "title": "7 vs. Wild: Die letzte Challenge (2021) (S01E14)",
@@ -6993,7 +6993,7 @@
     },
     "aPRRX7-9ZDg": {
       "title": "The Whispering Skull (1944)",
-      "checkedAt": "2026-12-28T21:14:05.746Z",
+      "checkedAt": "2026-12-29T03:15:46.828Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -7006,7 +7006,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T17:16:05.356Z",
-      "metadataRefreshes": 3,
+      "metadataRefreshes": 4,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -7058,7 +7058,7 @@
     },
     "89-KvC7iJBc": {
       "title": "The Far Frontier (1948)",
-      "checkedAt": "2026-12-28T21:14:06.617Z",
+      "checkedAt": "2026-12-29T03:15:46.995Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -7071,7 +7071,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T18:16:56.898Z",
-      "metadataRefreshes": 3,
+      "metadataRefreshes": 4,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -7309,51 +7309,51 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-29T02:15:57.977Z",
+    "checkedAt": "2026-12-29T03:16:45.105Z",
     "uploads": [
       "hq22q7yNzLM",
-      "_F7C1gKnKfo",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0",
-      "cB7WQkTcDwc",
-      "h6J7nBTTzrs",
-      "By6ImJQjo3Q",
-      "mCOjyXiXX6M",
-      "pPDTDP1CJDA",
-      "nbaOJ9fc7zQ",
-      "A9UactPnzd4",
-      "q1XBom-gYVs",
-      "LRExaNVSUzc",
-      "zrW-h7S0VJU",
-      "jZbaNnoZPNA",
-      "o-it0Qt5MM8"
+      "aPm6poWNtcw",
+      "7Q4RlvCoORc",
+      "j61KjVNGEIs",
+      "aPRRX7-9ZDg",
+      "89-KvC7iJBc",
+      "sV93_b9eFr4",
+      "aDdhSCnJEtA",
+      "2t1YsPF9M3U",
+      "kmo6lZcdkO0",
+      "oqW3_AZRSlw",
+      "7LF3RRbVm5g",
+      "eLhJnFccTCU",
+      "Ak2U-DBRnzQ",
+      "kb02fXJfcMQ",
+      "gEL8aHfSk-4",
+      "vyJFz33l6BU",
+      "KBtrQ0GJSV0",
+      "ONy6Tzse5yU",
+      "1sCBEzxF_K4"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "hq22q7yNzLM",
-      "_F7C1gKnKfo",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "tqqhZ8Fsseg",
-      "lPArheJqTCI",
-      "8R3GDqqJWA0",
-      "cB7WQkTcDwc",
-      "h6J7nBTTzrs",
-      "By6ImJQjo3Q",
-      "mCOjyXiXX6M",
-      "pPDTDP1CJDA",
-      "nbaOJ9fc7zQ",
-      "A9UactPnzd4",
-      "q1XBom-gYVs",
-      "LRExaNVSUzc",
-      "zrW-h7S0VJU",
-      "jZbaNnoZPNA",
-      "o-it0Qt5MM8"
+      "aPm6poWNtcw",
+      "7Q4RlvCoORc",
+      "j61KjVNGEIs",
+      "aPRRX7-9ZDg",
+      "89-KvC7iJBc",
+      "sV93_b9eFr4",
+      "aDdhSCnJEtA",
+      "2t1YsPF9M3U",
+      "kmo6lZcdkO0",
+      "oqW3_AZRSlw",
+      "7LF3RRbVm5g",
+      "eLhJnFccTCU",
+      "Ak2U-DBRnzQ",
+      "kb02fXJfcMQ",
+      "gEL8aHfSk-4",
+      "vyJFz33l6BU",
+      "KBtrQ0GJSV0",
+      "ONy6Tzse5yU",
+      "1sCBEzxF_K4"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
@@ -7363,9 +7363,9 @@
       "reason": "20 exact uploads have positive embedding and matching non-DRM metadata; 0 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No changing visible frames were gathered. A fresh local browser check at 2026-12-29T02:14:53.308Z found a Chromium launcher but no runnable /usr/lib/chromium/chromium binary and no Playwright browser cache. Preserve earlier cloud-Chrome station-page startup failures, standalone embed Error 153 and all per-upload visual histories. Xbox playback cannot be verified directly. Metadata does not verify picture; inconclusive checks do not remove existing programming. No paid browser probe was performed.",
+    "visualLimitation": "No changing visible frames were gathered. A fresh local browser check at 2026-12-29T03:15:28.609Z found a Chromium launcher but no runnable /usr/lib/chromium/chromium binary and no Playwright browser cache. Preserve earlier cloud-Chrome station-page startup failures, standalone embed Error 153 and all per-upload visual histories. Xbox playback cannot be verified directly. Metadata and measured viewer presence do not verify picture; inconclusive checks do not remove existing programming. No paid browser probe was performed.",
     "environmentCheck": {
-      "checkedAt": "2026-12-29T02:14:53.308Z",
+      "checkedAt": "2026-12-29T03:15:28.609Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
@@ -7374,7 +7374,7 @@
       "visualTesting": "unavailable"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-29T02:15:57.977Z",
+      "checkedAt": "2026-12-29T03:16:45.105Z",
       "storage": "available",
       "reason": "D1-backed diagnostic endpoints and current cron sampling are available",
       "liveClock": "HTTP 200; published clock preserved",
@@ -7383,34 +7383,69 @@
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "available; outage-spanning measurements remain incomplete",
-      "latestSample": 1798510440000,
+      "latestSample": 1798514100000,
       "latestCron": {
         "source": "cron",
-        "last_at": 1798510469448,
-        "scheduled_at": 1798510468000
+        "last_at": 1798514129391,
+        "scheduled_at": 1798514128000
       },
       "directXboxVerification": "unavailable",
       "administrativeObservation": {
-        "observedAt": "2026-12-29T02:14:29.277Z",
-        "from": "2026-12-29T01:15:00.000Z",
-        "playbackErrors": [],
-        "minuteSamples": {
-          "samples": 134,
-          "first_minute": 29975040,
-          "last_minute": 29975173,
-          "largest_interval": 1
-        },
-        "latestCron": {
-          "source": "cron",
-          "last_at": 1798510409190,
-          "scheduled_at": 1798510408000
-        },
-        "historicalConfirmedFailures": [
-          "v4_qeFMWnQ8",
-          "zpbOEeHM3sQ"
+        "observedAt": "2026-12-29T03:15:17.567Z",
+        "from": "2026-12-29T02:15:00.000Z",
+        "d1": [
+          {
+            "results": [],
+            "rowsRead": 1
+          },
+          {
+            "results": [
+              {
+                "samples": 195,
+                "first_minute": 29975040,
+                "last_minute": 29975234,
+                "largest_interval": 1
+              }
+            ],
+            "rowsRead": 781
+          },
+          {
+            "results": [
+              {
+                "source": "http",
+                "last_at": 1798453624716,
+                "scheduled_at": 1798453620000
+              },
+              {
+                "source": "cron",
+                "last_at": 1798514068865,
+                "scheduled_at": 1798514068000
+              }
+            ],
+            "rowsRead": 2
+          },
+          {
+            "results": [
+              {
+                "video_id": "v4_qeFMWnQ8",
+                "code": 150,
+                "reported_at": 1797812282805,
+                "checked_at": 1797812282847,
+                "confirmed_at": 1797812282962
+              },
+              {
+                "video_id": "zpbOEeHM3sQ",
+                "code": 150,
+                "reported_at": 1797866129039,
+                "checked_at": 1797866129072,
+                "confirmed_at": 1797866129172
+              }
+            ],
+            "rowsRead": 2
+          }
         ],
-        "workerEvents": 64,
-        "returnedEvents": 64,
+        "workerEvents": 86,
+        "returnedEvents": 86,
         "workerErrors": [],
         "versions": [
           "edb32e25-043f-46fb-8169-b11963024e48"
@@ -7418,13 +7453,13 @@
       }
     },
     "scheduledRun": {
-      "scheduledAt": "2026-12-29T02:15:00Z",
+      "scheduledAt": "2026-12-29T03:15:00Z",
       "timeZone": "America/Los_Angeles",
       "localDate": "2026-12-28",
-      "localTime": "18:15"
+      "localTime": "19:15"
     },
     "releaseFollowup": {
-      "checkedAt": "2026-12-29T02:15:57.977Z",
+      "checkedAt": "2026-12-29T03:16:45.105Z",
       "completeMeasuredHistoryAndLedgerReviewed": true,
       "postAirChecks": 0,
       "intakeChecks": 0,
@@ -7440,13 +7475,21 @@
       "scheduleChanged": false,
       "retirements": [],
       "addedMeasuredAirings": 1,
-      "addedMeasuredTitle": "Who Is Running? (1997)",
-      "addedMeasuredUpload": "4FwSQbsjnUc",
+      "addedMeasuredTitle": "Beast Wars II: Lio Convoy's Close Call! (1998)",
+      "addedMeasuredUpload": "_F7C1gKnKfo",
+      "measuredViewerPresence": true,
+      "visualPlaybackInferred": false,
       "outageMeasurementsInferred": false,
-      "airingLedgerRows": 147
+      "airingLedgerRows": 148,
+      "latestWorkflow": {
+        "id": 52433748947,
+        "conclusion": "success",
+        "startedAt": "2026-12-29T02:31:43Z",
+        "completedAt": "2026-12-29T02:31:50Z"
+      }
     },
     "anniversaryValidation": {
-      "checkedAt": "2026-12-29T02:15:57.977Z",
+      "checkedAt": "2026-12-29T03:16:45.105Z",
       "todayAvailableMatches": 0,
       "nextDate": "2026-12-29",
       "prioritySlots": 7,
@@ -7479,8 +7522,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-29T02:15:57.977Z",
-      "liveClockLastVerifiedAt": "2026-12-29T02:15:57.977Z",
+      "lastCheckedAt": "2026-12-29T03:16:45.105Z",
+      "liveClockLastVerifiedAt": "2026-12-29T03:16:45.105Z",
       "recoveryObservedAt": "2026-12-29T00:12:49.610Z",
       "samplingResumedAt": "2026-12-29T00:00:00Z",
       "measurementGap": {
@@ -7511,6 +7554,15 @@
     },
     {
       "checkedAt": "2026-12-29T01:14:35.287Z",
+      "command": "chromium --version",
+      "exitCode": 127,
+      "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
+      "chromiumBinaryPresent": false,
+      "playwrightBrowserCachePresent": false,
+      "visualTesting": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-29T02:14:53.308Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",

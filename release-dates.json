@@ -3722,5 +3722,65 @@
     "date": "1959-12-29",
     "source": "https://tv.apple.com/us/episode/wells-fargo-calling-marshal-earp/umc.cmc.22xuum2g4aybeas1fc97pmbrx?showId=umc.cmc.6vgfxeara1vzakzu57su9dxik",
     "checkedAt": "2026-12-27T23:26:27.335Z"
+  },
+  {
+    "id": 377,
+    "title": "Franz Kafka's It's a Wonderful Life (1993)",
+    "videoIds": [
+      "0rTkpxz_l7M"
+    ],
+    "date": null,
+    "source": null,
+    "checkedAt": "2026-12-29T17:24:12.995Z"
+  },
+  {
+    "id": 378,
+    "title": "Arctic Blue (1993)",
+    "videoIds": [
+      "vUjVNh7z3HM"
+    ],
+    "date": null,
+    "source": null,
+    "checkedAt": "2026-12-29T17:24:12.995Z"
+  },
+  {
+    "id": 379,
+    "title": "The Secret Life: Jeffrey Dahmer (1993)",
+    "videoIds": [
+      "LKhv-QVXtVA"
+    ],
+    "date": null,
+    "source": null,
+    "checkedAt": "2026-12-29T17:24:12.995Z"
+  },
+  {
+    "id": 380,
+    "title": "Protozoa (1993)",
+    "videoIds": [
+      "EXxANVm-g0I"
+    ],
+    "date": null,
+    "source": null,
+    "checkedAt": "2026-12-29T17:24:12.995Z"
+  },
+  {
+    "id": 381,
+    "title": "Dead Right (1993)",
+    "videoIds": [
+      "usTEf-cWigY"
+    ],
+    "date": null,
+    "source": null,
+    "checkedAt": "2026-12-29T17:24:12.995Z"
+  },
+  {
+    "id": 382,
+    "title": "The Elvira Show (1993)",
+    "videoIds": [
+      "7it-GI9jj0Q"
+    ],
+    "date": null,
+    "source": null,
+    "checkedAt": "2026-12-29T17:24:12.995Z"
   }
 ]

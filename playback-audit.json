@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T08:25:06.240Z",
+  "updatedAt": "2026-12-29T09:17:36.723Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 339,
     "activeUploadsAttempted": 333,
-    "metadataAllowed": 293,
+    "metadataAllowed": 294,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 335,
@@ -5653,7 +5653,7 @@
     },
     "m8ORPpHyPCM": {
       "title": "The Adventures of Robin Hood: The Youngest Outlaw (1955)",
-      "checkedAt": "2026-12-28T09:17:14.049Z",
+      "checkedAt": "2026-12-29T09:15:20.167Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5666,7 +5666,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:42.631Z",
-      "metadataRefreshes": 3,
+      "metadataRefreshes": 4,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T06:12:14.869Z",
         "status": "allowed",
@@ -6524,7 +6524,7 @@
     },
     "y_iGuFeaLlI": {
       "title": "The Saint: The Bunco Artists (S02E14) (1963)",
-      "checkedAt": "2026-12-28T09:17:15.062Z",
+      "checkedAt": "2026-12-29T09:15:21.212Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6537,11 +6537,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:55.298Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "Rdx-PhPm08U": {
       "title": "Three Ruthless Ones (1963)",
-      "checkedAt": "2026-12-28T09:17:14.815Z",
+      "checkedAt": "2026-12-29T09:15:20.235Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6554,11 +6554,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:55.290Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "p9n8oqUz7z8": {
       "title": "Kraft Suspense Theatre: The Hunt (S01E09) (1963)",
-      "checkedAt": "2026-12-28T09:17:15.771Z",
+      "checkedAt": "2026-12-29T09:15:21.243Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6571,11 +6571,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:58.583Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "tjq0R7oHuqE": {
       "title": "My Three Sons: Windfall (S04E14) (1963)",
-      "checkedAt": "2026-12-28T09:17:15.965Z",
+      "checkedAt": "2026-12-29T09:15:22.064Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6588,11 +6588,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:58.640Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "5AhBJCYjpb8": {
       "title": "Bonanza: All Ye His Saints (S07E14) (1965)",
-      "checkedAt": "2026-12-28T09:17:16.983Z",
+      "checkedAt": "2026-12-29T09:15:23.064Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6605,11 +6605,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:59.556Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "D5dMgU0USx4": {
       "title": "Gideon C.I.D.: Big Fish Little Fish (S01E08) (1964)",
-      "checkedAt": "2026-12-28T09:17:16.603Z",
+      "checkedAt": "2026-12-29T09:15:22.089Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6622,7 +6622,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:17:59.486Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "aUyb6cD0sgE": {
       "title": "Voyage to the Bottom of the Sea: The Monster from Outer Space (S02E13) (1965)",
@@ -6659,7 +6659,7 @@
     },
     "7dYGMd2V7Jg": {
       "title": "Misunderstood (1966)",
-      "checkedAt": "2026-12-28T09:17:17.622Z",
+      "checkedAt": "2026-12-29T09:15:23.110Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6672,11 +6672,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:00.365Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "3tX4PvL2qmY": {
       "title": "The Spy with a Cold Nose (1966)",
-      "checkedAt": "2026-12-28T09:17:17.885Z",
+      "checkedAt": "2026-12-29T09:15:24.021Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6689,11 +6689,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:00.560Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "4jufhb8t_Fg": {
       "title": "Nelia (2021)",
-      "checkedAt": "2026-12-28T09:17:18.594Z",
+      "checkedAt": "2026-12-29T09:15:24.075Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6706,11 +6706,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:01.320Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "WJGacl8G1ug": {
       "title": "7 vs. Wild: Niklas' 7 Tage (2021) (S01E15)",
-      "checkedAt": "2026-12-28T09:17:18.745Z",
+      "checkedAt": "2026-12-29T09:15:24.952Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6723,11 +6723,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:01.393Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "s2VKuz6Cnt8": {
       "title": "Doc Martin: Last Christmas in Portwenn (2022) (S10E09)",
-      "checkedAt": "2026-12-28T09:17:19.592Z",
+      "checkedAt": "2026-12-29T09:15:25.068Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6740,11 +6740,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:02.302Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "235vjS-qR7M": {
       "title": "The Big Valley: Hide the Children (1966) (S02E14)",
-      "checkedAt": "2026-12-28T09:17:19.686Z",
+      "checkedAt": "2026-12-29T09:15:26.072Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6757,11 +6757,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:02.334Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "EspOW88R5_4": {
       "title": "Colonel Kalsi (2022)",
-      "checkedAt": "2026-12-28T09:17:20.605Z",
+      "checkedAt": "2026-12-29T09:15:26.113Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6774,11 +6774,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:03.154Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "echfw8b-9eU": {
       "title": "Midsomer Murders: A Climate of Death (2023) (S24E04)",
-      "checkedAt": "2026-12-28T09:17:20.643Z",
+      "checkedAt": "2026-12-29T09:15:26.900Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6791,11 +6791,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:03.233Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "xi1YS_HfNyY": {
       "title": "Lisa: My Only Wish (2023) (Music Video)",
-      "checkedAt": "2026-12-28T09:17:21.457Z",
+      "checkedAt": "2026-12-29T09:15:27.114Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6808,11 +6808,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:04.137Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "02KeKrjxL8Y": {
       "title": "Wenn Ludwig ins Manöver zieht (1967)",
-      "checkedAt": "2026-12-28T09:17:21.530Z",
+      "checkedAt": "2026-12-29T09:15:27.807Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -6825,7 +6825,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T13:18:04.166Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "ZFQVV1i7TfI": {
       "title": "Asterix and Cleopatra (1968)",
@@ -7116,7 +7116,7 @@
     },
     "pO5lNzRarAg": {
       "title": "Der Kommissar: Das Ungeheuer (1969) (S01E14)",
-      "checkedAt": "2026-12-28T11:18:37.815Z",
+      "checkedAt": "2026-12-29T09:15:28.278Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -7129,7 +7129,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:21:59.965Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "QFPDLEXINbI": {
       "title": "The Inspector: Le Ball and Chain Gang (1968)",
@@ -7541,11 +7541,11 @@
     },
     "aPRRX7-9ZDg": {
       "title": "The Whispering Skull (1944)",
-      "checkedAt": "2026-12-29T08:23:34.405Z",
+      "checkedAt": "2026-12-29T09:15:16.788Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/aPRRX7-9ZDg",
         "watchUrl": "https://www.youtube.com/watch?v=aPRRX7-9ZDg"
       },
@@ -7554,7 +7554,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T17:16:05.356Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -7571,6 +7571,15 @@
             "embedUrl": "https://www.youtube.com/embed/aPRRX7-9ZDg",
             "watchUrl": "https://www.youtube.com/watch?v=aPRRX7-9ZDg"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T08:23:34.405Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/aPRRX7-9ZDg",
+            "watchUrl": "https://www.youtube.com/watch?v=aPRRX7-9ZDg"
+          }
         }
       ],
       "lastPositiveAvailability": {
@@ -7581,6 +7590,12 @@
           "embedUrl": "https://www.youtube.com/embed/aPRRX7-9ZDg",
           "watchUrl": "https://www.youtube.com/watch?v=aPRRX7-9ZDg"
         }
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-29T09:15:16.788Z",
+        "previousCheckedAt": "2026-12-29T08:23:34.405Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       }
     },
     "6Tf3DDqc6Lc": {
@@ -7626,7 +7641,7 @@
     },
     "89-KvC7iJBc": {
       "title": "The Far Frontier (1948)",
-      "checkedAt": "2026-12-29T03:15:46.995Z",
+      "checkedAt": "2026-12-29T09:15:16.777Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -7639,7 +7654,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-27T18:16:56.898Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "priorityAvailabilityEvidence": {
         "checkedAt": "2026-12-28T07:21:36.873Z",
         "source": "station-priority.js planAnniversaries available/checkEmbed",
@@ -7899,63 +7914,63 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-29T08:25:06.240Z",
+    "checkedAt": "2026-12-29T09:17:36.723Z",
     "uploads": [
       "aPRRX7-9ZDg",
-      "sV93_b9eFr4",
-      "K1KkiV8yoxg",
-      "LKzg7HnaVWk",
-      "zcrNS3mm2xo",
-      "K0rPW-bdxeU",
-      "9T8XvmHAFUE",
-      "oLUOCrrfGxU",
-      "9jnCjlioSkU",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "TO_lLb8pI84",
-      "GZ-Gw-i60Bc",
-      "l_lblj8Cq0o",
-      "iKFZLrWPP4k",
-      "PPMwCsDpd0o",
-      "YQH6OimMN6g",
-      "4Pf_6cytBEo",
-      "Dsl42sS_V2w"
+      "89-KvC7iJBc",
+      "m8ORPpHyPCM",
+      "Rdx-PhPm08U",
+      "y_iGuFeaLlI",
+      "p9n8oqUz7z8",
+      "tjq0R7oHuqE",
+      "D5dMgU0USx4",
+      "5AhBJCYjpb8",
+      "7dYGMd2V7Jg",
+      "3tX4PvL2qmY",
+      "4jufhb8t_Fg",
+      "WJGacl8G1ug",
+      "s2VKuz6Cnt8",
+      "235vjS-qR7M",
+      "EspOW88R5_4",
+      "echfw8b-9eU",
+      "xi1YS_HfNyY",
+      "02KeKrjxL8Y",
+      "pO5lNzRarAg"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "aPRRX7-9ZDg",
-      "sV93_b9eFr4",
-      "K1KkiV8yoxg",
-      "LKzg7HnaVWk",
-      "zcrNS3mm2xo",
-      "K0rPW-bdxeU",
-      "9T8XvmHAFUE",
-      "oLUOCrrfGxU",
-      "9jnCjlioSkU",
-      "HBaDbWfVmAI",
-      "NRSx64KGCPY",
-      "TU0R-YyQMz0",
-      "TO_lLb8pI84",
-      "GZ-Gw-i60Bc",
-      "l_lblj8Cq0o",
-      "iKFZLrWPP4k",
-      "PPMwCsDpd0o",
-      "YQH6OimMN6g",
-      "4Pf_6cytBEo",
-      "Dsl42sS_V2w"
+      "89-KvC7iJBc",
+      "m8ORPpHyPCM",
+      "Rdx-PhPm08U",
+      "y_iGuFeaLlI",
+      "p9n8oqUz7z8",
+      "tjq0R7oHuqE",
+      "D5dMgU0USx4",
+      "5AhBJCYjpb8",
+      "7dYGMd2V7Jg",
+      "3tX4PvL2qmY",
+      "4jufhb8t_Fg",
+      "WJGacl8G1ug",
+      "s2VKuz6Cnt8",
+      "235vjS-qR7M",
+      "EspOW88R5_4",
+      "echfw8b-9eU",
+      "xi1YS_HfNyY",
+      "02KeKrjxL8Y",
+      "pO5lNzRarAg"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
-      "allowedUploads": 0,
-      "unverifiedUploads": 20,
+      "allowedUploads": 20,
+      "unverifiedUploads": 0,
       "confirmedFailures": 0,
-      "reason": "0 exact uploads have positive embedding and matching non-DRM metadata; 20 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
+      "reason": "20 exact uploads have positive embedding and matching non-DRM metadata; 0 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No changing visible frames were gathered. Chromium remains absent, and all 20 batch watch-page metadata checks are inconclusive. Preserve the prior bounded Google bot-verification redirect evidence and all visual histories. No challenge was bypassed and no paid browser probe was performed. Xbox cannot be verified directly. Metadata and schedule measurements do not verify picture.",
+    "visualLimitation": "No changing visible frames were gathered. Chromium remains absent. This batch has positive availability metadata again, including The Whispering Skull and The Far Frontier. Earlier bot-verification evidence and all visual histories are preserved. No paid browser probe or restriction bypass. Positive metadata and clock measurements do not verify picture. Xbox cannot be verified directly.",
     "environmentCheck": {
-      "checkedAt": "2026-12-29T08:23:36.097Z",
+      "checkedAt": "2026-12-29T09:15:15.710Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
@@ -7964,7 +7979,7 @@
       "visualTesting": "unavailable"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-29T08:25:06.240Z",
+      "checkedAt": "2026-12-29T09:17:36.723Z",
       "storage": "available",
       "reason": "D1-backed diagnostic endpoints and current cron sampling are available",
       "liveClock": "HTTP 200; published clock preserved",
@@ -7973,40 +7988,31 @@
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "available; outage-spanning measurements remain incomplete",
-      "latestSample": 1798532640000,
+      "latestSample": 1798535820000,
       "latestCron": {
         "source": "cron",
-        "last_at": 1798532668804,
-        "scheduled_at": 1798532668000
+        "last_at": 1798535850466,
+        "scheduled_at": 1798535848000
       },
       "directXboxVerification": "unavailable",
       "administrativeObservation": {
-        "observedAt": "2026-12-29T08:19:43.425Z",
-        "from": "2026-12-29T07:15:00.000Z",
+        "observedAt": "2026-12-29T09:14:50.872Z",
+        "from": "2026-12-29T08:15:00.000Z",
         "d1": [
           {
-            "results": [
-              {
-                "bucket": 1798530000000,
-                "video_id": "j61KjVNGEIs",
-                "reason": "timeout",
-                "phase": "startup",
-                "device": "other",
-                "hits": 1
-              }
-            ],
-            "rowsRead": 2
+            "results": [],
+            "rowsRead": 1
           },
           {
             "results": [
               {
-                "samples": 500,
+                "samples": 555,
                 "first_minute": 29975040,
-                "last_minute": 29975539,
+                "last_minute": 29975594,
                 "largest_interval": 1
               }
             ],
-            "rowsRead": 2001
+            "rowsRead": 2221
           },
           {
             "results": [
@@ -8017,8 +8023,8 @@
               },
               {
                 "source": "cron",
-                "last_at": 1798532369539,
-                "scheduled_at": 1798532368000
+                "last_at": 1798535669334,
+                "scheduled_at": 1798535668000
               }
             ],
             "rowsRead": 2
@@ -8043,39 +8049,29 @@
             "rowsRead": 2
           }
         ],
-        "workerEvents": 87,
-        "returnedEvents": 87,
+        "workerEvents": 76,
+        "returnedEvents": 76,
         "workerErrors": [],
         "versions": [
           "edb32e25-043f-46fb-8169-b11963024e48"
         ]
       },
       "playbackReports": {
-        "newReports": [
-          {
-            "bucket": 1798530000000,
-            "at": "2026-12-29T07:40:00Z",
-            "videoId": "j61KjVNGEIs",
-            "title": "Tatort: Offene Rechnung (1999) (E431)",
-            "reason": "timeout",
-            "phase": "startup",
-            "device": "other",
-            "hits": 1
-          }
-        ],
+        "newReports": [],
+        "priorTatortStartupTimeoutPreserved": true,
         "sourceFailureConfirmed": false,
         "prematureClockChange": false,
         "xboxVerified": false
       }
     },
     "scheduledRun": {
-      "scheduledAt": "2026-12-29T08:15:00Z",
+      "scheduledAt": "2026-12-29T09:15:00Z",
       "timeZone": "America/Los_Angeles",
       "localDate": "2026-12-29",
-      "localTime": "00:15"
+      "localTime": "01:15"
     },
     "releaseFollowup": {
-      "checkedAt": "2026-12-29T08:25:06.240Z",
+      "checkedAt": "2026-12-29T09:17:36.723Z",
       "completeMeasuredHistoryAndLedgerReviewed": true,
       "postAirChecks": 0,
       "intakeChecks": 0,
@@ -8084,38 +8080,43 @@
         "localDate": "2026-12-29",
         "status": "not_due",
         "dueAt": "2026-12-29T12:15:00Z",
-        "priorCompletedDate": "2026-12-28",
-        "priorCompletedCommit": "d74cfc82d1754b8950d4ad0b8f7a155f901139fc",
         "countedHourlyChecksAsDaily": false
       }
     },
     "maintenance": {
-      "scheduleChanged": false,
+      "programmingChanged": false,
+      "positiveCheckTimestampRefreshes": [
+        {
+          "id": 370,
+          "key": "yt:89-KvC7iJBc",
+          "at": 1798536080708,
+          "previousCheckedAt": 1798442496873,
+          "checkedAt": 1798535697423
+        }
+      ],
       "retirements": [],
-      "addedMeasuredAirings": 1,
-      "addedMeasuredTitle": "Tatort: Offene Rechnung (1999) (E431)",
-      "addedMeasuredUpload": "j61KjVNGEIs",
-      "airingLedgerRows": 152,
-      "outageMeasurementsInferred": false,
-      "plannerFix": {
-        "commit": "54233727884499f62f4d86d7a0df33db0444e45b",
-        "testsPassed": 105,
-        "problem": "Inconclusive verification would drop The Whispering Skull and shift six later priority slots",
-        "badPreviewPublished": false,
-        "allSevenPublishedSlotsPreserved": true,
-        "positiveCheckTimestampsPreserved": true,
-        "confirmedBlocksStillHonored": true
-      }
+      "addedMeasuredAirings": [
+        {
+          "videoId": "sV93_b9eFr4",
+          "startAt": "2026-12-29T07:43:43.708Z",
+          "endAt": "2026-12-29T08:27:58.708Z",
+          "complete": true,
+          "watched": false
+        }
+      ],
+      "airingLedgerRows": 153,
+      "plannerFixCommit": "54233727884499f62f4d86d7a0df33db0444e45b",
+      "allSevenPublishedSlotsPreserved": true
     },
     "auditBlocker": {
       "incidentId": "youtube-watch-bot-gate-2026-12-29",
-      "metadataUnavailableUploads": 20,
-      "priorBotVerificationEvidencePreserved": true,
-      "confirmedSourceFailures": 0,
-      "programmingChanged": false
+      "status": "recovered_for_this_batch",
+      "positiveMetadataUploads": 20,
+      "earlierUnverifiedActiveUploads": 39,
+      "visualTesting": "unavailable"
     },
     "anniversaryValidation": {
-      "checkedAt": "2026-12-29T08:25:06.240Z",
+      "checkedAt": "2026-12-29T09:17:36.723Z",
       "todayAvailableMatches": 7,
       "prioritySlots": 7,
       "firstAt": "2026-12-29T08:27:58.708Z",
@@ -8147,8 +8148,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-29T08:25:06.240Z",
-      "liveClockLastVerifiedAt": "2026-12-29T08:25:06.240Z",
+      "lastCheckedAt": "2026-12-29T09:17:36.723Z",
+      "liveClockLastVerifiedAt": "2026-12-29T09:17:36.723Z",
       "recoveryObservedAt": "2026-12-29T00:12:49.610Z",
       "samplingResumedAt": "2026-12-29T00:00:00Z",
       "measurementGap": {
@@ -8171,7 +8172,7 @@
       "firstObservedAt": "2026-12-29T07:13:57.493Z",
       "lastObservedAt": "2026-12-29T07:15:32Z",
       "category": "availability-audit",
-      "status": "unverified",
+      "status": "partially_recovered",
       "reason": "Metadata unavailable for all 20 batch uploads; two representative requests confirm HTTP 302 to Google bot verification.",
       "uploadsWithIncompleteMetadata": 20,
       "challengeSamples": [
@@ -8196,7 +8197,11 @@
       "restrictionsBypassed": false,
       "priorPositiveEvidencePreserved": true,
       "lastMetadataUnavailableAt": "2026-12-29T08:23:46.054Z",
-      "latestBatchIncompleteUploads": 20
+      "latestBatchIncompleteUploads": 20,
+      "latestBatchStatus": "positive_metadata",
+      "latestBatchPositiveUploads": 20,
+      "latestPositiveBatchAt": "2026-12-29T09:17:36.723Z",
+      "recoveryScope": "All 20 uploads checked this run have positive metadata; other earlier inconclusive records await individual recheck. No picture pass is inferred."
     }
   ],
   "environmentCheckHistory": [
@@ -8273,6 +8278,15 @@
     },
     {
       "checkedAt": "2026-12-29T07:13:37.273Z",
+      "command": "chromium --version",
+      "exitCode": 127,
+      "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
+      "chromiumBinaryPresent": false,
+      "playwrightBrowserCachePresent": false,
+      "visualTesting": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-29T08:23:36.097Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",

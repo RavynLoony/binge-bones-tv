@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T04:21:18.292Z",
+  "updatedAt": "2026-12-29T05:22:50.499Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -1995,7 +1995,7 @@
     },
     "aPm6poWNtcw": {
       "title": "One Love: The Bob Marley All-Star Tribute (1999)",
-      "checkedAt": "2026-12-29T04:20:16.635Z",
+      "checkedAt": "2026-12-29T05:21:39.751Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2008,11 +2008,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:46.861Z",
-      "metadataRefreshes": 8
+      "metadataRefreshes": 9
     },
     "0m7RE5yxxKY": {
       "title": "The Crippled Lamb (1999)",
-      "checkedAt": "2026-12-29T01:14:54.318Z",
+      "checkedAt": "2026-12-29T05:21:39.742Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2025,7 +2025,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T02:20:47.106Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7
     },
     "j61KjVNGEIs": {
       "title": "Tatort: Offene Rechnung (1999) (E431)",
@@ -2131,7 +2131,7 @@
     },
     "YnuX4RpvOSs": {
       "title": "Forensic Files: Time Will Tell (2000) (S05E15)",
-      "checkedAt": "2026-12-28T22:19:49.114Z",
+      "checkedAt": "2026-12-29T05:21:46.623Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2144,11 +2144,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:15.812Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "g3QBOnP8r_Y": {
       "title": "Dharma & Greg: Boxing Dharma (2000) (S04E09)",
-      "checkedAt": "2026-12-28T22:19:49.449Z",
+      "checkedAt": "2026-12-29T05:21:47.583Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2161,11 +2161,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:16.646Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "N7cax31cxpo": {
       "title": "Yu-Gi-Oh! Duel Monsters: Final Duel: Yuugi vs Pegasus (2000) (S01E35)",
-      "checkedAt": "2026-12-28T22:19:50.183Z",
+      "checkedAt": "2026-12-29T05:21:47.900Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2178,11 +2178,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:16.723Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "7A3GJVXIdJk": {
       "title": "Intimate Portrait: Linda Dano (2000)",
-      "checkedAt": "2026-12-28T22:19:51.133Z",
+      "checkedAt": "2026-12-29T05:21:49.009Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2195,11 +2195,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:17.719Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "eprR9XbIGIY": {
       "title": "Titus: The Last Noelle (2000) (S02E09)",
-      "checkedAt": "2026-12-28T22:19:50.360Z",
+      "checkedAt": "2026-12-29T05:21:48.536Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2212,11 +2212,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:17.573Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "m7_VcFcgApY": {
       "title": "The Sons of Mistletoe (2001)",
-      "checkedAt": "2026-12-28T22:19:52.156Z",
+      "checkedAt": "2026-12-29T05:21:49.998Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2229,11 +2229,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:18.702Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "HRryU3Tt30g": {
       "title": "Judging Amy: Waterworld (2000) (S02E08)",
-      "checkedAt": "2026-12-28T22:19:51.383Z",
+      "checkedAt": "2026-12-29T05:21:49.430Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2246,11 +2246,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:18.679Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "UGIwHFyFBes": {
       "title": "Fighting Spirit: Revival (2001) (S01E62)",
-      "checkedAt": "2026-12-28T22:19:52.293Z",
+      "checkedAt": "2026-12-29T05:21:51.084Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2263,11 +2263,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:19.639Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "r5oGdgr3iF8": {
       "title": "Kaidômaru (2001)",
-      "checkedAt": "2026-12-28T22:19:53.026Z",
+      "checkedAt": "2026-12-29T05:21:51.255Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2280,11 +2280,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:19.659Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "em51rkiL8vc": {
       "title": "Too Legit: The MC Hammer Story (2001)",
-      "checkedAt": "2026-12-28T22:19:53.151Z",
+      "checkedAt": "2026-12-29T05:21:52.222Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2297,7 +2297,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:20.563Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5
     },
     "FFbEMNvU_U0": {
       "title": "Hellsing: Order 11: Transcend Force (2001) (S01E11)",
@@ -2471,7 +2471,7 @@
     },
     "NN6oKj5xI4c": {
       "title": "Silly Symphony: More Kittens (1936)",
-      "checkedAt": "2026-12-28T17:19:37.636Z",
+      "checkedAt": "2026-12-29T05:21:45.113Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2484,11 +2484,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:13.866Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "v1TktwG7L54": {
       "title": "Give Me Liberty (1936)",
-      "checkedAt": "2026-12-28T17:19:38.613Z",
+      "checkedAt": "2026-12-29T05:21:45.219Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2501,11 +2501,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:14.656Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "HCt8Rij1X94": {
       "title": "College Holiday (1936)",
-      "checkedAt": "2026-12-28T17:19:38.642Z",
+      "checkedAt": "2026-12-29T05:21:46.601Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -2518,7 +2518,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:14.834Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 4
     },
     "X3QvOV5zjk0": {
       "title": "Jimmie Lunceford and His Dance Orchestra (1936)",
@@ -5169,7 +5169,7 @@
     },
     "4EWEfQegP5w": {
       "title": "The Girl Can't Help It (1956)",
-      "checkedAt": "2026-12-28T23:13:35.234Z",
+      "checkedAt": "2026-12-29T05:21:52.565Z",
       "status": "unverified",
       "availability": {
         "status": "unverified",
@@ -5182,7 +5182,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:44.239Z",
-      "metadataRefreshes": 5,
+      "metadataRefreshes": 6,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T06:12:15.806Z",
         "status": "allowed",
@@ -5737,7 +5737,7 @@
     },
     "lxVj1K8LSmc": {
       "title": "A Symposium on Popular Songs (1962)",
-      "checkedAt": "2026-12-28T06:13:20.200Z",
+      "checkedAt": "2026-12-29T05:21:52.846Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5750,11 +5750,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:56.211Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "-Wqg3vD1KXk": {
       "title": "The Dick Van Dyke Show: A Man's Teeth Are Not His Own (S02E13) (1962)",
-      "checkedAt": "2026-12-28T06:13:20.715Z",
+      "checkedAt": "2026-12-29T05:21:53.294Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5767,11 +5767,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:57.108Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "q3aK9tPqPyQ": {
       "title": "The Beverly Hillbillies: Home for Christmas (S01E13) (1962)",
-      "checkedAt": "2026-12-28T06:13:21.110Z",
+      "checkedAt": "2026-12-29T05:21:53.999Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5784,11 +5784,11 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:57.188Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "7eN-czNXFbM": {
       "title": "Hypnosis (1962)",
-      "checkedAt": "2026-12-28T06:13:21.647Z",
+      "checkedAt": "2026-12-29T05:21:54.362Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5801,7 +5801,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T12:18:57.988Z",
-      "metadataRefreshes": 2
+      "metadataRefreshes": 3
     },
     "kulz1X1Rl3w": {
       "title": "Sahte nikah (1962)",
@@ -7309,63 +7309,63 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-29T04:21:18.292Z",
+    "checkedAt": "2026-12-29T05:22:50.499Z",
     "uploads": [
       "aPm6poWNtcw",
-      "hq22q7yNzLM",
-      "ek-FlKPusQQ",
-      "h0QdYygqdaU",
-      "10OhW307yUs",
-      "NLbe1aniYV0",
-      "-F-JfWqMG6g",
-      "97EKruFytE0",
-      "_nMuykkWyN4",
-      "Ykj-NjBwL7w",
-      "D17HTEhMh3s",
-      "EbfIhuC25Z4",
-      "XaKT-q4NYQM",
-      "YWMUWFofMJA",
-      "QLYmkrOmxy4",
-      "TDmgFmj1vYk",
-      "IUs_qvTveC4",
-      "5t_Pi5WTvRo",
-      "hHuyaEY5Mhw",
-      "1KOt4Zrwb5I"
+      "0m7RE5yxxKY",
+      "v1TktwG7L54",
+      "NN6oKj5xI4c",
+      "HCt8Rij1X94",
+      "YnuX4RpvOSs",
+      "g3QBOnP8r_Y",
+      "N7cax31cxpo",
+      "eprR9XbIGIY",
+      "7A3GJVXIdJk",
+      "HRryU3Tt30g",
+      "m7_VcFcgApY",
+      "r5oGdgr3iF8",
+      "UGIwHFyFBes",
+      "4EWEfQegP5w",
+      "em51rkiL8vc",
+      "lxVj1K8LSmc",
+      "-Wqg3vD1KXk",
+      "q3aK9tPqPyQ",
+      "7eN-czNXFbM"
     ],
     "newUploads": [],
     "refreshedUploads": [
       "aPm6poWNtcw",
-      "hq22q7yNzLM",
-      "ek-FlKPusQQ",
-      "h0QdYygqdaU",
-      "10OhW307yUs",
-      "NLbe1aniYV0",
-      "-F-JfWqMG6g",
-      "97EKruFytE0",
-      "_nMuykkWyN4",
-      "Ykj-NjBwL7w",
-      "D17HTEhMh3s",
-      "EbfIhuC25Z4",
-      "XaKT-q4NYQM",
-      "YWMUWFofMJA",
-      "QLYmkrOmxy4",
-      "TDmgFmj1vYk",
-      "IUs_qvTveC4",
-      "5t_Pi5WTvRo",
-      "hHuyaEY5Mhw",
-      "1KOt4Zrwb5I"
+      "0m7RE5yxxKY",
+      "v1TktwG7L54",
+      "NN6oKj5xI4c",
+      "HCt8Rij1X94",
+      "YnuX4RpvOSs",
+      "g3QBOnP8r_Y",
+      "N7cax31cxpo",
+      "eprR9XbIGIY",
+      "7A3GJVXIdJk",
+      "HRryU3Tt30g",
+      "m7_VcFcgApY",
+      "r5oGdgr3iF8",
+      "UGIwHFyFBes",
+      "4EWEfQegP5w",
+      "em51rkiL8vc",
+      "lxVj1K8LSmc",
+      "-Wqg3vD1KXk",
+      "q3aK9tPqPyQ",
+      "7eN-czNXFbM"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
-      "allowedUploads": 20,
-      "unverifiedUploads": 0,
+      "allowedUploads": 19,
+      "unverifiedUploads": 1,
       "confirmedFailures": 0,
-      "reason": "20 exact uploads have positive embedding and matching non-DRM metadata; 0 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
+      "reason": "19 exact uploads have positive embedding and matching non-DRM metadata; 1 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No changing visible frames were gathered. A fresh local browser check at 2026-12-29T04:20:06.436Z found a Chromium launcher but no runnable /usr/lib/chromium/chromium binary and no Playwright browser cache. Preserve earlier cloud-Chrome station-page startup failures, standalone embed Error 153 and all per-upload visual histories. Xbox playback cannot be verified directly. Metadata and measured viewer presence do not verify picture; inconclusive checks do not remove existing programming. No paid browser probe was performed.",
+    "visualLimitation": "No changing visible frames were gathered. A fresh local browser check at 2026-12-29T05:21:28.234Z found a Chromium launcher but no runnable /usr/lib/chromium/chromium binary and no Playwright browser cache. Preserve earlier cloud-Chrome station-page startup failures, standalone embed Error 153 and all per-upload visual histories. Xbox playback cannot be verified directly. Metadata and measured viewer presence do not verify picture; inconclusive checks do not remove existing programming. No paid browser probe was performed.",
     "environmentCheck": {
-      "checkedAt": "2026-12-29T04:20:06.436Z",
+      "checkedAt": "2026-12-29T05:21:28.234Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
@@ -7374,7 +7374,7 @@
       "visualTesting": "unavailable"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-29T04:21:18.292Z",
+      "checkedAt": "2026-12-29T05:22:50.499Z",
       "storage": "available",
       "reason": "D1-backed diagnostic endpoints and current cron sampling are available",
       "liveClock": "HTTP 200; published clock preserved",
@@ -7383,16 +7383,16 @@
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "available; outage-spanning measurements remain incomplete",
-      "latestSample": 1798518000000,
+      "latestSample": 1798521660000,
       "latestCron": {
         "source": "cron",
-        "last_at": 1798518029215,
-        "scheduled_at": 1798518028000
+        "last_at": 1798521689905,
+        "scheduled_at": 1798521688000
       },
       "directXboxVerification": "unavailable",
       "administrativeObservation": {
-        "observedAt": "2026-12-29T04:19:47.523Z",
-        "from": "2026-12-29T03:15:00.000Z",
+        "observedAt": "2026-12-29T05:21:08.417Z",
+        "from": "2026-12-29T04:15:00.000Z",
         "d1": [
           {
             "results": [],
@@ -7401,13 +7401,13 @@
           {
             "results": [
               {
-                "samples": 260,
+                "samples": 321,
                 "first_minute": 29975040,
-                "last_minute": 29975299,
+                "last_minute": 29975360,
                 "largest_interval": 1
               }
             ],
-            "rowsRead": 1041
+            "rowsRead": 1285
           },
           {
             "results": [
@@ -7418,8 +7418,8 @@
               },
               {
                 "source": "cron",
-                "last_at": 1798517969322,
-                "scheduled_at": 1798517968000
+                "last_at": 1798521629187,
+                "scheduled_at": 1798521628000
               }
             ],
             "rowsRead": 2
@@ -7444,8 +7444,8 @@
             "rowsRead": 2
           }
         ],
-        "workerEvents": 80,
-        "returnedEvents": 80,
+        "workerEvents": 78,
+        "returnedEvents": 78,
         "workerErrors": [],
         "versions": [
           "edb32e25-043f-46fb-8169-b11963024e48"
@@ -7458,13 +7458,13 @@
       }
     },
     "scheduledRun": {
-      "scheduledAt": "2026-12-29T04:15:00Z",
+      "scheduledAt": "2026-12-29T05:15:00Z",
       "timeZone": "America/Los_Angeles",
       "localDate": "2026-12-28",
-      "localTime": "20:15"
+      "localTime": "21:15"
     },
     "releaseFollowup": {
-      "checkedAt": "2026-12-29T04:21:18.292Z",
+      "checkedAt": "2026-12-29T05:22:50.499Z",
       "completeMeasuredHistoryAndLedgerReviewed": true,
       "postAirChecks": 0,
       "intakeChecks": 0,
@@ -7479,9 +7479,11 @@
     "maintenance": {
       "scheduleChanged": false,
       "retirements": [],
-      "addedMeasuredAirings": 0,
+      "addedMeasuredAirings": 1,
+      "addedMeasuredTitle": "Miracle on the 17th Green (1999)",
+      "addedMeasuredUpload": "hq22q7yNzLM",
       "outageMeasurementsInferred": false,
-      "airingLedgerRows": 148,
+      "airingLedgerRows": 149,
       "latestWorkflow": {
         "id": 52433748947,
         "conclusion": "success",
@@ -7492,14 +7494,11 @@
         "id": 52442215666,
         "conclusion": "success",
         "startedAt": "2026-12-29T03:36:22Z",
-        "completedAt": "2026-12-29T03:36:32Z",
-        "independentCronCheck": "success",
-        "httpFallbackSample": "success",
-        "historyFreshness": "success"
+        "completedAt": "2026-12-29T03:36:32Z"
       }
     },
     "anniversaryValidation": {
-      "checkedAt": "2026-12-29T04:21:18.292Z",
+      "checkedAt": "2026-12-29T05:22:50.499Z",
       "todayAvailableMatches": 0,
       "nextDate": "2026-12-29",
       "prioritySlots": 7,
@@ -7532,8 +7531,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-29T04:21:18.292Z",
-      "liveClockLastVerifiedAt": "2026-12-29T04:21:18.292Z",
+      "lastCheckedAt": "2026-12-29T05:22:50.499Z",
+      "liveClockLastVerifiedAt": "2026-12-29T05:22:50.499Z",
       "recoveryObservedAt": "2026-12-29T00:12:49.610Z",
       "samplingResumedAt": "2026-12-29T00:00:00Z",
       "measurementGap": {
@@ -7590,6 +7589,15 @@
     },
     {
       "checkedAt": "2026-12-29T03:15:28.609Z",
+      "command": "chromium --version",
+      "exitCode": 127,
+      "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
+      "chromiumBinaryPresent": false,
+      "playwrightBrowserCachePresent": false,
+      "visualTesting": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-29T04:20:06.436Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",

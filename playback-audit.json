@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T13:23:49.266Z",
+  "updatedAt": "2026-12-29T14:22:57.463Z",
   "activeUploadsAtCheck": 333,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -156,7 +156,17 @@
       },
       "nextScheduledAt": "2026-12-26T07:31:29.176Z",
       "firstCheckedAt": "2026-12-25T23:22:01.227Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/03-5cMp8SxQ",
+        "watchUrl": "https://www.youtube.com/watch?v=03-5cMp8SxQ"
+      }
     },
     "jsxype5qq5w": {
       "title": "A Snow White Christmas (1980)",
@@ -174,7 +184,17 @@
       },
       "nextScheduledAt": "2026-12-26T07:56:17.176Z",
       "firstCheckedAt": "2026-12-25T23:22:01.996Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/jsxype5qq5w",
+        "watchUrl": "https://www.youtube.com/watch?v=jsxype5qq5w"
+      }
     },
     "hpSPLagLU3M": {
       "title": "La guerra de los niños (1980)",
@@ -192,7 +212,17 @@
       },
       "nextScheduledAt": "2026-12-26T08:42:24.176Z",
       "firstCheckedAt": "2026-12-25T23:22:02.227Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/hpSPLagLU3M",
+        "watchUrl": "https://www.youtube.com/watch?v=hpSPLagLU3M"
+      }
     },
     "8FxZap0eTJU": {
       "title": "Benson: Benson's Groupie (1980) (S02E07)",
@@ -210,7 +240,17 @@
       },
       "nextScheduledAt": "2026-12-26T10:03:25.176Z",
       "firstCheckedAt": "2026-12-25T23:22:02.928Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/8FxZap0eTJU",
+        "watchUrl": "https://www.youtube.com/watch?v=8FxZap0eTJU"
+      }
     },
     "FOPBfi9W_vY": {
       "title": "Spider-Man: The Incredible Shrinking Spider-Man (1981) (S01E15)",
@@ -228,7 +268,17 @@
       },
       "nextScheduledAt": "2026-12-26T10:27:57.176Z",
       "firstCheckedAt": "2026-12-25T23:22:03.286Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/FOPBfi9W_vY",
+        "watchUrl": "https://www.youtube.com/watch?v=FOPBfi9W_vY"
+      }
     },
     "hUXaFj3HNOI": {
       "title": "Space Warrior Baldios: The Movie (1981)",
@@ -246,7 +296,17 @@
       },
       "nextScheduledAt": "2026-12-26T10:49:44.176Z",
       "firstCheckedAt": "2026-12-25T23:22:03.935Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/hUXaFj3HNOI",
+        "watchUrl": "https://www.youtube.com/watch?v=hUXaFj3HNOI"
+      }
     },
     "AyNwy5Fb2Og": {
       "title": "Outside Edge (1982)",
@@ -264,7 +324,17 @@
       },
       "nextScheduledAt": "2026-12-26T12:15:31.176Z",
       "firstCheckedAt": "2026-12-25T23:22:04.256Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/AyNwy5Fb2Og",
+        "watchUrl": "https://www.youtube.com/watch?v=AyNwy5Fb2Og"
+      }
     },
     "nnl-peDwG9w": {
       "title": "Super Dimension Fortress Macross: First Contact (1982) (S01E11)",
@@ -282,7 +352,17 @@
       },
       "nextScheduledAt": "2026-12-26T13:49:10.176Z",
       "firstCheckedAt": "2026-12-25T23:22:04.865Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/nnl-peDwG9w",
+        "watchUrl": "https://www.youtube.com/watch?v=nnl-peDwG9w"
+      }
     },
     "OpvHZxv91jU": {
       "title": "Archie Bunker's Place: Father Christmas (1982) (S04E11)",
@@ -300,7 +380,17 @@
       },
       "nextScheduledAt": "2026-12-26T14:14:27.176Z",
       "firstCheckedAt": "2026-12-25T23:22:05.163Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/OpvHZxv91jU",
+        "watchUrl": "https://www.youtube.com/watch?v=OpvHZxv91jU"
+      }
     },
     "GLWxJ8d1wu8": {
       "title": "He-Man and the Masters of the Universe: Evilseed (1983) (S01E25)",
@@ -318,7 +408,17 @@
       },
       "nextScheduledAt": "2026-12-26T14:39:21.176Z",
       "firstCheckedAt": "2026-12-25T23:22:05.845Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/GLWxJ8d1wu8",
+        "watchUrl": "https://www.youtube.com/watch?v=GLWxJ8d1wu8"
+      }
     },
     "1sCI8nhlLlg": {
       "title": "A Talent for Murder (1983)",
@@ -336,7 +436,17 @@
       },
       "nextScheduledAt": "2026-12-26T15:00:52.176Z",
       "firstCheckedAt": "2026-12-25T23:22:05.969Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/1sCI8nhlLlg",
+        "watchUrl": "https://www.youtube.com/watch?v=1sCI8nhlLlg"
+      }
     },
     "eM7K2KYDNHU": {
       "title": "Newhart: The Looks of Love (1983) (S02E09)",
@@ -390,7 +500,17 @@
       },
       "nextScheduledAt": "2026-12-26T17:49:40.176Z",
       "firstCheckedAt": "2026-12-25T23:22:07.683Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 5,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/KnB1D34hALU",
+        "watchUrl": "https://www.youtube.com/watch?v=KnB1D34hALU"
+      }
     },
     "eo43KkOQzCQ": {
       "title": "Arch of Triumph (1984)",
@@ -493,7 +613,17 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:41.395Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/W-BeY5NDD1E",
+        "watchUrl": "https://www.youtube.com/watch?v=W-BeY5NDD1E"
+      }
     },
     "KlvPIDHaVZA": {
       "title": "I... For Icarus (1979)",
@@ -510,7 +640,17 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T00:20:41.476Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/KlvPIDHaVZA",
+        "watchUrl": "https://www.youtube.com/watch?v=KlvPIDHaVZA"
+      }
     },
     "Alkqaua0tio": {
       "title": "The Magnificent Butcher (1979)",
@@ -897,7 +1037,17 @@
         }
       },
       "firstCheckedAt": "2026-12-26T01:11:23.134Z",
-      "metadataRefreshes": 7
+      "metadataRefreshes": 7,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/4H8FOkQSfJs",
+        "watchUrl": "https://www.youtube.com/watch?v=4H8FOkQSfJs"
+      }
     },
     "gG9lN3DQjdU": {
       "title": "Sõda (1987)",
@@ -968,7 +1118,17 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:29.999Z",
-      "metadataRefreshes": 7
+      "metadataRefreshes": 7,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/XFFjWlYGT6Q",
+        "watchUrl": "https://www.youtube.com/watch?v=XFFjWlYGT6Q"
+      }
     },
     "PBZcuSrnHVc": {
       "title": "The Kids in the Hall: Episode #1.8 (1989) (S01E08)",
@@ -1019,7 +1179,17 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T01:11:31.932Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 5,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/n43lPF8laTU",
+        "watchUrl": "https://www.youtube.com/watch?v=n43lPF8laTU"
+      }
     },
     "rLK5SzSoPUQ": {
       "title": "Degrassi High: Little White Lies (1989) (S04E08)",
@@ -2365,6 +2535,16 @@
         "previousCheckedAt": "2026-12-29T08:23:43.372Z",
         "previousReason": "Watch-page video metadata unavailable",
         "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/TU0R-YyQMz0",
+        "watchUrl": "https://www.youtube.com/watch?v=TU0R-YyQMz0"
       }
     },
     "-F-JfWqMG6g": {
@@ -2382,7 +2562,17 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:15.572Z",
-      "metadataRefreshes": 7
+      "metadataRefreshes": 7,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/-F-JfWqMG6g",
+        "watchUrl": "https://www.youtube.com/watch?v=-F-JfWqMG6g"
+      }
     },
     "YnuX4RpvOSs": {
       "title": "Forensic Files: Time Will Tell (2000) (S05E15)",
@@ -3245,7 +3435,17 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:18.683Z",
-      "metadataRefreshes": 3
+      "metadataRefreshes": 3,
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-29T14:22:57.463Z",
+        "status": "unverified",
+        "availabilityTest": "not_run",
+        "embeddingTest": "not_run",
+        "visualTest": "unavailable",
+        "reason": "Source-audit workspace executor unavailable after temporary connection/address-lookup failure. Existing metadata and visual evidence are retained without a fresh pass.",
+        "embedUrl": "https://www.youtube.com/embed/DtFNE7jtTG4",
+        "watchUrl": "https://www.youtube.com/watch?v=DtFNE7jtTG4"
+      }
     },
     "71yemX-zvgc": {
       "title": "Road to Happiness (1941)",
@@ -8556,90 +8756,91 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-29T13:23:49.266Z",
+    "checkedAt": "2026-12-29T14:22:57.463Z",
     "uploads": [
-      "-F-JfWqMG6g",
       "TU0R-YyQMz0",
-      "KaogS-OIbro",
-      "X3QvOV5zjk0",
-      "FFbEMNvU_U0",
-      "Vm3Ue-JeFnM",
-      "P1XFw2ZvZhM",
-      "j61KjVNGEIs",
-      "Bknt00olZ0Q",
-      "a9THmo2xBkk",
-      "6-A4zT8wp8E",
-      "u5iG4PCQEk0",
-      "Z4xKgFUAwu8",
-      "nfbEzfudb9w",
-      "GWYHcmRNwPE",
-      "fW7cG0apZwU",
-      "zum_y4kJO0Q",
-      "6BJokXg8eLE",
-      "L9hwGZFPSmw",
-      "_lUiJsnGXh8"
+      "-F-JfWqMG6g",
+      "DtFNE7jtTG4",
+      "03-5cMp8SxQ",
+      "jsxype5qq5w",
+      "hpSPLagLU3M",
+      "8FxZap0eTJU",
+      "FOPBfi9W_vY",
+      "hUXaFj3HNOI",
+      "AyNwy5Fb2Og",
+      "nnl-peDwG9w",
+      "OpvHZxv91jU",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "n43lPF8laTU",
+      "GLWxJ8d1wu8",
+      "1sCI8nhlLlg",
+      "W-BeY5NDD1E",
+      "KnB1D34hALU",
+      "KlvPIDHaVZA"
     ],
     "newUploads": [],
-    "refreshedUploads": [
-      "-F-JfWqMG6g",
+    "refreshedUploads": [],
+    "deferredUploads": [
       "TU0R-YyQMz0",
-      "KaogS-OIbro",
-      "X3QvOV5zjk0",
-      "FFbEMNvU_U0",
-      "Vm3Ue-JeFnM",
-      "P1XFw2ZvZhM",
-      "j61KjVNGEIs",
-      "Bknt00olZ0Q",
-      "a9THmo2xBkk",
-      "6-A4zT8wp8E",
-      "u5iG4PCQEk0",
-      "Z4xKgFUAwu8",
-      "nfbEzfudb9w",
-      "GWYHcmRNwPE",
-      "fW7cG0apZwU",
-      "zum_y4kJO0Q",
-      "6BJokXg8eLE",
-      "L9hwGZFPSmw",
-      "_lUiJsnGXh8"
+      "-F-JfWqMG6g",
+      "DtFNE7jtTG4",
+      "03-5cMp8SxQ",
+      "jsxype5qq5w",
+      "hpSPLagLU3M",
+      "8FxZap0eTJU",
+      "FOPBfi9W_vY",
+      "hUXaFj3HNOI",
+      "AyNwy5Fb2Og",
+      "nnl-peDwG9w",
+      "OpvHZxv91jU",
+      "4H8FOkQSfJs",
+      "XFFjWlYGT6Q",
+      "n43lPF8laTU",
+      "GLWxJ8d1wu8",
+      "1sCI8nhlLlg",
+      "W-BeY5NDD1E",
+      "KnB1D34hALU",
+      "KlvPIDHaVZA"
     ],
-    "availabilityOnly": true,
+    "availabilityOnly": false,
     "availabilityResults": {
-      "allowedUploads": 20,
-      "unverifiedUploads": 0,
+      "allowedUploads": 0,
+      "unverifiedUploads": 20,
       "confirmedFailures": 0,
-      "reason": "20 exact uploads have positive embedding and matching non-DRM metadata; 0 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
+      "freshMetadataChecksCompleted": 0,
+      "reason": "All 20 selected checks were deferred because the source-audit executor is unavailable. Prior metadata check times and results are unchanged; no new availability or picture pass is claimed.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No changing visible frames were gathered. All 20 current-batch uploads have positive embedding and matching non-DRM metadata, which does not verify picture. Local Chromium binary and browser cache remain absent. Preserve all prior visual, source and bot-verification evidence. Xbox cannot be verified directly. No paid browser probe or restriction bypass.",
+    "visualLimitation": "No visible frames were obtained. Both source-audit execution and visual testing are unavailable. Preserve all prior visual histories and source evidence. Xbox cannot be verified directly. No paid browser probe or restriction bypass.",
     "environmentCheck": {
-      "checkedAt": "2026-12-29T13:23:49.266Z",
-      "command": "chromium --version",
-      "exitCode": 127,
-      "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
-      "chromiumBinaryPresent": false,
-      "playwrightBrowserCachePresent": false,
-      "visualTesting": "unavailable"
+      "checkedAt": "2026-12-29T14:22:57.463Z",
+      "status": "unavailable",
+      "attemptedCommand": "pwd",
+      "commandExecution": "not_started",
+      "reason": "Selected workspace environment is unavailable; its connection diagnostic reports a temporary address-lookup failure.",
+      "metadataHarness": "unavailable",
+      "visualTesting": "unavailable",
+      "lastKnownBrowserCheck": {
+        "checkedAt": "2026-12-29T13:23:49.266Z",
+        "command": "chromium --version",
+        "exitCode": 127,
+        "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
+        "chromiumBinaryPresent": false,
+        "playwrightBrowserCachePresent": false,
+        "visualTesting": "unavailable"
+      }
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-29T13:23:49.266Z",
+      "checkedAt": "2026-12-29T14:22:57.463Z",
       "storage": "available",
-      "reason": "D1-backed diagnostic endpoints and current cron sampling are available",
-      "liveClock": "HTTP 200; published clock preserved",
-      "sourceVerification": {
-        "status": "available"
-      },
-      "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
-      "freshAirings": "available; outage-spanning measurements remain incomplete",
-      "latestSample": 1798550580000,
-      "latestCron": {
-        "source": "cron",
-        "last_at": 1798550608894,
-        "scheduled_at": 1798550608000
-      },
+      "reason": "Fresh read-only Cloudflare D1 and Worker observability calls succeeded",
+      "liveClock": "Published clock matches the fresh D1 current-program sample; public live-schedule HTTP probe unavailable through the web tool.",
+      "directLiveEndpointVerification": "unavailable",
       "directXboxVerification": "unavailable",
       "administrativeObservation": {
-        "observedAt": "2026-12-29T13:21:07.028Z",
-        "from": "2026-12-29T12:15:00.000Z",
+        "observedAt": "2026-12-29T14:18:56.633Z",
+        "from": "2026-12-29T13:15:00.000Z",
         "d1": [
           {
             "results": [],
@@ -8648,13 +8849,13 @@
           {
             "results": [
               {
-                "samples": 66,
-                "first_minute": 29975775,
-                "last_minute": 29975840,
+                "samples": 64,
+                "first_minute": 29975835,
+                "last_minute": 29975898,
                 "largest_interval": 1
               }
             ],
-            "rowsRead": 265
+            "rowsRead": 257
           },
           {
             "results": [
@@ -8665,8 +8866,8 @@
               },
               {
                 "source": "cron",
-                "last_at": 1798550428887,
-                "scheduled_at": 1798550428000
+                "last_at": 1798553910650,
+                "scheduled_at": 1798553908000
               }
             ],
             "rowsRead": 2
@@ -8691,7 +8892,11 @@
             "rowsRead": 2
           }
         ],
-        "errors": [],
+        "workerEvents": 81,
+        "workerVersions": [
+          "edb32e25-043f-46fb-8169-b11963024e48"
+        ],
+        "workerErrors": [],
         "deployments": [
           {
             "id": "4662ef02-3560-4cd6-897b-87a361a909bc",
@@ -8720,50 +8925,57 @@
             }
           ],
           "compatibility_date": "2026-12-19"
-        },
-        "workerEvents": 93,
-        "workerErrorObservation": {
-          "from": "2026-12-29T12:15:00.000Z",
-          "observedAt": "2026-12-29T13:21:36.133Z",
-          "totalReturned": 95,
-          "workerVersions": [
-            "edb32e25-043f-46fb-8169-b11963024e48"
-          ],
-          "workerErrors": []
-        },
-        "workerErrors": [],
-        "versions": [
-          "edb32e25-043f-46fb-8169-b11963024e48"
-        ]
+        }
       },
-      "playbackReports": {
-        "since": "2026-12-29T12:15:00Z",
-        "newReports": [],
-        "priorTatortStartupTimeoutPreserved": true,
-        "confirmedSourceFailure": false,
-        "directXboxVerification": "unavailable"
+      "historyProvenance": "Exact queries and completeness formula from current cloudflare-worker.js history(env), run read-only through D1 API; public /history HTTP fetch unavailable in this environment.",
+      "historyObservedAt": "2026-12-29T14:21:16.207Z",
+      "latestSample": 1798554000000,
+      "latestCron": {
+        "source": "cron",
+        "last_at": 1798554029597,
+        "scheduled_at": 1798554028000
       },
       "httpFallback": {
-        "lastAt": "2026-12-29T11:37:54.756Z",
-        "ageMs": 6354734,
-        "latestWorkflowId": 52512356631,
-        "latestWorkflowConclusion": "success",
-        "workflowEnabled": true,
-        "scheduledCadence": "*/5 * * * *",
-        "freshIndependentCron": true,
-        "delayedScheduledWorkflowDoesNotEstablishCronFailure": true
+        "source": "http",
+        "last_at": 1798544274756,
+        "scheduled_at": 1798544220000
+      },
+      "workerErrors": [],
+      "newPlaybackReports": [],
+      "sourceFailures": [
+        {
+          "video_id": "v4_qeFMWnQ8",
+          "code": 150,
+          "reported_at": 1797812282805,
+          "checked_at": 1797812282847,
+          "confirmed_at": 1797812282962
+        },
+        {
+          "video_id": "zpbOEeHM3sQ",
+          "code": 150,
+          "reported_at": 1797866129039,
+          "checked_at": 1797866129072,
+          "confirmed_at": 1797866129172
+        }
+      ],
+      "currentMinute": {
+        "minute": 29975900,
+        "video_id": "TU0R-YyQMz0",
+        "start_ms": 1798550164708,
+        "end_ms": 1798557504708
       }
     },
     "scheduledRun": {
-      "scheduledAt": "2026-12-29T13:15:00Z",
-      "startedAt": "2026-12-29T13:19:14.399042Z",
+      "scheduledAt": "2026-12-29T14:15:00Z",
+      "startedAt": "2026-12-29T14:17:23.586142Z",
       "timeZone": "America/Los_Angeles",
       "localDate": "2026-12-29",
-      "localTime": "05:15"
+      "localTime": "06:15"
     },
     "releaseFollowup": {
-      "checkedAt": "2026-12-29T13:23:49.266Z",
+      "checkedAt": "2026-12-29T14:22:57.463Z",
       "completeMeasuredHistoryAndLedgerReviewed": true,
+      "historyProvenance": "Current Worker /history queries and completeness formula applied directly to D1",
       "postAirChecks": 0,
       "intakeChecks": 0,
       "missingCatalogUploads": 0,
@@ -8803,7 +9015,7 @@
         "allScheduleVersionsReconciled": true,
         "missingCatalogUploads": [],
         "evidenceInDailyCommit": true,
-        "completionVerifiedAt": "2026-12-29T13:23:49.266Z",
+        "completionVerifiedAt": "2026-12-29T14:22:57.463Z",
         "completedRun": {
           "scheduledAt": "2026-12-29T12:15:00Z",
           "startedAt": "2026-12-29T12:16:21.982981Z",
@@ -8814,59 +9026,56 @@
       }
     },
     "maintenance": {
+      "checkedAt": "2026-12-29T14:22:57.463Z",
       "programmingChanged": false,
       "scheduleFileUnchanged": true,
-      "positiveCheckTimestampRefreshes": [],
       "retirements": [],
-      "addedMeasuredAirings": [
-        {
-          "videoId": "NRSx64KGCPY",
-          "startAt": "2026-12-29T12:55:06.708Z",
-          "endAt": "2026-12-29T13:16:04.708Z",
-          "complete": true,
-          "watched": false
-        },
-        {
-          "videoId": "HBaDbWfVmAI",
-          "startAt": "2026-12-29T12:31:38.708Z",
-          "endAt": "2026-12-29T12:55:06.708Z",
-          "complete": true,
-          "watched": false
-        },
-        {
-          "videoId": "F1a5nGy6XM4",
-          "startAt": "2026-12-29T12:06:05.708Z",
-          "endAt": "2026-12-29T12:31:38.708Z",
-          "complete": true,
-          "watched": false
-        }
-      ],
+      "addedMeasuredAirings": [],
       "airingLedgerRows": 162,
-      "plannerFixCommit": "54233727884499f62f4d86d7a0df33db0444e45b",
+      "method": "Current repository postAirChecks, planMaintenance and planAnniversaries logic evaluated in tool JavaScript runtime; Node workspace is unavailable.",
+      "plannerChanged": false,
       "allSevenPublishedSlotsPreserved": true,
+      "validation": {
+        "active": 333,
+        "catalogWorks": 376,
+        "datedWorks": 283,
+        "missingCatalogUploads": [],
+        "prioritySlots": 7,
+        "completeMeasuredPrioritySlots": 7,
+        "next27hSlots": 35,
+        "midnightCrossings": [
+          {
+            "title": "Będzie lepiej (1936)",
+            "startAt": "2026-12-30T06:36:00.708Z",
+            "endAt": "2026-12-30T08:14:20.708Z"
+          }
+        ],
+        "nextDateMatches": 0,
+        "scheduledLocalDate": "2026-12-29",
+        "catalogLogicEvaluatedIn": "tool JavaScript runtime; Node workspace unavailable",
+        "scheduleChanged": false
+      },
       "latestAutomaticWorkflow": {
         "id": 52495773343,
         "conclusion": "success",
-        "workflowEnabled": true,
-        "rotationChecks": "success"
-      },
-      "supportedMaintenanceCompletedAt": "2026-12-29T13:23:49.266Z"
+        "freshRunTriggered": false
+      }
     },
     "auditBlocker": {
-      "incidentId": "youtube-watch-bot-gate-2026-12-29",
-      "status": "recovered_for_this_batch",
-      "positiveMetadataUploads": 20,
-      "inconclusiveMetadataUploads": 0,
-      "earlierUnverifiedActiveUploads": 38,
-      "visualTesting": "unavailable"
+      "incidentId": "source-audit-executor-unavailable-2026-12-29",
+      "status": "unavailable",
+      "deferredUploads": 20,
+      "priorMetadataEvidencePreserved": true,
+      "priorMetadataAllowedActiveUploads": 295,
+      "freshAvailabilityChecks": 0,
+      "visualTesting": "unavailable",
+      "retryOnNextAvailableRun": true
     },
     "anniversaryValidation": {
-      "checkedAt": "2026-12-29T13:23:49.266Z",
+      "checkedAt": "2026-12-29T14:22:57.463Z",
       "todaySourcedCatalogMatches": 7,
       "publishedPrioritySlots": 7,
       "completeMeasuredPrioritySlots": 7,
-      "firstAt": "2026-12-29T08:27:58.708Z",
-      "lastEndsAt": "2026-12-29T12:31:38.708Z",
       "regularResume": {
         "title": "Fighting Spirit: Becoming a Bully's Buddy (2000) (S01E12)",
         "videoId": "HBaDbWfVmAI",
@@ -8973,6 +9182,42 @@
           "botVerification": true
         }
       ]
+    },
+    {
+      "id": "source-audit-executor-unavailable-2026-12-29",
+      "firstObservedAt": "2026-12-29T14:22:57.463Z",
+      "category": "audit-execution",
+      "reason": "Source-audit executor unavailable; environment reports a temporary connection/address-lookup failure.",
+      "transient": true,
+      "lastObservedAt": "2026-12-29T14:22:57.463Z",
+      "status": "unavailable",
+      "deferredUploads": 20,
+      "affectedUploadIds": [
+        "TU0R-YyQMz0",
+        "-F-JfWqMG6g",
+        "DtFNE7jtTG4",
+        "03-5cMp8SxQ",
+        "jsxype5qq5w",
+        "hpSPLagLU3M",
+        "8FxZap0eTJU",
+        "FOPBfi9W_vY",
+        "hUXaFj3HNOI",
+        "AyNwy5Fb2Og",
+        "nnl-peDwG9w",
+        "OpvHZxv91jU",
+        "4H8FOkQSfJs",
+        "XFFjWlYGT6Q",
+        "n43lPF8laTU",
+        "GLWxJ8d1wu8",
+        "1sCI8nhlLlg",
+        "W-BeY5NDD1E",
+        "KnB1D34hALU",
+        "KlvPIDHaVZA"
+      ],
+      "priorEvidencePreserved": true,
+      "confirmedSourceFailures": 0,
+      "programmingChanged": false,
+      "monitoringContinues": true
     }
   ],
   "environmentCheckHistory": [

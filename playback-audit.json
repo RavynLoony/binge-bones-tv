@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T00:21:24.927Z",
+  "updatedAt": "2026-12-30T01:22:50.163Z",
   "activeUploadsAtCheck": 339,
   "batchSize": 20,
   "policy": "An availability result is metadata evidence only. Only observed changing video frames at multiple offsets qualify as verified_picture. An inconclusive visual check never authorizes retirement.",
@@ -21,7 +21,7 @@
   "coverage": {
     "attemptedUploads": 345,
     "activeUploadsAttempted": 339,
-    "metadataAllowed": 319,
+    "metadataAllowed": 330,
     "verifiedPicture": 0,
     "confirmedFailures": 4,
     "unverified": 341,
@@ -3621,11 +3621,11 @@
     },
     "HRryU3Tt30g": {
       "title": "Judging Amy: Waterworld (2000) (S02E08)",
-      "checkedAt": "2026-12-29T19:15:29.089Z",
+      "checkedAt": "2026-12-30T01:20:33.517Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/HRryU3Tt30g",
         "watchUrl": "https://www.youtube.com/watch?v=HRryU3Tt30g"
       },
@@ -3634,7 +3634,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T03:13:18.679Z",
-      "metadataRefreshes": 8,
+      "metadataRefreshes": 9,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-29T18:22:22.247Z",
@@ -3644,20 +3644,30 @@
             "embedUrl": "https://www.youtube.com/embed/HRryU3Tt30g",
             "watchUrl": "https://www.youtube.com/watch?v=HRryU3Tt30g"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:29.089Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/HRryU3Tt30g",
+            "watchUrl": "https://www.youtube.com/watch?v=HRryU3Tt30g"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-29T18:22:22.247Z",
+        "checkedAt": "2026-12-30T01:20:33.517Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/HRryU3Tt30g",
         "watchUrl": "https://www.youtube.com/watch?v=HRryU3Tt30g"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:29.089Z",
+        "checkedAt": "2026-12-30T01:20:33.517Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
       },
       "availabilityDiagnostics": [
         {
@@ -3669,6 +3679,21 @@
           "classification": "unverified",
           "botVerification": true,
           "restrictionsBypassed": false
+        }
+      ],
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:33.517Z",
+        "previousCheckedAt": "2026-12-29T19:15:29.089Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-29T18:22:22.247Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/HRryU3Tt30g",
+          "watchUrl": "https://www.youtube.com/watch?v=HRryU3Tt30g"
         }
       ]
     },
@@ -4350,7 +4375,7 @@
     },
     "9jnCjlioSkU": {
       "title": "Lorna Doone (1934)",
-      "checkedAt": "2026-12-29T22:15:08.887Z",
+      "checkedAt": "2026-12-30T01:20:22.953Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4363,7 +4388,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:12.676Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-29T01:14:53.447Z",
@@ -4385,7 +4410,7 @@
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-29T22:15:08.887Z",
+        "checkedAt": "2026-12-30T01:20:22.953Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/9jnCjlioSkU",
@@ -4398,7 +4423,7 @@
         "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T22:15:08.887Z",
+        "checkedAt": "2026-12-30T01:20:22.953Z",
         "status": "unverified",
         "availabilityStatus": "allowed",
         "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
@@ -4413,12 +4438,19 @@
             "embedUrl": "https://www.youtube.com/embed/9jnCjlioSkU",
             "watchUrl": "https://www.youtube.com/watch?v=9jnCjlioSkU"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T22:15:08.887Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/9jnCjlioSkU",
+          "watchUrl": "https://www.youtube.com/watch?v=9jnCjlioSkU"
         }
       ]
     },
     "7Q4RlvCoORc": {
       "title": "The Littlest Rebel (1935)",
-      "checkedAt": "2026-12-30T00:20:13.038Z",
+      "checkedAt": "2026-12-30T01:20:22.962Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4431,7 +4463,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:12.789Z",
-      "metadataRefreshes": 7,
+      "metadataRefreshes": 8,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-29T03:15:45.895Z",
@@ -4453,7 +4485,7 @@
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-30T00:20:13.038Z",
+        "checkedAt": "2026-12-30T01:20:22.962Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/7Q4RlvCoORc",
@@ -4474,10 +4506,17 @@
             "embedUrl": "https://www.youtube.com/embed/7Q4RlvCoORc",
             "watchUrl": "https://www.youtube.com/watch?v=7Q4RlvCoORc"
           }
+        },
+        {
+          "checkedAt": "2026-12-30T00:20:13.038Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/7Q4RlvCoORc",
+          "watchUrl": "https://www.youtube.com/watch?v=7Q4RlvCoORc"
         }
       ],
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-30T00:20:13.038Z",
+        "checkedAt": "2026-12-30T01:20:22.962Z",
         "status": "unverified",
         "availabilityStatus": "allowed",
         "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
@@ -4486,7 +4525,7 @@
     },
     "ek-FlKPusQQ": {
       "title": "The Widow from Monte Carlo (1935)",
-      "checkedAt": "2026-12-29T18:22:27.989Z",
+      "checkedAt": "2026-12-30T01:20:27.727Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4499,11 +4538,25 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:13.669Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-30T01:20:27.727Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/ek-FlKPusQQ",
+        "watchUrl": "https://www.youtube.com/watch?v=ek-FlKPusQQ"
+      },
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-30T01:20:27.727Z",
+        "status": "unverified",
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      }
     },
     "NN6oKj5xI4c": {
       "title": "Silly Symphony: More Kittens (1936)",
-      "checkedAt": "2026-12-29T18:22:28.279Z",
+      "checkedAt": "2026-12-30T01:20:27.792Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4516,11 +4569,25 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:13.866Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-30T01:20:27.792Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/NN6oKj5xI4c",
+        "watchUrl": "https://www.youtube.com/watch?v=NN6oKj5xI4c"
+      },
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-30T01:20:27.792Z",
+        "status": "unverified",
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      }
     },
     "v1TktwG7L54": {
       "title": "Give Me Liberty (1936)",
-      "checkedAt": "2026-12-29T18:22:28.842Z",
+      "checkedAt": "2026-12-30T01:20:28.674Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4533,11 +4600,25 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:14.656Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-30T01:20:28.674Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/v1TktwG7L54",
+        "watchUrl": "https://www.youtube.com/watch?v=v1TktwG7L54"
+      },
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-30T01:20:28.674Z",
+        "status": "unverified",
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      }
     },
     "HCt8Rij1X94": {
       "title": "College Holiday (1936)",
-      "checkedAt": "2026-12-29T18:22:29.270Z",
+      "checkedAt": "2026-12-30T01:20:28.709Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4550,7 +4631,21 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:14.834Z",
-      "metadataRefreshes": 6
+      "metadataRefreshes": 7,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-30T01:20:28.709Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/HCt8Rij1X94",
+        "watchUrl": "https://www.youtube.com/watch?v=HCt8Rij1X94"
+      },
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-30T01:20:28.709Z",
+        "status": "unverified",
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      }
     },
     "X3QvOV5zjk0": {
       "title": "Jimmie Lunceford and His Dance Orchestra (1936)",
@@ -4859,7 +4954,7 @@
     },
     "k-hUckYd7bE": {
       "title": "Miracle on Main Street (1939)",
-      "checkedAt": "2026-12-29T18:22:27.136Z",
+      "checkedAt": "2026-12-30T01:20:26.840Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -4872,7 +4967,21 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:17.717Z",
-      "metadataRefreshes": 5
+      "metadataRefreshes": 6,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-30T01:20:26.840Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/k-hUckYd7bE",
+        "watchUrl": "https://www.youtube.com/watch?v=k-hUckYd7bE"
+      },
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-30T01:20:26.840Z",
+        "status": "unverified",
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      }
     },
     "KaogS-OIbro": {
       "title": "Sieben Jahre Pech (1940)",
@@ -5043,7 +5152,7 @@
     },
     "PQYjpKaryAA": {
       "title": "Der Engel mit dem Saitenspiel (1944)",
-      "checkedAt": "2026-12-29T18:22:27.123Z",
+      "checkedAt": "2026-12-30T01:20:26.826Z",
       "status": "unverified",
       "availability": {
         "status": "allowed",
@@ -5056,15 +5165,29 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T04:13:20.525Z",
-      "metadataRefreshes": 4
+      "metadataRefreshes": 5,
+      "lastPositiveAvailability": {
+        "checkedAt": "2026-12-30T01:20:26.826Z",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+        "embedUrl": "https://www.youtube.com/embed/PQYjpKaryAA",
+        "watchUrl": "https://www.youtube.com/watch?v=PQYjpKaryAA"
+      },
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-30T01:20:26.826Z",
+        "status": "unverified",
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      }
     },
     "aiOBmyeWhn4": {
       "title": "The Stork Club (1945)",
-      "checkedAt": "2026-12-29T19:15:37.312Z",
+      "checkedAt": "2026-12-30T01:20:29.687Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/aiOBmyeWhn4",
         "watchUrl": "https://www.youtube.com/watch?v=aiOBmyeWhn4"
       },
@@ -5073,7 +5196,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:42.744Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T18:20:39.566Z",
@@ -5083,29 +5206,54 @@
             "embedUrl": "https://www.youtube.com/embed/aiOBmyeWhn4",
             "watchUrl": "https://www.youtube.com/watch?v=aiOBmyeWhn4"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:37.312Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/aiOBmyeWhn4",
+            "watchUrl": "https://www.youtube.com/watch?v=aiOBmyeWhn4"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T18:20:39.566Z",
+        "checkedAt": "2026-12-30T01:20:29.687Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/aiOBmyeWhn4",
         "watchUrl": "https://www.youtube.com/watch?v=aiOBmyeWhn4"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:37.312Z",
+        "checkedAt": "2026-12-30T01:20:29.687Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:29.687Z",
+        "previousCheckedAt": "2026-12-29T19:15:37.312Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T18:20:39.566Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/aiOBmyeWhn4",
+          "watchUrl": "https://www.youtube.com/watch?v=aiOBmyeWhn4"
+        }
+      ]
     },
     "-7oD6GmYibI": {
       "title": "Sorelle Materassi (1944)",
-      "checkedAt": "2026-12-29T19:15:33.368Z",
+      "checkedAt": "2026-12-30T01:20:29.677Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/-7oD6GmYibI",
         "watchUrl": "https://www.youtube.com/watch?v=-7oD6GmYibI"
       },
@@ -5114,7 +5262,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:42.731Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T18:20:39.459Z",
@@ -5124,29 +5272,54 @@
             "embedUrl": "https://www.youtube.com/embed/-7oD6GmYibI",
             "watchUrl": "https://www.youtube.com/watch?v=-7oD6GmYibI"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:33.368Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/-7oD6GmYibI",
+            "watchUrl": "https://www.youtube.com/watch?v=-7oD6GmYibI"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T18:20:39.459Z",
+        "checkedAt": "2026-12-30T01:20:29.677Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/-7oD6GmYibI",
         "watchUrl": "https://www.youtube.com/watch?v=-7oD6GmYibI"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:33.368Z",
+        "checkedAt": "2026-12-30T01:20:29.677Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:29.677Z",
+        "previousCheckedAt": "2026-12-29T19:15:33.368Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T18:20:39.459Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/-7oD6GmYibI",
+          "watchUrl": "https://www.youtube.com/watch?v=-7oD6GmYibI"
+        }
+      ]
     },
     "doNxRIZj2rs": {
       "title": "The Drew Carey Show: Drew and the King (2001) (S07E13)",
-      "checkedAt": "2026-12-29T19:15:37.944Z",
+      "checkedAt": "2026-12-30T01:20:30.627Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/doNxRIZj2rs",
         "watchUrl": "https://www.youtube.com/watch?v=doNxRIZj2rs"
       },
@@ -5155,7 +5328,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:46.980Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T18:20:40.506Z",
@@ -5165,29 +5338,54 @@
             "embedUrl": "https://www.youtube.com/embed/doNxRIZj2rs",
             "watchUrl": "https://www.youtube.com/watch?v=doNxRIZj2rs"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:37.944Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/doNxRIZj2rs",
+            "watchUrl": "https://www.youtube.com/watch?v=doNxRIZj2rs"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T18:20:40.506Z",
+        "checkedAt": "2026-12-30T01:20:30.627Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/doNxRIZj2rs",
         "watchUrl": "https://www.youtube.com/watch?v=doNxRIZj2rs"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:37.944Z",
+        "checkedAt": "2026-12-30T01:20:30.627Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:30.627Z",
+        "previousCheckedAt": "2026-12-29T19:15:37.944Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T18:20:40.506Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/doNxRIZj2rs",
+          "watchUrl": "https://www.youtube.com/watch?v=doNxRIZj2rs"
+        }
+      ]
     },
     "CKi1y03_apQ": {
       "title": "The Bernie Mac Show: A Christmas Story (2001) (S01E07)",
-      "checkedAt": "2026-12-29T19:15:37.607Z",
+      "checkedAt": "2026-12-30T01:20:30.601Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/CKi1y03_apQ",
         "watchUrl": "https://www.youtube.com/watch?v=CKi1y03_apQ"
       },
@@ -5196,7 +5394,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:46.973Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T18:20:40.466Z",
@@ -5206,29 +5404,54 @@
             "embedUrl": "https://www.youtube.com/embed/CKi1y03_apQ",
             "watchUrl": "https://www.youtube.com/watch?v=CKi1y03_apQ"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:37.607Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/CKi1y03_apQ",
+            "watchUrl": "https://www.youtube.com/watch?v=CKi1y03_apQ"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T18:20:40.466Z",
+        "checkedAt": "2026-12-30T01:20:30.601Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/CKi1y03_apQ",
         "watchUrl": "https://www.youtube.com/watch?v=CKi1y03_apQ"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:37.607Z",
+        "checkedAt": "2026-12-30T01:20:30.601Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:30.601Z",
+        "previousCheckedAt": "2026-12-29T19:15:37.607Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T18:20:40.466Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/CKi1y03_apQ",
+          "watchUrl": "https://www.youtube.com/watch?v=CKi1y03_apQ"
+        }
+      ]
     },
     "rxb5ibh6Hi0": {
       "title": "Swiss Cheese Family Robinson (1947)",
-      "checkedAt": "2026-12-29T19:15:38.963Z",
+      "checkedAt": "2026-12-30T01:20:31.453Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/rxb5ibh6Hi0",
         "watchUrl": "https://www.youtube.com/watch?v=rxb5ibh6Hi0"
       },
@@ -5237,7 +5460,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:47.951Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T19:17:20.712Z",
@@ -5247,29 +5470,54 @@
             "embedUrl": "https://www.youtube.com/embed/rxb5ibh6Hi0",
             "watchUrl": "https://www.youtube.com/watch?v=rxb5ibh6Hi0"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:38.963Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/rxb5ibh6Hi0",
+            "watchUrl": "https://www.youtube.com/watch?v=rxb5ibh6Hi0"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T19:17:20.712Z",
+        "checkedAt": "2026-12-30T01:20:31.453Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/rxb5ibh6Hi0",
         "watchUrl": "https://www.youtube.com/watch?v=rxb5ibh6Hi0"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:38.963Z",
+        "checkedAt": "2026-12-30T01:20:31.453Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:31.453Z",
+        "previousCheckedAt": "2026-12-29T19:15:38.963Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T19:17:20.712Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/rxb5ibh6Hi0",
+          "watchUrl": "https://www.youtube.com/watch?v=rxb5ibh6Hi0"
+        }
+      ]
     },
     "rr5_aRm0wPw": {
       "title": "El santuario no se rinde (1949)",
-      "checkedAt": "2026-12-29T19:15:39.142Z",
+      "checkedAt": "2026-12-30T01:20:31.482Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/rr5_aRm0wPw",
         "watchUrl": "https://www.youtube.com/watch?v=rr5_aRm0wPw"
       },
@@ -5278,7 +5526,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:47.976Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T19:17:20.766Z",
@@ -5288,29 +5536,54 @@
             "embedUrl": "https://www.youtube.com/embed/rr5_aRm0wPw",
             "watchUrl": "https://www.youtube.com/watch?v=rr5_aRm0wPw"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:39.142Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/rr5_aRm0wPw",
+            "watchUrl": "https://www.youtube.com/watch?v=rr5_aRm0wPw"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T19:17:20.766Z",
+        "checkedAt": "2026-12-30T01:20:31.482Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/rr5_aRm0wPw",
         "watchUrl": "https://www.youtube.com/watch?v=rr5_aRm0wPw"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:39.142Z",
+        "checkedAt": "2026-12-30T01:20:31.482Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:31.482Z",
+        "previousCheckedAt": "2026-12-29T19:15:39.142Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T19:17:20.766Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/rr5_aRm0wPw",
+          "watchUrl": "https://www.youtube.com/watch?v=rr5_aRm0wPw"
+        }
+      ]
     },
     "xt53VWnZ-2U": {
       "title": "Titus: Houseboat (2001) (S03E06)",
-      "checkedAt": "2026-12-29T19:15:39.638Z",
+      "checkedAt": "2026-12-30T01:20:32.347Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/xt53VWnZ-2U",
         "watchUrl": "https://www.youtube.com/watch?v=xt53VWnZ-2U"
       },
@@ -5319,7 +5592,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:48.917Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T19:17:21.623Z",
@@ -5329,29 +5602,54 @@
             "embedUrl": "https://www.youtube.com/embed/xt53VWnZ-2U",
             "watchUrl": "https://www.youtube.com/watch?v=xt53VWnZ-2U"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:39.638Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/xt53VWnZ-2U",
+            "watchUrl": "https://www.youtube.com/watch?v=xt53VWnZ-2U"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T19:17:21.623Z",
+        "checkedAt": "2026-12-30T01:20:32.347Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/xt53VWnZ-2U",
         "watchUrl": "https://www.youtube.com/watch?v=xt53VWnZ-2U"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:39.638Z",
+        "checkedAt": "2026-12-30T01:20:32.347Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:32.347Z",
+        "previousCheckedAt": "2026-12-29T19:15:39.638Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T19:17:21.623Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/xt53VWnZ-2U",
+          "watchUrl": "https://www.youtube.com/watch?v=xt53VWnZ-2U"
+        }
+      ]
     },
     "YoEv8luV1JI": {
       "title": "Pokémon: In the Knicker of Time! (2002) (S06E05)",
-      "checkedAt": "2026-12-29T19:15:39.900Z",
+      "checkedAt": "2026-12-30T01:20:32.499Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/YoEv8luV1JI",
         "watchUrl": "https://www.youtube.com/watch?v=YoEv8luV1JI"
       },
@@ -5360,7 +5658,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T05:18:49.045Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "availabilityHistory": [
         {
           "checkedAt": "2026-12-28T19:17:21.690Z",
@@ -5370,21 +5668,46 @@
             "embedUrl": "https://www.youtube.com/embed/YoEv8luV1JI",
             "watchUrl": "https://www.youtube.com/watch?v=YoEv8luV1JI"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:39.900Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/YoEv8luV1JI",
+            "watchUrl": "https://www.youtube.com/watch?v=YoEv8luV1JI"
+          }
         }
       ],
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T19:17:21.690Z",
+        "checkedAt": "2026-12-30T01:20:32.499Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/YoEv8luV1JI",
         "watchUrl": "https://www.youtube.com/watch?v=YoEv8luV1JI"
       },
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:39.900Z",
+        "checkedAt": "2026-12-30T01:20:32.499Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
-      }
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
+      },
+      "availabilityRecovery": {
+        "checkedAt": "2026-12-30T01:20:32.499Z",
+        "previousCheckedAt": "2026-12-29T19:15:39.900Z",
+        "previousReason": "Watch-page video metadata unavailable",
+        "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
+      },
+      "positiveAvailabilityHistory": [
+        {
+          "checkedAt": "2026-12-28T19:17:21.690Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/YoEv8luV1JI",
+          "watchUrl": "https://www.youtube.com/watch?v=YoEv8luV1JI"
+        }
+      ]
     },
     "wHIbGyIOg8I": {
       "title": "Andai Ia Tahu (2002)",
@@ -8922,7 +9245,7 @@
     },
     "4EWEfQegP5w": {
       "title": "The Girl Can't Help It (1956)",
-      "checkedAt": "2026-12-29T18:22:32.951Z",
+      "checkedAt": "2026-12-30T01:20:33.247Z",
       "status": "unverified",
       "availability": {
         "status": "unverified",
@@ -8935,7 +9258,7 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T10:17:44.239Z",
-      "metadataRefreshes": 8,
+      "metadataRefreshes": 9,
       "lastPositiveAvailability": {
         "checkedAt": "2026-12-27T06:12:15.806Z",
         "status": "allowed",
@@ -8953,7 +9276,14 @@
           "classification": "unverified",
           "interpretation": "Generic unavailable preview does not establish a private, removed, owner-disabled or globally failed source. Preserve prior positive evidence and programming."
         }
-      ]
+      ],
+      "lastAuditAttempt": {
+        "checkedAt": "2026-12-30T01:20:33.247Z",
+        "status": "unverified",
+        "availabilityStatus": "unverified",
+        "reason": "YouTube did not confirm embedded playback",
+        "priorEvidencePreserved": true
+      }
     },
     "By6ImJQjo3Q": {
       "title": "The Adventures of Ozzie and Harriet: The Busy Christmas (S05E12) (1956)",
@@ -10272,11 +10602,11 @@
     },
     "YudGVcyDUrk": {
       "title": "The War Devils (1969)",
-      "checkedAt": "2026-12-29T19:15:33.469Z",
+      "checkedAt": "2026-12-30T01:20:33.532Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/YudGVcyDUrk",
         "watchUrl": "https://www.youtube.com/watch?v=YudGVcyDUrk"
       },
@@ -10285,9 +10615,9 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:21:59.083Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T16:23:24.426Z",
+        "checkedAt": "2026-12-30T01:20:33.532Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/YudGVcyDUrk",
@@ -10311,11 +10641,20 @@
             "embedUrl": "https://www.youtube.com/embed/YudGVcyDUrk",
             "watchUrl": "https://www.youtube.com/watch?v=YudGVcyDUrk"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:33.469Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/YudGVcyDUrk",
+            "watchUrl": "https://www.youtube.com/watch?v=YudGVcyDUrk"
+          }
         }
       ],
       "availabilityRecovery": {
-        "checkedAt": "2026-12-28T16:23:24.426Z",
-        "previousCheckedAt": "2026-12-28T10:21:43.820Z",
+        "checkedAt": "2026-12-30T01:20:33.532Z",
+        "previousCheckedAt": "2026-12-29T19:15:33.469Z",
         "previousReason": "Watch-page video metadata unavailable",
         "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       },
@@ -10326,22 +10665,30 @@
           "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
           "embedUrl": "https://www.youtube.com/embed/YudGVcyDUrk",
           "watchUrl": "https://www.youtube.com/watch?v=YudGVcyDUrk"
+        },
+        {
+          "checkedAt": "2026-12-28T16:23:24.426Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/YudGVcyDUrk",
+          "watchUrl": "https://www.youtube.com/watch?v=YudGVcyDUrk"
         }
       ],
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:33.469Z",
+        "checkedAt": "2026-12-30T01:20:33.532Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
       }
     },
     "R4Wdv1imaT4": {
       "title": "Belyy vzryv (1969)",
-      "checkedAt": "2026-12-29T19:15:34.048Z",
+      "checkedAt": "2026-12-30T01:20:34.576Z",
       "status": "unverified",
       "availability": {
-        "status": "unverified",
-        "reason": "Watch-page video metadata unavailable",
+        "status": "allowed",
+        "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/R4Wdv1imaT4",
         "watchUrl": "https://www.youtube.com/watch?v=R4Wdv1imaT4"
       },
@@ -10350,9 +10697,9 @@
         "reason": "No actual frame test performed. The previously observed local browser executable and cloud preview limitations remain unresolved."
       },
       "firstCheckedAt": "2026-12-26T14:21:59.163Z",
-      "metadataRefreshes": 4,
+      "metadataRefreshes": 5,
       "lastPositiveAvailability": {
-        "checkedAt": "2026-12-28T16:23:24.478Z",
+        "checkedAt": "2026-12-30T01:20:34.576Z",
         "status": "allowed",
         "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
         "embedUrl": "https://www.youtube.com/embed/R4Wdv1imaT4",
@@ -10376,11 +10723,20 @@
             "embedUrl": "https://www.youtube.com/embed/R4Wdv1imaT4",
             "watchUrl": "https://www.youtube.com/watch?v=R4Wdv1imaT4"
           }
+        },
+        {
+          "checkedAt": "2026-12-29T19:15:34.048Z",
+          "availability": {
+            "status": "unverified",
+            "reason": "Watch-page video metadata unavailable",
+            "embedUrl": "https://www.youtube.com/embed/R4Wdv1imaT4",
+            "watchUrl": "https://www.youtube.com/watch?v=R4Wdv1imaT4"
+          }
         }
       ],
       "availabilityRecovery": {
-        "checkedAt": "2026-12-28T16:23:24.478Z",
-        "previousCheckedAt": "2026-12-28T10:21:44.245Z",
+        "checkedAt": "2026-12-30T01:20:34.576Z",
+        "previousCheckedAt": "2026-12-29T19:15:34.048Z",
         "previousReason": "Watch-page video metadata unavailable",
         "reason": "Fresh embedding and matching watch-page metadata confirm non-DRM video renditions. This is metadata evidence, not a picture pass."
       },
@@ -10391,13 +10747,21 @@
           "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
           "embedUrl": "https://www.youtube.com/embed/R4Wdv1imaT4",
           "watchUrl": "https://www.youtube.com/watch?v=R4Wdv1imaT4"
+        },
+        {
+          "checkedAt": "2026-12-28T16:23:24.478Z",
+          "status": "allowed",
+          "reason": "YouTube permits embedded playback and metadata shows non-DRM video renditions",
+          "embedUrl": "https://www.youtube.com/embed/R4Wdv1imaT4",
+          "watchUrl": "https://www.youtube.com/watch?v=R4Wdv1imaT4"
         }
       ],
       "lastAuditAttempt": {
-        "checkedAt": "2026-12-29T19:15:34.048Z",
+        "checkedAt": "2026-12-30T01:20:34.576Z",
         "status": "unverified",
-        "reason": "Embedding preview permits playback, but matching non-DRM watch metadata was unavailable. No current picture or availability pass.",
-        "priorPositiveEvidencePreserved": true
+        "availabilityStatus": "allowed",
+        "reason": "Positive embedding and matching non-DRM metadata; no new changing visible picture frames verified.",
+        "priorEvidencePreserved": true
       }
     },
     "pO5lNzRarAg": {
@@ -11939,63 +12303,63 @@
     }
   },
   "lastBatch": {
-    "checkedAt": "2026-12-30T00:21:24.927Z",
+    "checkedAt": "2026-12-30T01:22:50.163Z",
     "uploads": [
-      "P1XFw2ZvZhM",
-      "K1KkiV8yoxg",
-      "FXJDxeEpr9o",
-      "EMuLOxhJV2c",
+      "9jnCjlioSkU",
       "7Q4RlvCoORc",
-      "hpVV2X2fI8k",
-      "lf1WQLy5J0A",
-      "-FCOjeHru6s",
-      "OwGDVMptn8k",
-      "cP6VqB4klpQ",
-      "GNolxn9CjBQ",
-      "V9YI4oNxcQE",
-      "ioTEgEcBPXU",
-      "_bTRq-hEj0E",
-      "mwzH7eSOwAc",
-      "NFEtS2XaVaE",
-      "Ys1CgqrhT7k",
-      "_iWp3TUDZA0",
-      "rtJVRleZHJk",
-      "LYKwaoQNQxU"
+      "k-hUckYd7bE",
+      "PQYjpKaryAA",
+      "ek-FlKPusQQ",
+      "NN6oKj5xI4c",
+      "HCt8Rij1X94",
+      "v1TktwG7L54",
+      "-7oD6GmYibI",
+      "aiOBmyeWhn4",
+      "CKi1y03_apQ",
+      "doNxRIZj2rs",
+      "rxb5ibh6Hi0",
+      "rr5_aRm0wPw",
+      "xt53VWnZ-2U",
+      "YoEv8luV1JI",
+      "4EWEfQegP5w",
+      "HRryU3Tt30g",
+      "YudGVcyDUrk",
+      "R4Wdv1imaT4"
     ],
     "newUploads": [],
     "refreshedUploads": [
-      "P1XFw2ZvZhM",
-      "K1KkiV8yoxg",
-      "FXJDxeEpr9o",
-      "EMuLOxhJV2c",
+      "9jnCjlioSkU",
       "7Q4RlvCoORc",
-      "hpVV2X2fI8k",
-      "lf1WQLy5J0A",
-      "-FCOjeHru6s",
-      "OwGDVMptn8k",
-      "cP6VqB4klpQ",
-      "GNolxn9CjBQ",
-      "V9YI4oNxcQE",
-      "ioTEgEcBPXU",
-      "_bTRq-hEj0E",
-      "mwzH7eSOwAc",
-      "NFEtS2XaVaE",
-      "Ys1CgqrhT7k",
-      "_iWp3TUDZA0",
-      "rtJVRleZHJk",
-      "LYKwaoQNQxU"
+      "k-hUckYd7bE",
+      "PQYjpKaryAA",
+      "ek-FlKPusQQ",
+      "NN6oKj5xI4c",
+      "HCt8Rij1X94",
+      "v1TktwG7L54",
+      "-7oD6GmYibI",
+      "aiOBmyeWhn4",
+      "CKi1y03_apQ",
+      "doNxRIZj2rs",
+      "rxb5ibh6Hi0",
+      "rr5_aRm0wPw",
+      "xt53VWnZ-2U",
+      "YoEv8luV1JI",
+      "4EWEfQegP5w",
+      "HRryU3Tt30g",
+      "YudGVcyDUrk",
+      "R4Wdv1imaT4"
     ],
     "availabilityOnly": true,
     "availabilityResults": {
-      "allowedUploads": 20,
-      "unverifiedUploads": 0,
+      "allowedUploads": 19,
+      "unverifiedUploads": 1,
       "confirmedFailures": 0,
-      "reason": "20 exact uploads have positive embedding and matching non-DRM metadata; 0 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
+      "reason": "19 exact uploads have positive embedding and matching non-DRM metadata; 1 remain inconclusive. Metadata never verifies visible picture, and inconclusive results do not change programming.",
       "priorEvidencePreserved": true
     },
-    "visualLimitation": "No new paid browser probe was made. Preserve the bounded 2026-12-29T21:17:07Z through 21:20:42Z cloud-Chrome Fighting Spirit test: no program frames, currentTime 0, readyState 0 and zero video dimensions, with two startup timeout hits recorded during that test. It remains unverified. All 20 current-batch embedding/non-DRM metadata checks are positive, which does not verify picture. Local Chromium executable remains absent and Xbox hardware cannot be tested directly.",
+    "visualLimitation": "No new paid browser probe was made. Preserve the bounded 2026-12-29T21:17:07Z through 21:20:42Z cloud-Chrome Fighting Spirit test: no program frames, currentTime 0, readyState 0 and zero video dimensions, with two startup timeout hits recorded during that test. It remains unverified. Nineteen current-batch embedding/non-DRM metadata checks are positive; The Girl Can't Help It remains inconclusive. Metadata does not verify picture. Local Chromium executable remains absent and Xbox hardware cannot be tested directly.",
     "environmentCheck": {
-      "checkedAt": "2026-12-30T00:21:25.015Z",
+      "checkedAt": "2026-12-30T01:22:50.250Z",
       "command": "chromium --version",
       "exitCode": 127,
       "reason": "Chromium launcher cannot execute missing /usr/lib/chromium/chromium browser binary",
@@ -12005,7 +12369,7 @@
       "visualTesting": "unavailable locally"
     },
     "stationDiagnostics": {
-      "checkedAt": "2026-12-30T00:21:24.580Z",
+      "checkedAt": "2026-12-30T01:22:12.237Z",
       "storage": "available",
       "reason": "D1-backed diagnostic endpoints and current cron sampling are available",
       "liveClock": "HTTP 200; published clock preserved",
@@ -12014,16 +12378,16 @@
       },
       "fixCommit": "2b2a2a18fcaef2723de1b958cf9123d43d02194f",
       "freshAirings": "available; outage-spanning measurements remain incomplete",
-      "latestSample": 1798590000000,
+      "latestSample": 1798593660000,
       "latestCron": {
         "source": "cron",
-        "last_at": 1798590030422,
-        "scheduled_at": 1798590028000
+        "last_at": 1798593689083,
+        "scheduled_at": 1798593688000
       },
       "directXboxVerification": "unavailable",
       "administrativeObservation": {
-        "observedAt": "2026-12-30T00:19:41.729Z",
-        "from": "2026-12-29T23:15:00.000Z",
+        "observedAt": "2026-12-30T01:20:24.098Z",
+        "from": "2026-12-30T00:15:00.000Z",
         "d1": [
           {
             "results": [],
@@ -12033,8 +12397,8 @@
             "results": [
               {
                 "samples": 65,
-                "first_minute": 29976435,
-                "last_minute": 29976499,
+                "first_minute": 29976495,
+                "last_minute": 29976559,
                 "largest_interval": 1
               }
             ],
@@ -12044,13 +12408,13 @@
             "results": [
               {
                 "source": "http",
-                "last_at": 1798571301880,
-                "scheduled_at": 1798571280000
+                "last_at": 1798590916595,
+                "scheduled_at": 1798590900000
               },
               {
                 "source": "cron",
-                "last_at": 1798589969309,
-                "scheduled_at": 1798589968000
+                "last_at": 1798593569258,
+                "scheduled_at": 1798593568000
               }
             ],
             "rowsRead": 2
@@ -12077,8 +12441,8 @@
         ],
         "workerErrors": [],
         "workerErrorWarningQuery": {
-          "from": "2026-12-29T23:15:00.000Z",
-          "to": "2026-12-30T00:19:41.729Z",
+          "from": "2026-12-30T00:15:00.000Z",
+          "to": "2026-12-30T01:20:24.098Z",
           "filters": [
             {
               "key": "$workers.scriptName",
@@ -12144,7 +12508,7 @@
         }
       },
       "playbackReports": {
-        "since": "2026-12-29T23:15:00.000Z",
+        "since": "2026-12-30T00:15:00.000Z",
         "observedReports": [],
         "newReports": [],
         "knownPriorReports": [],
@@ -12154,9 +12518,9 @@
         "directXboxVerification": "unavailable"
       },
       "httpFallback": {
-        "lastAt": "2026-12-29T19:08:21.880Z",
-        "ageMs": 18783175,
-        "latestWorkflowId": 52593032608,
+        "lastAt": "2026-12-30T00:35:16.595Z",
+        "ageMs": 2853703,
+        "latestWorkflowId": 52647027015,
         "latestWorkflowConclusion": "success",
         "freshIndependentCron": true,
         "delayedScheduledWorkflowDoesNotEstablishCronFailure": true
@@ -12224,18 +12588,47 @@
     "pictureVerificationAttempted": false,
     "pictureVerificationSucceeded": false,
     "scheduledRun": {
-      "scheduledAt": "2026-12-30T00:15:00Z",
-      "startedAt": "2026-12-30T00:17:26.154112Z",
+      "scheduledAt": "2026-12-30T01:15:00Z",
+      "startedAt": "2026-12-30T01:18:48.623332Z",
       "timeZone": "America/Los_Angeles",
       "localDate": "2026-12-29",
-      "localTime": "16:15"
+      "localTime": "17:15"
     },
     "releaseFollowup": {
-      "checkedAt": "2026-12-30T00:21:24.927Z",
+      "checkedAt": "2026-12-30T01:22:50.163Z",
       "completeMeasuredHistoryAndLedgerReviewed": true,
-      "postAirChecks": 0,
+      "postAirChecks": 3,
       "remainingPostAirChecks": 0,
-      "postAirWorks": [],
+      "postAirWorks": [
+        {
+          "id": 1,
+          "title": "Camille: The Fate of a Coquette (1926)",
+          "videoId": "P1XFw2ZvZhM",
+          "endAt": "2026-12-30T00:21:31.708Z",
+          "checkedAt": "2026-12-30T01:21:27.505Z",
+          "date": null,
+          "source": null
+        },
+        {
+          "id": 3,
+          "title": "The Booze Hangs High (1930)",
+          "videoId": "LKzg7HnaVWk",
+          "endAt": "2026-12-30T00:33:51.708Z",
+          "checkedAt": "2026-12-30T01:21:27.505Z",
+          "date": null,
+          "source": null
+        },
+        {
+          "id": 4,
+          "title": "Big Man from the North (1931)",
+          "videoId": "zcrNS3mm2xo",
+          "endAt": "2026-12-30T00:41:38.708Z",
+          "checkedAt": "2026-12-30T01:21:27.505Z",
+          "date": null,
+          "source": null
+        }
+      ],
+      "commit": "143468a3df59283738a1163c36a1eab45167fee6",
       "intakeChecks": 0,
       "newProgrammingSincePriorCheck": false,
       "priorIntakeWorkIds": [
@@ -12284,7 +12677,7 @@
         "allScheduleVersionsReconciled": true,
         "missingCatalogUploads": [],
         "evidenceInDailyCommit": true,
-        "completionVerifiedAt": "2026-12-30T00:21:24.927Z",
+        "completionVerifiedAt": "2026-12-30T01:22:50.163Z",
         "completedRun": {
           "scheduledAt": "2026-12-29T12:15:00Z",
           "startedAt": "2026-12-29T12:16:21.982981Z",
@@ -12300,31 +12693,59 @@
       "retirements": [],
       "addedMeasuredAirings": [
         {
-          "videoId": "FFbEMNvU_U0",
-          "startAt": "2026-12-29T23:27:41.708Z",
-          "endAt": "2026-12-29T23:50:31.708Z",
+          "videoId": "9T8XvmHAFUE",
+          "startAt": "2026-12-30T00:48:58.708Z",
+          "endAt": "2026-12-30T00:55:45.708Z",
           "complete": true,
           "watched": false
         },
         {
-          "videoId": "em51rkiL8vc",
-          "startAt": "2026-12-29T22:02:42.708Z",
-          "endAt": "2026-12-29T23:27:41.708Z",
+          "videoId": "K0rPW-bdxeU",
+          "startAt": "2026-12-30T00:41:38.708Z",
+          "endAt": "2026-12-30T00:48:58.708Z",
+          "complete": true,
+          "watched": false
+        },
+        {
+          "videoId": "zcrNS3mm2xo",
+          "startAt": "2026-12-30T00:33:51.708Z",
+          "endAt": "2026-12-30T00:41:38.708Z",
+          "complete": true,
+          "watched": false
+        },
+        {
+          "videoId": "LKzg7HnaVWk",
+          "startAt": "2026-12-30T00:27:37.708Z",
+          "endAt": "2026-12-30T00:33:51.708Z",
+          "complete": true,
+          "watched": false
+        },
+        {
+          "videoId": "K1KkiV8yoxg",
+          "startAt": "2026-12-30T00:21:31.708Z",
+          "endAt": "2026-12-30T00:27:37.708Z",
+          "complete": true,
+          "watched": false
+        },
+        {
+          "videoId": "P1XFw2ZvZhM",
+          "startAt": "2026-12-29T23:50:31.708Z",
+          "endAt": "2026-12-30T00:21:31.708Z",
           "complete": true,
           "watched": false
         }
       ],
-      "airingLedgerRows": 175,
+      "airingLedgerRows": 181,
       "plannerFixCommit": "54233727884499f62f4d86d7a0df33db0444e45b",
       "allSevenPublishedSlotsPreserved": true,
       "latestAutomaticWorkflow": {
         "id": 52631017962,
         "conclusion": "success"
       },
-      "supportedMaintenanceCompletedAt": "2026-12-30T00:21:24.927Z"
+      "supportedMaintenanceCompletedAt": "2026-12-30T01:22:50.163Z"
     },
     "anniversaryValidation": {
-      "checkedAt": "2026-12-30T00:21:24.927Z",
+      "checkedAt": "2026-12-30T01:22:50.163Z",
       "todaySourcedCatalogMatches": 7,
       "publishedPrioritySlots": 7,
       "completeMeasuredPrioritySlots": 7,
@@ -12339,10 +12760,13 @@
     },
     "auditBlocker": {
       "incidentId": "youtube-watch-bot-gate-2026-12-29",
-      "status": "recovered_for_this_batch",
-      "positiveMetadataUploads": 20,
-      "inconclusiveMetadataUploads": 0,
-      "remainingInconclusiveActiveUploads": 20,
+      "status": "partially_recovered",
+      "positiveMetadataUploads": 19,
+      "inconclusiveMetadataUploads": 1,
+      "inconclusiveUploads": [
+        "4EWEfQegP5w"
+      ],
+      "remainingInconclusiveActiveUploads": 9,
       "confirmedSourceFailures": 0,
       "restrictionsBypassed": false,
       "priorPositiveEvidencePreserved": true,
@@ -12369,8 +12793,8 @@
       "expectedResetAt": "2026-12-29T00:00:00Z",
       "newMeasurementsInferred": false,
       "bindingsAndCronPreserved": true,
-      "lastCheckedAt": "2026-12-30T00:21:24.580Z",
-      "liveClockLastVerifiedAt": "2026-12-30T00:21:24.580Z",
+      "lastCheckedAt": "2026-12-30T01:22:12.237Z",
+      "liveClockLastVerifiedAt": "2026-12-30T01:22:12.237Z",
       "recoveryObservedAt": "2026-12-29T00:12:49.610Z",
       "samplingResumedAt": "2026-12-29T00:00:00Z",
       "measurementGap": {
@@ -12418,11 +12842,11 @@
       "restrictionsBypassed": false,
       "priorPositiveEvidencePreserved": true,
       "lastMetadataUnavailableAt": "2026-12-29T19:17:41.608Z",
-      "latestBatchIncompleteUploads": 0,
-      "latestBatchStatus": "positive_metadata",
-      "latestBatchPositiveUploads": 20,
-      "latestPositiveBatchAt": "2026-12-30T00:21:24.927Z",
-      "recoveryScope": "The current 20-upload batch has positive embedding/non-DRM metadata. 20 earlier active uploads still have inconclusive latest checks and require individual retries. Preserve all earlier challenges and visual evidence. No global recovery or picture pass inferred.",
+      "latestBatchIncompleteUploads": 1,
+      "latestBatchStatus": "mixed_metadata",
+      "latestBatchPositiveUploads": 19,
+      "latestPositiveBatchAt": "2026-12-30T01:22:50.163Z",
+      "recoveryScope": "Nineteen uploads in the current 20-upload batch have positive embedding/non-DRM metadata. The Girl Can't Help It remains inconclusive and stays programmed; no new bot challenge was diagnosed for it. 9 total active uploads have inconclusive latest checks and require individual retries. Preserve earlier challenges and visual evidence. No global recovery or picture pass inferred.",
       "latestChallengeSamples": [
         {
           "videoId": "HRryU3Tt30g",

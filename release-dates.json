@@ -295,7 +295,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-21T13:19:59.917Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 31,
@@ -315,7 +315,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-21T17:57:16.361Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 33,
@@ -345,7 +345,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-25T23:26:22.718Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 36,
@@ -385,7 +385,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-25T23:26:22.718Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 40,
@@ -534,7 +534,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T04:10:27.439Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 55,
@@ -554,7 +554,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T01:10:36.362Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 57,
@@ -684,7 +684,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T03:10:39.987Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 70,
@@ -704,7 +704,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T04:10:27.439Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 72,
@@ -744,7 +744,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T04:10:27.439Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 76,
@@ -794,7 +794,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T00:10:40.316Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 81,
@@ -954,7 +954,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-23T22:10:09.197Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 97,
@@ -1734,7 +1734,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T02:11:05.522Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 175,
@@ -2304,7 +2304,7 @@
     ],
     "date": null,
     "source": null,
-    "checkedAt": "2026-12-24T05:10:14.518Z"
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 232,
@@ -3403,7 +3403,8 @@
       "GZ-Gw-i60Bc"
     ],
     "date": null,
-    "source": null
+    "source": null,
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 342,
@@ -3411,8 +3412,9 @@
     "videoIds": [
       "l_lblj8Cq0o"
     ],
-    "date": null,
-    "source": null
+    "date": "2017-12-19",
+    "source": "https://www.xxlmag.com/g-eazy-no-limit-remix-video/",
+    "checkedAt": "2027-01-01T12:21:30.465Z"
   },
   {
     "id": 343,
